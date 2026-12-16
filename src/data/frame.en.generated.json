@@ -701,7 +701,7 @@
         "id": "item/armor/jewelry"
       },
       {
-        "label": "Evil Eye Ring"
+        "label": "Ring of Evil Eye"
       }
     ]
   },
@@ -1594,7 +1594,7 @@
         "id": "item/armor/lantern"
       },
       {
-        "label": "Mandragora Lantern [Gold]"
+        "label": "Mandragora Lantern (Gold)"
       }
     ]
   },
@@ -3380,7 +3380,7 @@
         "id": "item/armor/allparts"
       },
       {
-        "label": "Golden Warrior Female Arisen's Battle Attire"
+        "label": "Female Arisen's Battle Attire; Golden Warrior"
       }
     ]
   },
@@ -3825,7 +3825,7 @@
         "label": "Material"
       },
       {
-        "label": "Relic Steel <Urteca Region>"
+        "label": "Relic Steel (Urteca District)"
       }
     ]
   },
@@ -3930,7 +3930,7 @@
         "label": "Material"
       },
       {
-        "label": "Strong Acid Pouch"
+        "label": "Strong Acid Sac"
       }
     ]
   },
@@ -3990,7 +3990,7 @@
         "label": "Material"
       },
       {
-        "label": "Blazing Magma Lump"
+        "label": "Burning Magma Lump"
       }
     ]
   },
@@ -4035,7 +4035,7 @@
         "label": "Material"
       },
       {
-        "label": "Crest of Blind Immunity+"
+        "label": "Crest of Blinding Immunity+"
       }
     ]
   },
@@ -4095,7 +4095,7 @@
         "label": "Material"
       },
       {
-        "label": "Yellow-dye color liquid."
+        "label": "Yellow Dye"
       }
     ]
   },
@@ -4155,7 +4155,7 @@
         "label": "Material"
       },
       {
-        "label": "Alchemit"
+        "label": "Alchemite"
       }
     ]
   },
@@ -4185,7 +4185,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Wolf Sinew"
+        "label": "Demon Wolf's Sinewy Meat"
       }
     ]
   },
@@ -4335,7 +4335,7 @@
         "label": "Material"
       },
       {
-        "label": "Royal Crest Medal <Megdosis Region>"
+        "label": "Royal Crest Medal (Megadosys District)"
       }
     ]
   },
@@ -4485,7 +4485,7 @@
         "label": "Material"
       },
       {
-        "label": "Illusion Scroll"
+        "label": "Scroll of Bewitching"
       }
     ]
   },
@@ -4500,7 +4500,7 @@
         "label": "Material"
       },
       {
-        "label": "Petrified Curse Large Tear"
+        "label": "Stone-Curser's Tears"
       }
     ]
   },
@@ -4560,7 +4560,7 @@
         "label": "Material"
       },
       {
-        "label": "Holy Blessing Crest (Modified)"
+        "label": "Crest of Holy Protection+"
       }
     ]
   },
@@ -4680,7 +4680,7 @@
         "label": "Material"
       },
       {
-        "label": "Universal Dissolution Liquid"
+        "label": "Alkahest"
       }
     ]
   },
@@ -4710,7 +4710,7 @@
         "label": "Material"
       },
       {
-        "label": "Spirit Dragon's Fang"
+        "label": "Spectral Dragon Fang"
       }
     ]
   },
@@ -4740,7 +4740,7 @@
         "label": "Material"
       },
       {
-        "label": "Fire Crystal"
+        "label": "Flame Crystal"
       }
     ]
   },
@@ -4845,7 +4845,7 @@
         "label": "Material"
       },
       {
-        "label": "Ice Blessing Crest (Modified)"
+        "label": "Crest of Ice Protection+"
       }
     ]
   },
@@ -4860,7 +4860,7 @@
         "label": "Material"
       },
       {
-        "label": "High-Purity Magic Ore Medal"
+        "label": "High Quality Magick Medal"
       }
     ]
   },
@@ -4875,7 +4875,7 @@
         "label": "Material"
       },
       {
-        "label": "Giant Hard Bone"
+        "label": "Giant Bone"
       }
     ]
   },
@@ -4905,7 +4905,7 @@
         "label": "Material"
       },
       {
-        "label": "Black Claw of Calamity"
+        "label": "Black Claw of Misfortune"
       }
     ]
   },
@@ -4920,7 +4920,7 @@
         "label": "Material"
       },
       {
-        "label": "Tuff"
+        "label": "Volcanic Tuff"
       }
     ]
   },
@@ -4950,7 +4950,7 @@
         "label": "Material"
       },
       {
-        "label": "Ghoul Horn"
+        "label": "Corpse-Eater's Horn"
       }
     ]
   },
@@ -4965,7 +4965,7 @@
         "label": "Material"
       },
       {
-        "label": "Spirit Dragon's Claw"
+        "label": "Spectral Dragon Claw"
       }
     ]
   },
@@ -4995,7 +4995,7 @@
         "label": "Material"
       },
       {
-        "label": "Mandrake Leaf"
+        "label": "Mandragora Leaf"
       }
     ]
   },
@@ -5085,7 +5085,7 @@
         "label": "Material"
       },
       {
-        "label": "Mad Giant Ulna"
+        "label": "Infected Giant Ulna"
       }
     ]
   },
@@ -5130,7 +5130,7 @@
         "label": "Material"
       },
       {
-        "label": "Cockatrice Magic Stone"
+        "label": "Cockatrice Gastrolith"
       }
     ]
   },
@@ -5145,7 +5145,7 @@
         "label": "Material"
       },
       {
-        "label": "/ Highland Red Clay"
+        "label": "Highland Akadama"
       }
     ]
   },
@@ -5175,7 +5175,7 @@
         "label": "Material"
       },
       {
-        "label": "Eroded Giant Eyebrow"
+        "label": "Corroded Giant Eyeball"
       }
     ]
   },
@@ -5220,7 +5220,7 @@
         "label": "Material"
       },
       {
-        "label": "Giant's Wart Horn"
+        "label": "Giant's Horn"
       }
     ]
   },
@@ -5235,7 +5235,7 @@
         "label": "Material"
       },
       {
-        "label": "Azure Dragon Scale"
+        "label": "Azure Dragonscale"
       }
     ]
   },
@@ -5280,7 +5280,7 @@
         "label": "Material"
       },
       {
-        "label": "Moaning and Whispering Skull"
+        "label": "Groaning Skull"
       }
     ]
   },
@@ -5370,7 +5370,7 @@
         "label": "Material"
       },
       {
-        "label": "Shadow-Clad Claw"
+        "label": "Shadowy Claw"
       }
     ]
   },
@@ -5385,7 +5385,7 @@
         "label": "Material"
       },
       {
-        "label": "Royal Crest Medal <Urteka Region>"
+        "label": "Royal Crest Medal (Urteca District)"
       }
     ]
   },
@@ -5430,7 +5430,7 @@
         "label": "Material"
       },
       {
-        "label": "Peach-Dyed Liquid"
+        "label": "Pink Dye"
       }
     ]
   },
@@ -5475,7 +5475,7 @@
         "label": "Material"
       },
       {
-        "label": "Beast Guardian's Green Fur"
+        "label": "Protected Beast's Green Fur"
       }
     ]
   },
@@ -5535,7 +5535,7 @@
         "label": "Material"
       },
       {
-        "label": "Gleaming Golden Feather"
+        "label": "Bright Gold Feather"
       }
     ]
   },
@@ -5565,7 +5565,7 @@
         "label": "Material"
       },
       {
-        "label": "Soft Tissue Erasure Gemstone"
+        "label": "Soft Tissue Erasure Stone"
       }
     ]
   },
@@ -5595,7 +5595,7 @@
         "label": "Material"
       },
       {
-        "label": "Mement Fiber <Urteca Region>"
+        "label": "Memento Fiber (Urteca District)"
       }
     ]
   },
@@ -5655,7 +5655,7 @@
         "label": "Material"
       },
       {
-        "label": "Silvery Bristles"
+        "label": "Silver Bristle"
       }
     ]
   },
@@ -5670,7 +5670,7 @@
         "label": "Material"
       },
       {
-        "label": "Crest of Golden Prevention+"
+        "label": "Crest of Gilded Prevention+"
       }
     ]
   },
@@ -5760,7 +5760,7 @@
         "label": "Material"
       },
       {
-        "label": "Shock Crest [Lightning Def Down] Custom"
+        "label": "Crest of Electrocution (Decreased Lightning Resist)+"
       }
     ]
   },
@@ -5835,7 +5835,7 @@
         "label": "Material"
       },
       {
-        "label": "Mandrake Twig"
+        "label": "Mandragora Twig"
       }
     ]
   },
@@ -5850,7 +5850,7 @@
         "label": "Material"
       },
       {
-        "label": "Great Ogre's Raw Striped Hide"
+        "label": "Large Demon's Striped Pelt"
       }
     ]
   },
@@ -5865,7 +5865,7 @@
         "label": "Material"
       },
       {
-        "label": "Dark Blessing Crest (Modified)"
+        "label": "Crest of Dark Protection+"
       }
     ]
   },
@@ -5880,7 +5880,7 @@
         "label": "Material"
       },
       {
-        "label": "Special Grade Fragrant Wood"
+        "label": "Premium Fragrant Wood"
       }
     ]
   },
@@ -5895,7 +5895,7 @@
         "label": "Material"
       },
       {
-        "label": "Dual-Resist Crest [Magic Attack & Magic Defense] (Modified)"
+        "label": "Crest of Double Resist (Lowered Magick/Magick Defense)+"
       }
     ]
   },
@@ -5925,7 +5925,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon's Secret Aged Sake"
+        "label": "Demon's Prized Liquor"
       }
     ]
   },
@@ -5970,7 +5970,7 @@
         "label": "Material"
       },
       {
-        "label": "/ Colossus Horn"
+        "label": "Colossus Horn"
       }
     ]
   },
@@ -5985,7 +5985,7 @@
         "label": "Material"
       },
       {
-        "label": "Red Dye Liquid"
+        "label": "Red Dye"
       }
     ]
   },
@@ -6000,7 +6000,7 @@
         "label": "Material"
       },
       {
-        "label": "Wind-Twisted Thread"
+        "label": "Wind Twine"
       }
     ]
   },
@@ -6045,7 +6045,7 @@
         "label": "Material"
       },
       {
-        "label": "Aerated Water"
+        "label": "Sparkling Water"
       }
     ]
   },
@@ -6060,7 +6060,7 @@
         "label": "Material"
       },
       {
-        "label": "Rainbow-Dyed Curved Claw"
+        "label": "Rainbow-Colored Claw"
       }
     ]
   },
@@ -6090,7 +6090,7 @@
         "label": "Material"
       },
       {
-        "label": "Bewitching Twig"
+        "label": "Misleading Twig"
       }
     ]
   },
@@ -6180,7 +6180,7 @@
         "label": "Material"
       },
       {
-        "label": "Spirit Iron Stone Fragment"
+        "label": "Spiritual Will Fragment"
       }
     ]
   },
@@ -6255,7 +6255,7 @@
         "label": "Material"
       },
       {
-        "label": "Spore-Covered Discolored Feather"
+        "label": "Discolored Spore-covered Feather"
       }
     ]
   },
@@ -6510,7 +6510,7 @@
         "label": "Material"
       },
       {
-        "label": "Flexible Beast Fur"
+        "label": "Supple Fur"
       }
     ]
   },
@@ -6630,7 +6630,7 @@
         "label": "Material"
       },
       {
-        "label": "Thick Dragon Scale"
+        "label": "Thick Dragonscale"
       }
     ]
   },
@@ -6660,7 +6660,7 @@
         "label": "Material"
       },
       {
-        "label": "Snow-White Mane"
+        "label": "Pure White Mane"
       }
     ]
   },
@@ -6675,7 +6675,7 @@
         "label": "Material"
       },
       {
-        "label": "Flame Blessing Crest (Modified)"
+        "label": "Crest of Fire Protection+"
       }
     ]
   },
@@ -6720,7 +6720,7 @@
         "label": "Material"
       },
       {
-        "label": "Scroll of Thunder"
+        "label": "Scroll of Lightning"
       }
     ]
   },
@@ -6750,7 +6750,7 @@
         "label": "Material"
       },
       {
-        "label": "Holy Crest [Holy Def Down] Custom"
+        "label": "Crest of Sanctity (Decreased Holy Resist)+"
       }
     ]
   },
@@ -6780,7 +6780,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Horn of the Messenger"
+        "label": "Demon Envoy's Horn"
       }
     ]
   },
@@ -6840,7 +6840,7 @@
         "label": "Material"
       },
       {
-        "label": "Keystone to Ruin"
+        "label": "Portcrystal to Ruin"
       }
     ]
   },
@@ -6870,7 +6870,7 @@
         "label": "Material"
       },
       {
-        "label": "Giant's Single Hide"
+        "label": "Giant Single Pelt"
       }
     ]
   },
@@ -6915,7 +6915,7 @@
         "label": "Material"
       },
       {
-        "label": "Dragon Cotton Flower in the Temple Medicinal Garden"
+        "label": "Temple Garden Dragon Cotton"
       }
     ]
   },
@@ -7020,7 +7020,7 @@
         "label": "Material"
       },
       {
-        "label": "Blazing Crown Horn"
+        "label": "Smoldering Crown Horn"
       }
     ]
   },
@@ -7035,7 +7035,7 @@
         "label": "Material"
       },
       {
-        "label": "Memento Fiber <Megdosis Region>"
+        "label": "Memento Fiber (Megadosys District)"
       }
     ]
   },
@@ -7080,7 +7080,7 @@
         "label": "Material"
       },
       {
-        "label": "Scaly Hide Engraved with Old Scars"
+        "label": "Scarred Lizardscale Pelt"
       }
     ]
   },
@@ -7095,7 +7095,7 @@
         "label": "Material"
       },
       {
-        "label": "False Wings of the Pixie"
+        "label": "Pixie Mock Wing"
       }
     ]
   },
@@ -7155,7 +7155,7 @@
         "label": "Material"
       },
       {
-        "label": "Amber Dragon Scale"
+        "label": "Amber Dragonscale"
       }
     ]
   },
@@ -7215,7 +7215,7 @@
         "label": "Material"
       },
       {
-        "label": "Troll Blue Poison Moss"
+        "label": "Troll's Blue Poisonous Moss"
       }
     ]
   },
@@ -7305,7 +7305,7 @@
         "label": "Material"
       },
       {
-        "label": "Dual-Resist Crest [Physical Attack & Physical Defense] (Modified)"
+        "label": "Crest of Double Resist (Lowered Strength/Defense)+"
       }
     ]
   },
@@ -7365,7 +7365,7 @@
         "label": "Material"
       },
       {
-        "label": "Magical Potion"
+        "label": "Magickal Potion"
       }
     ]
   },
@@ -7410,7 +7410,7 @@
         "label": "Material"
       },
       {
-        "label": "Wet Black Feather"
+        "label": "Glossy Black Feather"
       }
     ]
   },
@@ -7425,7 +7425,7 @@
         "label": "Material"
       },
       {
-        "label": "Vulture Talon of Ruin"
+        "label": "Eagle's Damaged Talon"
       }
     ]
   },
@@ -7440,7 +7440,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Expeller Stone"
+        "label": "Fiend Expeller Stone"
       }
     ]
   },
@@ -7500,7 +7500,7 @@
         "label": "Material"
       },
       {
-        "label": "Crest of Superior Magick (Freezing)+"
+        "label": "Crest of Superior Magick (Frozen)+"
       }
     ]
   },
@@ -7530,7 +7530,7 @@
         "label": "Material"
       },
       {
-        "label": "Relic Steel <Megdosis Region>"
+        "label": "Relic Steel (Megadosys District)"
       }
     ]
   },
@@ -7575,7 +7575,7 @@
         "label": "Material"
       },
       {
-        "label": "Millennium Moss"
+        "label": "Thousand-Year Moss"
       }
     ]
   },
@@ -7620,7 +7620,7 @@
         "label": "Material"
       },
       {
-        "label": "Blue-Gray Dragon Scale"
+        "label": "Bluish Gray Dragonscale"
       }
     ]
   },
@@ -7755,7 +7755,7 @@
         "label": "Material"
       },
       {
-        "label": "Wriggling Living Tree Bark"
+        "label": "Writhing Live Bark"
       }
     ]
   },
@@ -7935,7 +7935,7 @@
         "label": "Material"
       },
       {
-        "label": "Sanct Sap"
+        "label": "Sancto Sap"
       }
     ]
   },
@@ -7965,7 +7965,7 @@
         "label": "Material"
       },
       {
-        "label": "Water Dragon's Sharp Fang"
+        "label": "Water Dragon Fang"
       }
     ]
   },
@@ -7995,7 +7995,7 @@
         "label": "Material"
       },
       {
-        "label": "Griffin's Glossy Feather"
+        "label": "Griffin Glossy Plume"
       }
     ]
   },
@@ -8025,7 +8025,7 @@
         "label": "Material"
       },
       {
-        "label": "Darkness Crest [Dark Def Down] Custom"
+        "label": "Crest of Twilight (Decreased Dark Resist)+"
       }
     ]
   },
@@ -8040,7 +8040,7 @@
         "label": "Material"
       },
       {
-        "label": "Water-Carved Unidentified Equipment [King]"
+        "label": "Unappraised Water Trinket (King)"
       }
     ]
   },
@@ -8145,7 +8145,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Dragon Jaw Thorn"
+        "label": "Evil Dragon's Chin Spike"
       }
     ]
   },
@@ -8340,7 +8340,7 @@
         "label": "Material"
       },
       {
-        "label": "Dragonkin Stone"
+        "label": "Dragon Slayer's Stone"
       }
     ]
   },
@@ -8535,7 +8535,7 @@
         "label": "Material"
       },
       {
-        "label": "Distorted Horn of Calamity"
+        "label": "Deformed Horn of Misfortune"
       }
     ]
   },
@@ -8550,7 +8550,7 @@
         "label": "Material"
       },
       {
-        "label": "Ogre Bristles"
+        "label": "Necrophagous Bristle"
       }
     ]
   },
@@ -8580,7 +8580,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Bird Feather"
+        "label": "Demonic Fowl Feather"
       }
     ]
   },
@@ -8610,7 +8610,7 @@
         "label": "Material"
       },
       {
-        "label": "Anti-Magic Satin"
+        "label": "Safeguarding Satin"
       }
     ]
   },
@@ -8625,7 +8625,7 @@
         "label": "Material"
       },
       {
-        "label": "Large Caterpillar"
+        "label": "Giant Caterpillar"
       }
     ]
   },
@@ -8640,7 +8640,7 @@
         "label": "Material"
       },
       {
-        "label": "Void Pulsation"
+        "label": "Void's Heartbeat"
       }
     ]
   },
@@ -8745,7 +8745,7 @@
         "label": "Material"
       },
       {
-        "label": "Lightning Blessing Crest (Modified)"
+        "label": "Crest of Lightning Protection+"
       }
     ]
   },
@@ -9000,7 +9000,7 @@
         "label": "Material"
       },
       {
-        "label": "Crimson Dragon-Sculpted Scale"
+        "label": "Reddish Dragon Scale"
       }
     ]
   },
@@ -9105,7 +9105,7 @@
         "label": "Material"
       },
       {
-        "label": "Thick Hard Bone"
+        "label": "Thick Bone"
       }
     ]
   },
@@ -9120,7 +9120,7 @@
         "label": "Material"
       },
       {
-        "label": "Blue Dye Fluid"
+        "label": "Blue Dye"
       }
     ]
   },
@@ -9135,7 +9135,7 @@
         "label": "Material"
       },
       {
-        "label": "Chimera Goat Horn"
+        "label": "Goat Horn"
       }
     ]
   },
@@ -9210,7 +9210,7 @@
         "label": "Material"
       },
       {
-        "label": "Gold Mica"
+        "label": "Phlogopite"
       }
     ]
   },
@@ -9225,7 +9225,7 @@
         "label": "Material"
       },
       {
-        "label": "/ Atonement Magic Crystal"
+        "label": "Demon Crystal of Atonement"
       }
     ]
   },
@@ -9345,7 +9345,7 @@
         "label": "Material"
       },
       {
-        "label": "Lock Leather"
+        "label": "Rock Leather"
       }
     ]
   },
@@ -9450,7 +9450,7 @@
         "label": "Material"
       },
       {
-        "label": "Manticore Scorpion Tail"
+        "label": "Manticore's Scorpion Tail"
       }
     ]
   },
@@ -9495,7 +9495,7 @@
         "label": "Material"
       },
       {
-        "label": "Demonic Slasher Stone"
+        "label": "Ogrekin Slasher Stone"
       }
     ]
   },
@@ -9525,7 +9525,7 @@
         "label": "Material"
       },
       {
-        "label": "Ominous Horn"
+        "label": "Sinister Horn"
       }
     ]
   },
@@ -9540,7 +9540,7 @@
         "label": "Material"
       },
       {
-        "label": "Angus Horn"
+        "label": "Angules Horn"
       }
     ]
   },
@@ -9570,7 +9570,7 @@
         "label": "Material"
       },
       {
-        "label": "Rainbow-Colored Eyebright Stone"
+        "label": "Rainbow Eye Gem"
       }
     ]
   },
@@ -9660,7 +9660,7 @@
         "label": "Material"
       },
       {
-        "label": "Rock Cutter"
+        "label": "Rock-Cutter"
       }
     ]
   },
@@ -9675,7 +9675,7 @@
         "label": "Material"
       },
       {
-        "label": "Sharp Back Spikes"
+        "label": "Sharp Back Spine"
       }
     ]
   },
@@ -9810,7 +9810,7 @@
         "label": "Material"
       },
       {
-        "label": "Phantom Beast Raw Meat"
+        "label": "Ambrosial Beast-Steak"
       }
     ]
   },
@@ -9825,7 +9825,7 @@
         "label": "Material"
       },
       {
-        "label": "Rough Crocodile Hide"
+        "label": "Stiff Crocodile Skin"
       }
     ]
   },
@@ -9870,7 +9870,7 @@
         "label": "Material"
       },
       {
-        "label": "Magickal Constructs Destruction Gemstone"
+        "label": "Magickal Constructs Destruction Stone"
       }
     ]
   },
@@ -9900,7 +9900,7 @@
         "label": "Material"
       },
       {
-        "label": "/ War Ogre Origin Fang"
+        "label": "War Demon Ancestor's Large Tusk"
       }
     ]
   },
@@ -10065,7 +10065,7 @@
         "label": "Material"
       },
       {
-        "label": "Demon Lion's Great Mane"
+        "label": "Magick Lion's Large Mane"
       }
     ]
   },
@@ -10095,7 +10095,7 @@
         "label": "Material"
       },
       {
-        "label": "Fangs of a Skeleton Wolf"
+        "label": "Undead Wolf's Fang"
       }
     ]
   },
@@ -10230,7 +10230,7 @@
         "label": "Material"
       },
       {
-        "label": "Cockatrice Amniotic Fluid"
+        "label": "Cockatrice Liquor"
       }
     ]
   },
@@ -10425,7 +10425,7 @@
         "label": "Material"
       },
       {
-        "label": "Large Feather Dancing on the Battlefield"
+        "label": "War Dancing Large Feather"
       }
     ]
   },
@@ -10470,7 +10470,7 @@
         "label": "Material"
       },
       {
-        "label": "Canyon Spring Water"
+        "label": "Valley Spring Water"
       }
     ]
   },
@@ -10530,7 +10530,7 @@
         "label": "Material"
       },
       {
-        "label": "Wet Skin of the Black Eagle"
+        "label": "Moist Black Leather"
       }
     ]
   },
@@ -10560,7 +10560,7 @@
         "label": "Material"
       },
       {
-        "label": "Composite Gold Thread"
+        "label": "Gold Thread"
       }
     ]
   },
@@ -10605,7 +10605,7 @@
         "label": "Material"
       },
       {
-        "label": "Darkness-filled Black Claw"
+        "label": "Dark-filled Black Claw"
       }
     ]
   },
@@ -10981,7 +10981,7 @@
         "id": "item/useitem"
       },
       {
-        "label": "White Dragon Elixir"
+        "label": "White Dragon Miracle Cure"
       }
     ]
   },
@@ -10997,7 +10997,7 @@
         "id": "item/useitem"
       },
       {
-        "label": "Superior Anti-Corruption Medicine"
+        "label": "Superior Corruption Preventative"
       }
     ]
   },
@@ -11221,7 +11221,7 @@
         "id": "item/useitem"
       },
       {
-        "label": "Bonus Dungeon Ticket [XP]"
+        "label": "Bonus Dungeon Ticket (XP)"
       }
     ]
   },

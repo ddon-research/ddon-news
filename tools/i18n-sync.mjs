@@ -327,32 +327,58 @@ function parseCsvRows(text) {
   return rows;
 }
 
+const CANON_GMD_PATHS = [
+  'ui/00_message/common/area_list.gmd',
+  'ui/00_message/common/stage_list.gmd',
+  'ui/00_message/common/spot_name.gmd',
+  'ui/00_message/common/item_name.gmd',
+  'ui/00_message/common/job_name.gmd',
+  'ui/00_message/master/',
+  'ui/00_message/enemy/enemy_name.gmd',
+  'ui/00_message/skill/',
+];
+
 function loadSiblingTranslations() {
   const map = new Map();
+  // Authoritative D:\DDON-translation canonical proper-noun sources MUST take precedence over sibling translations.json!
+  const gmdPath = 'D:/DDON-translation/English/gmd.csv';
+  if (fs.existsSync(gmdPath)) {
+    try {
+      const rows = parseCsvRows(fs.readFileSync(gmdPath, 'utf8'));
+      for (let r = 1; r < rows.length; r++) {
+        const gmdFile = (rows[r][4] || '').replace(/\\/g, '/').trim();
+        if (!CANON_GMD_PATHS.some((p) => gmdFile.startsWith(p))) continue;
+        const ja = (rows[r][2] || '').replace(/\r?\n/g, ' ').trim();
+        const en = (rows[r][3] || '').replace(/\r?\n/g, ' ').trim();
+        if (
+          ja && en && !HAS_JA.test(en) && ja !== en &&
+          !/<[A-Z_ ]+>/.test(en) && !en.includes('Less common:') && !en.includes('|') &&
+          en.length <= 100 && !map.has(ja)
+        ) {
+          map.set(ja, en);
+        }
+      }
+    } catch {}
+  }
+  const skillsPath = 'D:/DDON-translation/Terms and references directory/Skills.csv';
+  if (fs.existsSync(skillsPath)) {
+    try {
+      const rows = parseCsvRows(fs.readFileSync(skillsPath, 'utf8'));
+      for (let r = 1; r < rows.length; r++) {
+        const ja = (rows[r][1] || '').replace(/\r?\n/g, ' ').trim();
+        const en = (rows[r][2] || '').replace(/\r?\n/g, ' ').trim();
+        if (ja && en && !HAS_JA.test(en) && ja !== en && !map.has(ja)) {
+          map.set(ja, en);
+        }
+      }
+    } catch {}
+  }
   for (const sp of SIBLING_TRANSLATIONS) {
     if (!fs.existsSync(sp)) continue;
     try {
       const obj = JSON.parse(fs.readFileSync(sp, 'utf8'));
       for (const [k, v] of Object.entries(obj)) {
         if (v && typeof v === 'string' && !map.has(k)) map.set(k, v);
-      }
-    } catch {}
-  }
-  const csvSources = [
-    ['D:/DDON-translation/Terms and references directory/glossary.csv', 0, 1],
-    ['D:/DDON-translation/Terms and references directory/Skills.csv', 1, 2],
-    ['D:/DDON-translation/English/gmd.csv', 2, 3],
-  ];
-  for (const [cp, jaIdx, enIdx] of csvSources) {
-    if (!fs.existsSync(cp)) continue;
-    try {
-      const rows = parseCsvRows(fs.readFileSync(cp, 'utf8'));
-      for (let r = 1; r < rows.length; r++) {
-        const ja = (rows[r][jaIdx] || '').replace(/\r?\n/g, ' ').trim();
-        const en = (rows[r][enIdx] || '').replace(/\r?\n/g, ' ').trim();
-        if (ja && en && !HAS_JA.test(en) && ja !== en && !/<[A-Z_ ]+>/.test(en) && !map.has(ja)) {
-          map.set(ja, en);
-        }
       }
     } catch {}
   }

@@ -1074,7 +1074,7 @@
     "message": "Heliodor Earrings"
   },
   "sidebar.news.doc.item/armor/detail/2e422caffb46e4e6e1c7f1de5740f458": {
-    "message": "Evil Eye Ring"
+    "message": "Ring of Evil Eye"
   },
   "sidebar.news.doc.item/armor/detail/2f9e0cc35b754ebd45ca7d1b4f4d128c": {
     "message": "Wings of Lahar"
@@ -1215,7 +1215,7 @@
     "message": "Hero's Magick Gloves"
   },
   "sidebar.news.doc.item/armor/detail/6622b91720de951c2053241091441327": {
-    "message": "Mandragora Lantern [Gold]"
+    "message": "Mandragora Lantern (Gold)"
   },
   "sidebar.news.doc.item/armor/detail/66a53c6e3724622ce35a097f7f34e052": {
     "message": "Golden Underwear"
@@ -1497,7 +1497,7 @@
     "message": "White Dragon Temple Priestess"
   },
   "sidebar.news.doc.item/armor/detail/f682b4c5c93f5be5bc8fcff230c8d086": {
-    "message": "Golden Warrior Female Arisen's Battle Attire"
+    "message": "Female Arisen's Battle Attire; Golden Warrior"
   },
   "sidebar.news.doc.item/armor/detail/f6e2f5ffac8b0b11ee9069f1d94825df": {
     "message": "Lantern"
@@ -1548,7 +1548,7 @@
     "message": "Crest of Curse Prevention+"
   },
   "sidebar.news.doc.item/material/detail/03ad9030d7a7b328747e7cbf9c45d378": {
-    "message": "Relic Steel <Urteca Region>"
+    "message": "Relic Steel (Urteca District)"
   },
   "sidebar.news.doc.item/material/detail/041a2d07e562e543fce3c1b3231fc5a8": {
     "message": "Quality Defense Upgrade Rock"
@@ -1569,7 +1569,7 @@
     "message": "Bitterblack Deed Box"
   },
   "sidebar.news.doc.item/material/detail/0899262ee4e5277845d5e972729e0492": {
-    "message": "Strong Acid Pouch"
+    "message": "Strong Acid Sac"
   },
   "sidebar.news.doc.item/material/detail/08f2f890e3c9c9e17fa9ca02c90577c9": {
     "message": "Volcanic Sand"
@@ -1581,7 +1581,7 @@
     "message": "Spun Yarn"
   },
   "sidebar.news.doc.item/material/detail/0a05c5b4d530f9b7f88ff6c561d47fc4": {
-    "message": "Blazing Magma Lump"
+    "message": "Burning Magma Lump"
   },
   "sidebar.news.doc.item/material/detail/0a59146f91c4adb8bbd8c7e8743cb6be": {
     "message": "Blow-Resistant Cloth"
@@ -1590,7 +1590,7 @@
     "message": "Plankton Liquid"
   },
   "sidebar.news.doc.item/material/detail/0b3392acee6a658737f4605d36f5568b": {
-    "message": "Crest of Blind Immunity+"
+    "message": "Crest of Blinding Immunity+"
   },
   "sidebar.news.doc.item/material/detail/0bbb64948ba34b509da2905ee7369fbc": {
     "message": "Sacred Blessed Cloth"
@@ -1602,7 +1602,7 @@
     "message": "Premium Shiny Silk"
   },
   "sidebar.news.doc.item/material/detail/0bff542d3c4fe2c6ad363ab236a1019f": {
-    "message": "Yellow-dye color liquid."
+    "message": "Yellow Dye"
   },
   "sidebar.news.doc.item/material/detail/0c8a726d4f9f8d8634b2f3c773c46b74": {
     "message": "Undead Nail Shaving"
@@ -1614,13 +1614,13 @@
     "message": "Unappraised Water Trinket (General)"
   },
   "sidebar.news.doc.item/material/detail/0d25e88f84ce49b2b0475c69fc616dc1": {
-    "message": "Alchemit"
+    "message": "Alchemite"
   },
   "sidebar.news.doc.item/material/detail/0d9c29921259d24c7dce34ccee4c9b96": {
     "message": "Warm Mud"
   },
   "sidebar.news.doc.item/material/detail/0da2b8ee371a4a9a4d8a3176d797e36d": {
-    "message": "Demon Wolf Sinew"
+    "message": "Demon Wolf's Sinewy Meat"
   },
   "sidebar.news.doc.item/material/detail/0dc7156d9138ea1a32adfd9f916bd0ad": {
     "message": "Red Garnet"
@@ -1650,7 +1650,7 @@
     "message": "Cockatrice Raven Pinion"
   },
   "sidebar.news.doc.item/material/detail/12a28f580850b530f68f42eadc85d7ad": {
-    "message": "Royal Crest Medal <Megdosis Region>"
+    "message": "Royal Crest Medal (Megadosys District)"
   },
   "sidebar.news.doc.item/material/detail/14e890349ed1eb87d5e169b53d4b3b39": {
     "message": "Victorious Chance Stone"
@@ -1680,10 +1680,10 @@
     "message": "Alchemy Sealer Stone"
   },
   "sidebar.news.doc.item/material/detail/17e004f600c05110f08a253960810c7c": {
-    "message": "Illusion Scroll"
+    "message": "Scroll of Bewitching"
   },
   "sidebar.news.doc.item/material/detail/18a3900385fcf149e9e08a6f8789b35e": {
-    "message": "Petrified Curse Large Tear"
+    "message": "Stone-Curser's Tears"
   },
   "sidebar.news.doc.item/material/detail/1948a19dfb7d0d49ff19c6bd019381b5": {
     "message": "Murky Dragon Fang"
@@ -1695,7 +1695,7 @@
     "message": "Blazing Ore"
   },
   "sidebar.news.doc.item/material/detail/1b0966568eacde5d947b343a75ffc6af": {
-    "message": "Holy Blessing Crest (Modified)"
+    "message": "Crest of Holy Protection+"
   },
   "sidebar.news.doc.item/material/detail/1b65ed2370b9d620bd210c296831c82c": {
     "message": "Composite Organ"
@@ -1719,19 +1719,19 @@
     "message": "Dragonleather"
   },
   "sidebar.news.doc.item/material/detail/1eb615b3fd817e30601b7547273f0ff8": {
-    "message": "Universal Dissolution Liquid"
+    "message": "Alkahest"
   },
   "sidebar.news.doc.item/material/detail/1ee3e17a7898911a3e43d099c302eee0": {
     "message": "Transmuted Gold Feather"
   },
   "sidebar.news.doc.item/material/detail/1f04ebf30133fe23140e1c0448b31442": {
-    "message": "Spirit Dragon's Fang"
+    "message": "Spectral Dragon Fang"
   },
   "sidebar.news.doc.item/material/detail/1fe04795b3e1e4146ff97c97a8583b7f": {
     "message": "Fruit of Inspiration (Concentration)"
   },
   "sidebar.news.doc.item/material/detail/200efc33ae3835d71b33ed1defb69807": {
-    "message": "Fire Crystal"
+    "message": "Flame Crystal"
   },
   "sidebar.news.doc.item/material/detail/20165a7b3c795ae08efa2ba0dbaac0d4": {
     "message": "Otherworldly Drop"
@@ -1752,37 +1752,37 @@
     "message": "Seabird Syrinx"
   },
   "sidebar.news.doc.item/material/detail/232aacfe8dccd6794811338439f670cb": {
-    "message": "Ice Blessing Crest (Modified)"
+    "message": "Crest of Ice Protection+"
   },
   "sidebar.news.doc.item/material/detail/23a4a738300d11cf4526af5c5214a93c": {
-    "message": "High-Purity Magic Ore Medal"
+    "message": "High Quality Magick Medal"
   },
   "sidebar.news.doc.item/material/detail/256d252314e71391a42f70a44f2ac786": {
-    "message": "Giant Hard Bone"
+    "message": "Giant Bone"
   },
   "sidebar.news.doc.item/material/detail/261f116a4896e83df15fdb6819a5f6fa": {
     "message": "Unappraised Flight Trinket (General)"
   },
   "sidebar.news.doc.item/material/detail/26899a1d0649a241d958c6e951c29f64": {
-    "message": "Black Claw of Calamity"
+    "message": "Black Claw of Misfortune"
   },
   "sidebar.news.doc.item/material/detail/26980cc181de7edab4cfea9f1649b019": {
-    "message": "Tuff"
+    "message": "Volcanic Tuff"
   },
   "sidebar.news.doc.item/material/detail/26fb63ab7346ea67095033994dbaa6ba": {
     "message": "Scroll of Defense"
   },
   "sidebar.news.doc.item/material/detail/2738ac4a28eebc521ec89c14210ffb6e": {
-    "message": "Ghoul Horn"
+    "message": "Corpse-Eater's Horn"
   },
   "sidebar.news.doc.item/material/detail/275aeece399cb8b38f7f4641cc427128": {
-    "message": "Spirit Dragon's Claw"
+    "message": "Spectral Dragon Claw"
   },
   "sidebar.news.doc.item/material/detail/294419de26c5f4bfc5047ffabf3ed0d2": {
     "message": "Scroll of Great Sorcery"
   },
   "sidebar.news.doc.item/material/detail/294d60fe3181f243f7e6a4e6cfe9d1a7": {
-    "message": "Mandrake Leaf"
+    "message": "Mandragora Leaf"
   },
   "sidebar.news.doc.item/material/detail/2962a1d41f498755ef7b8316a98dfe54": {
     "message": "Unappraised Snow Trinket (Emperor)"
@@ -1800,7 +1800,7 @@
     "message": "Ancient Warrior's Bone"
   },
   "sidebar.news.doc.item/material/detail/2d94667c89cfe74b86bf2380b11421e1": {
-    "message": "Mad Giant Ulna"
+    "message": "Infected Giant Ulna"
   },
   "sidebar.news.doc.item/material/detail/2df653765dfb484afc853499b35a4024": {
     "message": "Rough Thread"
@@ -1809,16 +1809,16 @@
     "message": "Protective Cloth"
   },
   "sidebar.news.doc.item/material/detail/2ea162a36843e89cfc3591be250ef5ab": {
-    "message": "Cockatrice Magic Stone"
+    "message": "Cockatrice Gastrolith"
   },
   "sidebar.news.doc.item/material/detail/30bd516403a186ac6f59fec1636bae5a": {
-    "message": "/ Highland Red Clay"
+    "message": "Highland Akadama"
   },
   "sidebar.news.doc.item/material/detail/30dafde9c2c9a579db5661bb34404e4b": {
     "message": "Volcanic Glass"
   },
   "sidebar.news.doc.item/material/detail/318b00e80a8ea4a83bfaa1e3a390bb2e": {
-    "message": "Eroded Giant Eyebrow"
+    "message": "Corroded Giant Eyeball"
   },
   "sidebar.news.doc.item/material/detail/32878c10c97a361f77dc63e41716707b": {
     "message": "Lestania Marble"
@@ -1827,10 +1827,10 @@
     "message": "Mergan Cloth"
   },
   "sidebar.news.doc.item/material/detail/334b2c514b29886e042a7db2d348e043": {
-    "message": "Giant's Wart Horn"
+    "message": "Giant's Horn"
   },
   "sidebar.news.doc.item/material/detail/33f56900165d18e323d092a4d3a07513": {
-    "message": "Azure Dragon Scale"
+    "message": "Azure Dragonscale"
   },
   "sidebar.news.doc.item/material/detail/33fbbc4adf64a9cd1a09e314e09febf2": {
     "message": "Eye Ore"
@@ -1839,7 +1839,7 @@
     "message": "Unappraised Water Trinket (Soldier)"
   },
   "sidebar.news.doc.item/material/detail/350c88f1146eab1fc25ed03f9cad0719": {
-    "message": "Moaning and Whispering Skull"
+    "message": "Groaning Skull"
   },
   "sidebar.news.doc.item/material/detail/351a29d37f591dd85c2eca3392d0e66e": {
     "message": "Natural Charcoal"
@@ -1857,10 +1857,10 @@
     "message": "Spirit Crystal"
   },
   "sidebar.news.doc.item/material/detail/371214601191cb0ae0be08e23d3c1502": {
-    "message": "Shadow-Clad Claw"
+    "message": "Shadowy Claw"
   },
   "sidebar.news.doc.item/material/detail/37386f40826b5657c7c01e4f266d709c": {
-    "message": "Royal Crest Medal <Urteka Region>"
+    "message": "Royal Crest Medal (Urteca District)"
   },
   "sidebar.news.doc.item/material/detail/37b0be8a514fda316e5d3b9c4dbed11d": {
     "message": "Retainer's Spirit"
@@ -1869,7 +1869,7 @@
     "message": "Pearl Mushroom"
   },
   "sidebar.news.doc.item/material/detail/39385d5273ec31918eea82133ac58ec6": {
-    "message": "Peach-Dyed Liquid"
+    "message": "Pink Dye"
   },
   "sidebar.news.doc.item/material/detail/3951e021d9992829ea5a7d699875f153": {
     "message": "Tree Man's Charred Branch"
@@ -1878,7 +1878,7 @@
     "message": "Dragon Temple's Blessed Cloth"
   },
   "sidebar.news.doc.item/material/detail/3bd5d85689ff88853a0ee711bee6f470": {
-    "message": "Beast Guardian's Green Fur"
+    "message": "Protected Beast's Green Fur"
   },
   "sidebar.news.doc.item/material/detail/3cf60023aa3c4468184116c087b7ec52": {
     "message": "Platinum Blood"
@@ -1890,19 +1890,19 @@
     "message": "Fiend's Perch"
   },
   "sidebar.news.doc.item/material/detail/3feb28d2d649c8ba16a3fad4fadcb696": {
-    "message": "Gleaming Golden Feather"
+    "message": "Bright Gold Feather"
   },
   "sidebar.news.doc.item/material/detail/4042a71bc0b17f1d404bfb608da532b6": {
     "message": "Unappraised Snow Trinket (King)"
   },
   "sidebar.news.doc.item/material/detail/40752a592f80a4ffae612048b5f31c84": {
-    "message": "Soft Tissue Erasure Gemstone"
+    "message": "Soft Tissue Erasure Stone"
   },
   "sidebar.news.doc.item/material/detail/4176d8a36d991c11e345bbc1f43dc1c0": {
     "message": "Sinister Carrion"
   },
   "sidebar.news.doc.item/material/detail/4190f5d07b27cdfed0be6df64b671d56": {
-    "message": "Mement Fiber <Urteca Region>"
+    "message": "Memento Fiber (Urteca District)"
   },
   "sidebar.news.doc.item/material/detail/4219bcf5af44dfbbdb862ebdf8c4487d": {
     "message": "Fruit of Inspiration (Resurrection)"
@@ -1914,10 +1914,10 @@
     "message": "Ashen Flower Rock"
   },
   "sidebar.news.doc.item/material/detail/45984935c93841dd630bbd74e594bf17": {
-    "message": "Silvery Bristles"
+    "message": "Silver Bristle"
   },
   "sidebar.news.doc.item/material/detail/45d4716a821ffd93b04b0760f97f0a14": {
-    "message": "Crest of Golden Prevention+"
+    "message": "Crest of Gilded Prevention+"
   },
   "sidebar.news.doc.item/material/detail/46635848869d8a09a7eabfc365a57aee": {
     "message": "Magick-Tinged Bone"
@@ -1935,7 +1935,7 @@
     "message": "Petrified Wood"
   },
   "sidebar.news.doc.item/material/detail/47e398f8bcbe67e2a363180f365b09c9": {
-    "message": "Shock Crest [Lightning Def Down] Custom"
+    "message": "Crest of Electrocution (Decreased Lightning Resist)+"
   },
   "sidebar.news.doc.item/material/detail/48375565fab3d768ce1da5db62163183": {
     "message": "Zandoratalis"
@@ -1950,25 +1950,25 @@
     "message": "Quality Attack Upgrade Rock"
   },
   "sidebar.news.doc.item/material/detail/491ea34b8ff8ea30cdbc1e8e155f3e22": {
-    "message": "Mandrake Twig"
+    "message": "Mandragora Twig"
   },
   "sidebar.news.doc.item/material/detail/49df5790e92e35d0b2d4dc2fd0a278a9": {
-    "message": "Great Ogre's Raw Striped Hide"
+    "message": "Large Demon's Striped Pelt"
   },
   "sidebar.news.doc.item/material/detail/4a9e5d98645b1a0274793349526f8593": {
-    "message": "Dark Blessing Crest (Modified)"
+    "message": "Crest of Dark Protection+"
   },
   "sidebar.news.doc.item/material/detail/4c06884a4375aa21117269bbcb6bbfde": {
-    "message": "Special Grade Fragrant Wood"
+    "message": "Premium Fragrant Wood"
   },
   "sidebar.news.doc.item/material/detail/4c4982551ea8401c944fd884fd4164ad": {
-    "message": "Dual-Resist Crest [Magic Attack & Magic Defense] (Modified)"
+    "message": "Crest of Double Resist (Lowered Magick/Magick Defense)+"
   },
   "sidebar.news.doc.item/material/detail/4cc683ed21fba172092718f58a73dc02": {
     "message": "Soft Soil"
   },
   "sidebar.news.doc.item/material/detail/4cd9cc9724406d68eb65cbb7e895d884": {
-    "message": "Demon's Secret Aged Sake"
+    "message": "Demon's Prized Liquor"
   },
   "sidebar.news.doc.item/material/detail/4d64dff7284a1af9b4a38ecd0728acb8": {
     "message": "Troll's Poisonous Moss"
@@ -1977,13 +1977,13 @@
     "message": "Crest of Stunning Prevention+"
   },
   "sidebar.news.doc.item/material/detail/4dcca8e0e84a730e9d74d7703f6f8241": {
-    "message": "/ Colossus Horn"
+    "message": "Colossus Horn"
   },
   "sidebar.news.doc.item/material/detail/4e207246757ab89c0fdb983bd40fe0fb": {
-    "message": "Red Dye Liquid"
+    "message": "Red Dye"
   },
   "sidebar.news.doc.item/material/detail/4e5b643cb25e81ab5fde39b62006e9be": {
-    "message": "Wind-Twisted Thread"
+    "message": "Wind Twine"
   },
   "sidebar.news.doc.item/material/detail/4f904cf731d80e1dd9d7625ee16200bb": {
     "message": "Demihuman Cutter Stone"
@@ -1992,16 +1992,16 @@
     "message": "Scroll of Holy"
   },
   "sidebar.news.doc.item/material/detail/516aa2ce7c2dbdfbc899c288dc6eb852": {
-    "message": "Aerated Water"
+    "message": "Sparkling Water"
   },
   "sidebar.news.doc.item/material/detail/540341fd21a3e12c0b89aef425309999": {
-    "message": "Rainbow-Dyed Curved Claw"
+    "message": "Rainbow-Colored Claw"
   },
   "sidebar.news.doc.item/material/detail/54125d0a2e79119b9a5d38831bdbea25": {
     "message": "Old Brick Material"
   },
   "sidebar.news.doc.item/material/detail/541e3dd0638f5d8150c2ad633a3241a8": {
-    "message": "Bewitching Twig"
+    "message": "Misleading Twig"
   },
   "sidebar.news.doc.item/material/detail/54dc806d0b5aff84ad905494ddd2b1cd": {
     "message": "Crest of Sidesplitting Laughter+"
@@ -2019,7 +2019,7 @@
     "message": "Crest of Depleted Defense+"
   },
   "sidebar.news.doc.item/material/detail/58501680c4ccfb6f4310202ba22a4e7b": {
-    "message": "Spirit Iron Stone Fragment"
+    "message": "Spiritual Will Fragment"
   },
   "sidebar.news.doc.item/material/detail/5893b517bde5989f2f6c0123e15da99c": {
     "message": "Scroll of Magickal Defense"
@@ -2034,7 +2034,7 @@
     "message": "Black Wood"
   },
   "sidebar.news.doc.item/material/detail/5b2f223dd1027eb39adc546d98ad85b9": {
-    "message": "Spore-Covered Discolored Feather"
+    "message": "Discolored Spore-covered Feather"
   },
   "sidebar.news.doc.item/material/detail/5b89d24331f9b2a1fad7675d37d0c013": {
     "message": "Fruit of Inspiration (Restoration)"
@@ -2085,7 +2085,7 @@
     "message": "Ringing Ore"
   },
   "sidebar.news.doc.item/material/detail/66192327012375690f37032a928e5d90": {
-    "message": "Flexible Beast Fur"
+    "message": "Supple Fur"
   },
   "sidebar.news.doc.item/material/detail/66bc091d4f1348a83df3391508d7a138": {
     "message": "High Quality Gala Mushroom"
@@ -2109,16 +2109,16 @@
     "message": "Crest of Fatal Poison+"
   },
   "sidebar.news.doc.item/material/detail/6b4aee90f7841295a5465604a38edf19": {
-    "message": "Thick Dragon Scale"
+    "message": "Thick Dragonscale"
   },
   "sidebar.news.doc.item/material/detail/6bcd1df69bc50bf7becd62f6bc0f4699": {
     "message": "Fallen Soldier Stone"
   },
   "sidebar.news.doc.item/material/detail/6c702edfd5c26b621952b0aca32382aa": {
-    "message": "Snow-White Mane"
+    "message": "Pure White Mane"
   },
   "sidebar.news.doc.item/material/detail/6d2f3f23e80b0a6d6fd91773d1871666": {
-    "message": "Flame Blessing Crest (Modified)"
+    "message": "Crest of Fire Protection+"
   },
   "sidebar.news.doc.item/material/detail/6e9b7123b27d692149f4d19c8431692c": {
     "message": "Scroll of Dream and Reality"
@@ -2127,19 +2127,19 @@
     "message": "Animal Bone"
   },
   "sidebar.news.doc.item/material/detail/6f0038c783a589d4855018f02914b688": {
-    "message": "Scroll of Thunder"
+    "message": "Scroll of Lightning"
   },
   "sidebar.news.doc.item/material/detail/70107faa93ff6acf6db25435811e49d9": {
     "message": "Black Dye"
   },
   "sidebar.news.doc.item/material/detail/70b9358b03ba110a658cb75d6cafd569": {
-    "message": "Holy Crest [Holy Def Down] Custom"
+    "message": "Crest of Sanctity (Decreased Holy Resist)+"
   },
   "sidebar.news.doc.item/material/detail/71c9b1df17996aee6502d66aa6cfc65c": {
     "message": "White Wood"
   },
   "sidebar.news.doc.item/material/detail/71c9b382f7fba2046e373c3674d1370b": {
-    "message": "Demon Horn of the Messenger"
+    "message": "Demon Envoy's Horn"
   },
   "sidebar.news.doc.item/material/detail/73838e7c604f8de1068c0bf5def6cd42": {
     "message": "Steel Featherwork"
@@ -2151,13 +2151,13 @@
     "message": "Bone Pearl"
   },
   "sidebar.news.doc.item/material/detail/74549a7a024f119cda72314b532f7777": {
-    "message": "Keystone to Ruin"
+    "message": "Portcrystal to Ruin"
   },
   "sidebar.news.doc.item/material/detail/7458f869b8954cab98231cbc6b9cc419": {
     "message": "Pyroclastic Rock"
   },
   "sidebar.news.doc.item/material/detail/75fff80dc48c871a4c2f66e8007a72b0": {
-    "message": "Giant's Single Hide"
+    "message": "Giant Single Pelt"
   },
   "sidebar.news.doc.item/material/detail/76fbfb76ae1750bda17091e6821a7b03": {
     "message": "Simple Purification Crystal"
@@ -2166,7 +2166,7 @@
     "message": "Filament"
   },
   "sidebar.news.doc.item/material/detail/77ab2f341d7838e8509b4a7844b71817": {
-    "message": "Dragon Cotton Flower in the Temple Medicinal Garden"
+    "message": "Temple Garden Dragon Cotton"
   },
   "sidebar.news.doc.item/material/detail/77bdba53fd8dbd5dfbef15ad2b9ac7fb": {
     "message": "Bright Fire Wing"
@@ -2187,10 +2187,10 @@
     "message": "Fine Femur"
   },
   "sidebar.news.doc.item/material/detail/78a96a78623a35d9e53b697db4a0b347": {
-    "message": "Blazing Crown Horn"
+    "message": "Smoldering Crown Horn"
   },
   "sidebar.news.doc.item/material/detail/7a6dae33e60b0a28f58c9ce9383ee6ca": {
-    "message": "Memento Fiber <Megdosis Region>"
+    "message": "Memento Fiber (Megadosys District)"
   },
   "sidebar.news.doc.item/material/detail/7bb6385ef06205748cd2e7cc5be08b19": {
     "message": "Star Sphene"
@@ -2199,10 +2199,10 @@
     "message": "Unappraised Cloud Trinket (Soldier)"
   },
   "sidebar.news.doc.item/material/detail/7c31dc0b57de158476584b55cdd68e5f": {
-    "message": "Scaly Hide Engraved with Old Scars"
+    "message": "Scarred Lizardscale Pelt"
   },
   "sidebar.news.doc.item/material/detail/7c3440dde5c25fbfdd18ea3356c71c04": {
-    "message": "False Wings of the Pixie"
+    "message": "Pixie Mock Wing"
   },
   "sidebar.news.doc.item/material/detail/7d11ea0e6a50c7d0ad111ca9d50dfe7e": {
     "message": "Low-Grade Reinforced Armor"
@@ -2214,7 +2214,7 @@
     "message": "Giant Fur"
   },
   "sidebar.news.doc.item/material/detail/7de05b94fb9a153c742cc5fe660b47a1": {
-    "message": "Amber Dragon Scale"
+    "message": "Amber Dragonscale"
   },
   "sidebar.news.doc.item/material/detail/80cbf136e8391adfd75de409e5853694": {
     "message": "Envoy's Loathsome Tail"
@@ -2226,7 +2226,7 @@
     "message": "Fruit of Inspiration (Weaken)"
   },
   "sidebar.news.doc.item/material/detail/8238a4df3b1c57d320ff6c9881078ed8": {
-    "message": "Troll Blue Poison Moss"
+    "message": "Troll's Blue Poisonous Moss"
   },
   "sidebar.news.doc.item/material/detail/825221028c42192ecc9540a784e34225": {
     "message": "Cracked Black Horn"
@@ -2244,7 +2244,7 @@
     "message": "Reward Medal"
   },
   "sidebar.news.doc.item/material/detail/873c5477ecd90e3bf3759f3a250bb969": {
-    "message": "Dual-Resist Crest [Physical Attack & Physical Defense] (Modified)"
+    "message": "Crest of Double Resist (Lowered Strength/Defense)+"
   },
   "sidebar.news.doc.item/material/detail/87942d97d5f55d8cc119d32f3f9f7eb2": {
     "message": "Leather Cord"
@@ -2256,7 +2256,7 @@
     "message": "Unappraised Cloud Trinket (Emperor)"
   },
   "sidebar.news.doc.item/material/detail/89501ebfcefa2d5461d68e78101d7823": {
-    "message": "Magical Potion"
+    "message": "Magickal Potion"
   },
   "sidebar.news.doc.item/material/detail/8a1f5c47dc62a377ca19adba86b9bc72": {
     "message": "Fruit of Inspiration (Fearless)"
@@ -2265,13 +2265,13 @@
     "message": "White Bone Rock"
   },
   "sidebar.news.doc.item/material/detail/8ae4acf76ae251096b7c659072ac2c5b": {
-    "message": "Wet Black Feather"
+    "message": "Glossy Black Feather"
   },
   "sidebar.news.doc.item/material/detail/8b4abbf4730d67f4a7feed87927d7b00": {
-    "message": "Vulture Talon of Ruin"
+    "message": "Eagle's Damaged Talon"
   },
   "sidebar.news.doc.item/material/detail/8b8f7e3d2714b1e3d2487ccf4fb814c0": {
-    "message": "Demon Expeller Stone"
+    "message": "Fiend Expeller Stone"
   },
   "sidebar.news.doc.item/material/detail/8b9e1bdd4eebc4f735dd2727d0553a93": {
     "message": "Rosewood"
@@ -2283,13 +2283,13 @@
     "message": "Dark Clouds Smoky Quartz"
   },
   "sidebar.news.doc.item/material/detail/8e271b77076acdf9244327fd814f3230": {
-    "message": "Crest of Superior Magick (Freezing)+"
+    "message": "Crest of Superior Magick (Frozen)+"
   },
   "sidebar.news.doc.item/material/detail/8e9913421a8393eb74f58c4699c1631a": {
     "message": "Crest of Tar Prevention+"
   },
   "sidebar.news.doc.item/material/detail/8eb8065f17c36c25272251358ff38c0f": {
-    "message": "Relic Steel <Megdosis Region>"
+    "message": "Relic Steel (Megadosys District)"
   },
   "sidebar.news.doc.item/material/detail/9050e3c90ea8ed391061a16d62552207": {
     "message": "Orcish Cloth"
@@ -2298,7 +2298,7 @@
     "message": "Witch's Velvet"
   },
   "sidebar.news.doc.item/material/detail/910bc0bff9a2d91d03122237776cbd1e": {
-    "message": "Millennium Moss"
+    "message": "Thousand-Year Moss"
   },
   "sidebar.news.doc.item/material/detail/911ae8acaa330f44906e5ede59bd1747": {
     "message": "Ent Seed"
@@ -2307,7 +2307,7 @@
     "message": "Crest of Poison Prevention+"
   },
   "sidebar.news.doc.item/material/detail/92b15ea3028b15b6d983e6157c694a6d": {
-    "message": "Blue-Gray Dragon Scale"
+    "message": "Bluish Gray Dragonscale"
   },
   "sidebar.news.doc.item/material/detail/92cb6556b1aebd75b689856586642d97": {
     "message": "Gleipnir"
@@ -2334,7 +2334,7 @@
     "message": "Bone Meal"
   },
   "sidebar.news.doc.item/material/detail/96ee04b0647b31ad6f0f699fb0a1a4c3": {
-    "message": "Wriggling Living Tree Bark"
+    "message": "Writhing Live Bark"
   },
   "sidebar.news.doc.item/material/detail/97005aaf91cf4d9b6a2b8ab70a1f8317": {
     "message": "Bloodied Giant Tusk"
@@ -2370,28 +2370,28 @@
     "message": "Unappraised Snow Trinket (Soldier)"
   },
   "sidebar.news.doc.item/material/detail/9ab018f727acddd2107ff6b8467f7699": {
-    "message": "Sanct Sap"
+    "message": "Sancto Sap"
   },
   "sidebar.news.doc.item/material/detail/9b3f9337b62cfe642f796f64e2192335": {
     "message": "Dazzling Silver Plume"
   },
   "sidebar.news.doc.item/material/detail/9b51dc87ad301dad008006395c6b9f5d": {
-    "message": "Water Dragon's Sharp Fang"
+    "message": "Water Dragon Fang"
   },
   "sidebar.news.doc.item/material/detail/9bac34aca9daa30344f556a4818ee489": {
     "message": "Strong Thread"
   },
   "sidebar.news.doc.item/material/detail/9c2d88ccf519901151f8b9a29ad7edcd": {
-    "message": "Griffin's Glossy Feather"
+    "message": "Griffin Glossy Plume"
   },
   "sidebar.news.doc.item/material/detail/9c367e04fbd05c6210db73a2f8eb776b": {
     "message": "Beast Fur"
   },
   "sidebar.news.doc.item/material/detail/9d18b815cc84ff58952dd0f552198b15": {
-    "message": "Darkness Crest [Dark Def Down] Custom"
+    "message": "Crest of Twilight (Decreased Dark Resist)+"
   },
   "sidebar.news.doc.item/material/detail/9db44c4855f1f9ed87d72e847083f3ac": {
-    "message": "Water-Carved Unidentified Equipment [King]"
+    "message": "Unappraised Water Trinket (King)"
   },
   "sidebar.news.doc.item/material/detail/9e7f6ef2eb29f96bbd61c3851d4be580": {
     "message": "Ogre's Horn"
@@ -2412,7 +2412,7 @@
     "message": "Forbidden Gold Sand"
   },
   "sidebar.news.doc.item/material/detail/a533bc2d3ad45e9d68f3134a9ab408b0": {
-    "message": "Demon Dragon Jaw Thorn"
+    "message": "Evil Dragon's Chin Spike"
   },
   "sidebar.news.doc.item/material/detail/a5a3c2335a220044c82f76c50fc31907": {
     "message": "Scroll of Darkness"
@@ -2451,7 +2451,7 @@
     "message": "Tinctura"
   },
   "sidebar.news.doc.item/material/detail/aa49645d5a2ee4630f78fe4e04530412": {
-    "message": "Dragonkin Stone"
+    "message": "Dragon Slayer's Stone"
   },
   "sidebar.news.doc.item/material/detail/ab0c002316ead413575bf65301531725": {
     "message": "Unappraised Cloud Trinket (King)"
@@ -2490,28 +2490,28 @@
     "message": "Sequoia Wood"
   },
   "sidebar.news.doc.item/material/detail/b1189429d97adb50ed2f5f464b5eba97": {
-    "message": "Distorted Horn of Calamity"
+    "message": "Deformed Horn of Misfortune"
   },
   "sidebar.news.doc.item/material/detail/b27d9badde9f999ce3ebede1ed93f49e": {
-    "message": "Ogre Bristles"
+    "message": "Necrophagous Bristle"
   },
   "sidebar.news.doc.item/material/detail/b3a5e325543122eee4e82eb754581d37": {
     "message": "Bronze Tail Feather"
   },
   "sidebar.news.doc.item/material/detail/b3e99a8ded075de1c2e6f678c9580b75": {
-    "message": "Demon Bird Feather"
+    "message": "Demonic Fowl Feather"
   },
   "sidebar.news.doc.item/material/detail/b4a4b29c814bf04c137055808c5803ce": {
     "message": "Discolored Hard Horn"
   },
   "sidebar.news.doc.item/material/detail/b4ae60c8ad881e173fbb721aa94cbce2": {
-    "message": "Anti-Magic Satin"
+    "message": "Safeguarding Satin"
   },
   "sidebar.news.doc.item/material/detail/b4cd625e50d01b006f38bd773a2ba548": {
-    "message": "Large Caterpillar"
+    "message": "Giant Caterpillar"
   },
   "sidebar.news.doc.item/material/detail/b56fe261441f95a680e3dc0a48d84b3e": {
-    "message": "Void Pulsation"
+    "message": "Void's Heartbeat"
   },
   "sidebar.news.doc.item/material/detail/b5efcc39aa56f2fa1da437df3436ddf0": {
     "message": "Unappraised Cloud Trinket (General)"
@@ -2532,7 +2532,7 @@
     "message": "Brittle Sandstone"
   },
   "sidebar.news.doc.item/material/detail/b9dd1372da9818dbfc0cc56f15a62274": {
-    "message": "Lightning Blessing Crest (Modified)"
+    "message": "Crest of Lightning Protection+"
   },
   "sidebar.news.doc.item/material/detail/b9ef467ef50edcc431a600597bfdbf9c": {
     "message": "Silver Eye Ore"
@@ -2583,7 +2583,7 @@
     "message": "Water Purification Stone Powder"
   },
   "sidebar.news.doc.item/material/detail/c27f3f9e0d3f614e7cb35cd53b8de993": {
-    "message": "Crimson Dragon-Sculpted Scale"
+    "message": "Reddish Dragon Scale"
   },
   "sidebar.news.doc.item/material/detail/c302b4f2591d977017f5f13108d15c7c": {
     "message": "Sacred Flame Steel"
@@ -2604,13 +2604,13 @@
     "message": "Fruit of Inspiration (Harden)"
   },
   "sidebar.news.doc.item/material/detail/c5bf0df2a7a9113ae2a4308ad4ea8bf1": {
-    "message": "Thick Hard Bone"
+    "message": "Thick Bone"
   },
   "sidebar.news.doc.item/material/detail/c5d0fe0c78833066bd52e6158f0f007d": {
-    "message": "Blue Dye Fluid"
+    "message": "Blue Dye"
   },
   "sidebar.news.doc.item/material/detail/c5f7ccf2b62968a583d63026b03a8161": {
-    "message": "Chimera Goat Horn"
+    "message": "Goat Horn"
   },
   "sidebar.news.doc.item/material/detail/c5fb40111f4249a3f18d01143014b877": {
     "message": "Elemental Lace"
@@ -2625,10 +2625,10 @@
     "message": "Beast's Mane"
   },
   "sidebar.news.doc.item/material/detail/c7c8baf787e75962dcc5f7816483dd0a": {
-    "message": "Gold Mica"
+    "message": "Phlogopite"
   },
   "sidebar.news.doc.item/material/detail/c7e553508088a971ee74499f14bde115": {
-    "message": "/ Atonement Magic Crystal"
+    "message": "Demon Crystal of Atonement"
   },
   "sidebar.news.doc.item/material/detail/c7f6565e4eb9e1b597eda9969b7e1ecf": {
     "message": "Huge Dragon Bone Lump"
@@ -2652,7 +2652,7 @@
     "message": "Crest of Petrification Prevention+"
   },
   "sidebar.news.doc.item/material/detail/cb95513cffb888a28d53da546de5dd2b": {
-    "message": "Lock Leather"
+    "message": "Rock Leather"
   },
   "sidebar.news.doc.item/material/detail/cbacfabb87b45c9652880ed93de321c1": {
     "message": "War Demon's Ancestor Nasal Cartilage"
@@ -2673,7 +2673,7 @@
     "message": "Scroll of Great Strength"
   },
   "sidebar.news.doc.item/material/detail/cf70cd6356a265e216808a2230b1c144": {
-    "message": "Manticore Scorpion Tail"
+    "message": "Manticore's Scorpion Tail"
   },
   "sidebar.news.doc.item/material/detail/d0139a2ad37e715599cffc8ca1c0ca04": {
     "message": "Crest of Stifle Prevention+"
@@ -2682,22 +2682,22 @@
     "message": "Waterweed"
   },
   "sidebar.news.doc.item/material/detail/d0eaae87e48d705017db357d806846af": {
-    "message": "Demonic Slasher Stone"
+    "message": "Ogrekin Slasher Stone"
   },
   "sidebar.news.doc.item/material/detail/d10ad0bdbe8b8f03676f648ddc6f86f9": {
     "message": "Crest of Firm Protection+"
   },
   "sidebar.news.doc.item/material/detail/d1f53bb18aa72f2da6a328bc43cffe44": {
-    "message": "Ominous Horn"
+    "message": "Sinister Horn"
   },
   "sidebar.news.doc.item/material/detail/d3a3036ed00bdac5700b103e80fb854b": {
-    "message": "Angus Horn"
+    "message": "Angules Horn"
   },
   "sidebar.news.doc.item/material/detail/d3b621a0b366bc99f9d0f78ef68231ab": {
     "message": "Demonic Beast Snakeskin"
   },
   "sidebar.news.doc.item/material/detail/d48e93c68589594f13e9841c8c3c306a": {
-    "message": "Rainbow-Colored Eyebright Stone"
+    "message": "Rainbow Eye Gem"
   },
   "sidebar.news.doc.item/material/detail/d4b27889b9df51562df11afd15df6c00": {
     "message": "Undead Destroyer Stone"
@@ -2715,10 +2715,10 @@
     "message": "Crest of Blunt Impact+"
   },
   "sidebar.news.doc.item/material/detail/da720754d34540b182adfa33b45a8d25": {
-    "message": "Rock Cutter"
+    "message": "Rock-Cutter"
   },
   "sidebar.news.doc.item/material/detail/db7895e4bbbce3b02927fe9f1cb6c402": {
-    "message": "Sharp Back Spikes"
+    "message": "Sharp Back Spine"
   },
   "sidebar.news.doc.item/material/detail/dc5702af56655bc410fc145529f485f3": {
     "message": "Unappraised Flight Trinket (Emperor)"
@@ -2745,10 +2745,10 @@
     "message": "Animal Hunter Stone"
   },
   "sidebar.news.doc.item/material/detail/e158459384b5a175fd755f1550fad5b2": {
-    "message": "Phantom Beast Raw Meat"
+    "message": "Ambrosial Beast-Steak"
   },
   "sidebar.news.doc.item/material/detail/e1e428f0d4de0f62f260c0b9fdef8ccf": {
-    "message": "Rough Crocodile Hide"
+    "message": "Stiff Crocodile Skin"
   },
   "sidebar.news.doc.item/material/detail/e2e31897e6e202fb45835f758eb49f8e": {
     "message": "Black Skull"
@@ -2757,13 +2757,13 @@
     "message": "Fluttering Rags"
   },
   "sidebar.news.doc.item/material/detail/e314872659f3a91035e5f2aaed2b0c43": {
-    "message": "Magickal Constructs Destruction Gemstone"
+    "message": "Magickal Constructs Destruction Stone"
   },
   "sidebar.news.doc.item/material/detail/e39e36fc62c914a8050c5051883c530f": {
     "message": "Unidentified Dragon Trinket (High Scepter)"
   },
   "sidebar.news.doc.item/material/detail/e4aa8ceec95834d47a8e8ae5a2555786": {
-    "message": "/ War Ogre Origin Fang"
+    "message": "War Demon Ancestor's Large Tusk"
   },
   "sidebar.news.doc.item/material/detail/e4f72bab1c71c66b7aee47e73f9e2811": {
     "message": "Sandcrystal"
@@ -2796,13 +2796,13 @@
     "message": "Polishing Sand"
   },
   "sidebar.news.doc.item/material/detail/ea6a1bddc82dd2afda6265e81182275e": {
-    "message": "Demon Lion's Great Mane"
+    "message": "Magick Lion's Large Mane"
   },
   "sidebar.news.doc.item/material/detail/eb9a99bc44897733656c1893f3775d82": {
     "message": "Forest Chernozem"
   },
   "sidebar.news.doc.item/material/detail/ebb32a439dfc4e710832b8d4dce6e06a": {
-    "message": "Fangs of a Skeleton Wolf"
+    "message": "Undead Wolf's Fang"
   },
   "sidebar.news.doc.item/material/detail/ebfad453506c11d61dd43e526a869343": {
     "message": "Bitterblack Orb"
@@ -2829,7 +2829,7 @@
     "message": "Crest of Frail Prevention+"
   },
   "sidebar.news.doc.item/material/detail/f282f93652793d555a8ea6bf73910c31": {
-    "message": "Cockatrice Amniotic Fluid"
+    "message": "Cockatrice Liquor"
   },
   "sidebar.news.doc.item/material/detail/f2842d72dd5c028a7e04bd934ad4b87d": {
     "message": "Gusty Winds Stone"
@@ -2868,7 +2868,7 @@
     "message": "Unappraised Water Trinket (Emperor)"
   },
   "sidebar.news.doc.item/material/detail/f897f3ce0cfc23202c4f500e5b2c042a": {
-    "message": "Large Feather Dancing on the Battlefield"
+    "message": "War Dancing Large Feather"
   },
   "sidebar.news.doc.item/material/detail/f98650e1908e4090e6346321d891851a": {
     "message": "Winged Slayer's Stone"
@@ -2877,7 +2877,7 @@
     "message": "Still-Beating Heart"
   },
   "sidebar.news.doc.item/material/detail/f9b855290b399a0d08a0917d5416f2af": {
-    "message": "Canyon Spring Water"
+    "message": "Valley Spring Water"
   },
   "sidebar.news.doc.item/material/detail/fb0b815b24122de3e18f59bd4941a2fa": {
     "message": "Behemoth Fang"
@@ -2889,13 +2889,13 @@
     "message": "Unappraised Flight Trinket (King)"
   },
   "sidebar.news.doc.item/material/detail/fc6c9dd193f5621baa655ffe7966b40a": {
-    "message": "Wet Skin of the Black Eagle"
+    "message": "Moist Black Leather"
   },
   "sidebar.news.doc.item/material/detail/fcbe0fb2c6e1489a7c472a261756e385": {
     "message": "Scroll of the Starry Sky"
   },
   "sidebar.news.doc.item/material/detail/fe4f00750492f25ba92af2db994a768f": {
-    "message": "Composite Gold Thread"
+    "message": "Gold Thread"
   },
   "sidebar.news.doc.item/material/detail/fec7c2981beb6adaee52a7c0647bc34b": {
     "message": "Crest of Drowning+"
@@ -2904,7 +2904,7 @@
     "message": "Scroll of Sorcery"
   },
   "sidebar.news.doc.item/material/detail/ffc4bb93df7ef8fc717fa2a291b08c72": {
-    "message": "Darkness-filled Black Claw"
+    "message": "Dark-filled Black Claw"
   },
   "sidebar.news.doc.item/material/detail/ffda1a103a69967e2c759b5382096e46": {
     "message": "Harpy Pinion"
@@ -2913,10 +2913,10 @@
     "message": "Usable Item Details"
   },
   "sidebar.news.doc.item/useitem/detail/0cac0f740e218824c9f4bad6bc2626e9": {
-    "message": "White Dragon Elixir"
+    "message": "White Dragon Miracle Cure"
   },
   "sidebar.news.doc.item/useitem/detail/0f1a635f2c0abc77ee405be2652c6747": {
-    "message": "Superior Anti-Corruption Medicine"
+    "message": "Superior Corruption Preventative"
   },
   "sidebar.news.doc.item/useitem/detail/1a8b5c9c338a2d92c3dc98a95cedb937": {
     "message": "Artisan's Pickaxe"
@@ -2958,7 +2958,7 @@
     "message": "Key of Dragon Force"
   },
   "sidebar.news.doc.item/useitem/detail/da7cb991f2b11db55233f7e346fdfae0": {
-    "message": "Bonus Dungeon Ticket [XP]"
+    "message": "Bonus Dungeon Ticket (XP)"
   },
   "sidebar.news.doc.item/useitem/detail/e110dbee0059121d4b8e4c2c3999e1f7": {
     "message": "Key of Jewelry"

@@ -9,6 +9,7 @@ import { parse } from 'parse5';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const archRoot = path.join(root, 'archive');
+const recoverRoot = path.join(root, 'recovered');
 const newsRoot = path.join(archRoot, 'lestanianews');
 const imgHostRoot = path.join(archRoot, 'img_host');
 const docsDir = path.join(root, 'docs');
@@ -177,6 +178,10 @@ function resolveArchiveAsset(src, fromRel) {
   const disk = path.join(archRoot, rel);
   if (fs.existsSync(disk) && fs.statSync(disk).isFile()) {
     return { rel, disk };
+  }
+  const rec = path.join(recoverRoot, rel);
+  if (fs.existsSync(rec) && fs.statSync(rec).isFile()) {
+    return { rel, disk: rec };
   }
   return { missing: '/' + rel };
 }

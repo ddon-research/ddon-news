@@ -575,6 +575,87 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 .pm-main ._parts_ui_itemPanel a { color: #cac8c8; text-decoration: none; }
 .pm-main ._parts_ui_itemPanel a:hover { color: #fff; text-decoration: none; }
 .pm-main ._parts_ui_itemPanel .item_icon img { max-width: none; }
+.pm-main ._parts_ui_itemPanel .item_icon .missing-img {
+  display: block;
+  width: 35px;
+  height: 35px;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 2px;
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.1;
+  text-align: center;
+  word-break: break-all;
+}
+
+/* ---- static non-navigable buttons (.news-static-action replacing javascript:void(0)) ---- */
+._parts_ui_moreBtn .news-static-action {
+  width: 154px;
+  height: 32px;
+  text-indent: -9999px;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_ui_moreBtn.jpg) no-repeat top left;
+  display: block;
+}
+._parts_ui_moreBtn .news-static-action:hover { background-position: -154px 0; }
+._parts_ui_good .good_btn .news-static-action {
+  width: 86px;
+  height: 28px;
+  display: block;
+  text-indent: -9999px;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_ui_good.png) no-repeat 0 -25px;
+}
+._parts_ui_good .good_btn .news-static-action:hover { background-position: -88px -25px; }
+._parts_ui_good.sm .good_btn .news-static-action {
+  width: 22px;
+  height: 28px;
+  display: block;
+  text-indent: -9999px;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_ui_good@2x.png) no-repeat 4px 4px;
+  background-size: 351px 54px;
+}
+._parts_ui_good.sm .good_btn .news-static-action:hover { background-position: -21px 4px; }
+._parts_ui_btn .news-static-action {
+  width: 100%;
+  height: 33px;
+  display: block;
+  font-size: 95%;
+  color: #cac8c8;
+}
+._parts_ui_btn .news-static-action:hover .ui_btn_left { background-position: 0 -99px; }
+._parts_ui_btn .news-static-action:hover .ui_btn_right { background-position: -33px -99px; }
+._parts_ui_btn .news-static-action:hover .ui_btn_center { background-position: 0 -66px; }
+.screenshot_List_catgry .news-static-action {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #1b1b1b;
+  color: #b4b4b4;
+  font-size: 80%;
+  border-radius: 3px;
+  margin: 0 5px 0 0;
+}
+.screenshot_List_catgry .news-static-action:hover { color: #fff; }
+._parts_ui_defultTab li .news-static-action {
+  width: 95%;
+  display: table-cell;
+  vertical-align: middle;
+  font-size: 80%;
+  color: #d5d4d4;
+  background: linear-gradient(to bottom, rgba(69, 69, 69, 1) 0%, rgba(22, 22, 22, 1) 100%);
+  height: 32px;
+  border-radius: 2px;
+  box-shadow: rgba(250, 247, 250, 0.07) 2px 2px 2px 1px inset;
+}
+._parts_ui_defultTab li .news-static-action:hover {
+  background: linear-gradient(to bottom, rgba(45, 45, 45, 1) 0%, rgba(22, 22, 22, 1) 99%);
+}
+._parts_ui_defultTab li .news-static-action.active {
+  color: #fff;
+  background: linear-gradient(to bottom, rgba(136, 136, 136, 1) 0%, rgba(80, 80, 80, 1) 99%);
+}
 .pm-main ._parts_ui_item_date table,
 .pm-main ._parts_informationArticle table:not(.layout) {
   width: 100%;

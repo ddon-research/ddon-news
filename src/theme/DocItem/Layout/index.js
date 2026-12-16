@@ -47,12 +47,12 @@ export default function DocItemLayout({ children }) {
     if (!root) return undefined;
     const cleanups = [];
 
-    const showOfflineNotice = (form) => {
-      let note = form.parentElement?.querySelector(':scope > .news-offline-note');
+    const showOfflineNotice = (anchor) => {
+      let note = anchor.parentElement?.querySelector(':scope > .news-offline-note');
       if (!note) {
         note = document.createElement('p');
         note.className = 'news-offline-note';
-        form.insertAdjacentElement('afterend', note);
+        anchor.insertAdjacentElement('afterend', note);
       }
       note.textContent = words.offlineSearchNotice;
       note.style.display = 'block';
@@ -76,6 +76,19 @@ export default function DocItemLayout({ children }) {
         btn.addEventListener('click', onClick);
         cleanups.push(() => btn.removeEventListener('click', onClick));
       }
+    }
+
+    const moreActions = [
+      ...root.querySelectorAll('._parts_ui_moreBtn .news-static-action, .seachResult_foot ._parts_ui_btn .news-static-action'),
+    ];
+    for (const btn of moreActions) {
+      const box = btn.closest('._parts_ui_moreBtn, .seachResult_foot') || btn;
+      const onClick = (e) => {
+        e.preventDefault();
+        showOfflineNotice(box);
+      };
+      btn.addEventListener('click', onClick);
+      cleanups.push(() => btn.removeEventListener('click', onClick));
     }
 
     return () => {
