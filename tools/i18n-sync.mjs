@@ -268,7 +268,7 @@ function processMdx(src, onText, tr) {
       .replace(/<\/span>\s*】/g, '</span> ]')
       .replace(/(\(\d+\))、\s*/g, '$1, ')
       .replace(
-        /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:members|manual|shop|starting)\/)(?!en\/)([^"]*)"/g,
+        /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:members|manual|shop|starting|netcafe)\/)(?!en\/)([^"]*)"/g,
         'href="$1en/$2"'
       );
   }

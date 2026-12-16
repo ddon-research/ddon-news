@@ -17,6 +17,18 @@ export default function CrossSiteDropdown({ type: _type, site, isCurrent = false
 
   const renderLink = (item) => {
     const text = labelOf(item);
+    if (item.externalUrl) {
+      return (
+        <a
+          href={item.externalUrl + (locale === 'en' ? 'en/' : '')}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setOpen(false)}
+        >
+          {text}
+        </a>
+      );
+    }
     if (isCurrent) {
       return (
         <Link to={item.to} onClick={() => setOpen(false)}>
@@ -48,7 +60,7 @@ export default function CrossSiteDropdown({ type: _type, site, isCurrent = false
             {entry.items?.length ? (
               <ul className="pm-gnavi-shop-sub">
                 {entry.items.map((sub) => (
-                  <li key={sub.to}>{renderLink(sub)}</li>
+                  <li key={sub.to || sub.externalUrl}>{renderLink(sub)}</li>
                 ))}
               </ul>
             ) : null}
@@ -59,7 +71,7 @@ export default function CrossSiteDropdown({ type: _type, site, isCurrent = false
   } else {
     const entries = navData[site] || [];
     menuBody = entries.map((item) => (
-      <li key={item.to} className="pm-gnavi-shop-item">
+      <li key={item.to || item.externalUrl} className="pm-gnavi-shop-item">
         {renderLink(item)}
       </li>
     ));

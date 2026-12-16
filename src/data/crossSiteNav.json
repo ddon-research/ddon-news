@@ -379,6 +379,12 @@
       "to": "/starting/netcafe",
       "ja": "公認ネットカフェ",
       "en": "Certified Net Cafe"
+    },
+    {
+      "externalUrl": "https://ddon-research.github.io/ddon-netcafe/",
+      "netcafeTo": "/",
+      "ja": "公認ネットカフェサイト",
+      "en": "Official Net Cafe"
     }
   ],
   "news": [
