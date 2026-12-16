@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+/*
+ *
+ *   parts.common.css
+ *
+ * ・_parts_box
+ * ・_parts_globalNavSP
+*/
+
+/*================================================================================================*/
+
+/*
+ *
+ * $_parts_box
+ *
+ *
+*/
+._parts_box{
+	width:100%;
+	border-radius:6px;
+	background:#191919;
+	box-shadow: 0 0 4px rgba(0,0,0,0.7);
+}
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px) {
+	._parts_box{
+		border-radius:0;
+		box-shadow:none;
+	}
+}
+
+
+/*
+ *
+ * $_parts_globalNavSP
+ *
+ *
+*/
+._parts_globalNavSP {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: auto;
+  height: auto;
+  z-index: 2;
+}
+._parts_globalNavSP .drawer {
+  background: #666;
+  position: absolute;
+  top: 0;
+  right: auto;
+  bottom: 0;
+  left: auto;
+  width: 240px;
+  height: auto;
+  overflow: auto;
+  /**/
+  -webkit-overflow-scrolling: touch;
+  -webkit-transition: width 0.3s ease;
+  -moz-transition: width 0.3s ease;
+  -ms-transition: width 0.3s ease;
+  -o-transition: width 0.3s ease;
+  transition: width 0.3s ease;
+  /**/
+  left: 0;
+  z-index: 1;
+}

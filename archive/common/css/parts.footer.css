@@ -1,0 +1,172 @@
+@charset "UTF-8";
+
+/*
+ *
+ *   parts.footer.css
+ *
+ * ・_parts_footerLink
+ * ・_parts_footer
+ * ・_parts_footerCredit
+ *
+*/
+
+/*================================================================================================*/
+
+/*
+ *
+ * $_parts_footerLink
+ *
+ *
+*/
+._parts_footerLink{
+	width:100%;
+	height:30px;
+	padding:6px 0 5px;
+	overflow: hidden;
+	position: relative;
+	background:#191919;
+	border:1px solid #302f2f;
+	border-width:0 0 1px;
+}
+	._parts_footerLink ul{
+		position: relative;
+		left: 50%;
+		float: left;
+	}
+	._parts_footerLink li{
+		padding:0 15px 0 0;
+		float:left;
+		position: relative;
+		left: -50%;
+		float: left;
+	}
+	._parts_footerLink li a{
+		color:#dedddd;
+		font-size:12px;
+		text-align:left;
+		padding:5px 10px 5px 15px;
+		display:block;
+		-webkit-transition-property: all;
+		-webkit-transition-duration: 0.2s;
+		-webkit-transition-timing-function: linear;
+		transition-property: all;
+		transition-duration: 0.2;
+		transition-timing-function: linear;
+		background:url(../img/parts/_parts_footerLink.png) no-repeat center left;
+	}
+	
+	._parts_footerLink a:hover{
+		color:#a39a72;
+	}
+
+/* 横幅 730px以下 */
+@media screen and (max-width: 729px) {
+._parts_footerLink{
+	height:60px;
+	padding:0;
+}
+	._parts_footerLink ul{
+		float:none;
+	}
+	._parts_footerLink li{
+		width:50%;
+		position:inherit;
+		box-sizing:border-box;
+		border:1px solid #302f2f;
+		border-width:1px 1px 0 0;
+		padding:0 0 0 0;
+	}
+	._parts_footerLink li a{
+		width:100%;
+		text-align:center;
+		font-size:11px;
+		background:none;
+		padding:5px 0;
+	}
+}
+/*
+ *
+ * $_parts_footer
+ *
+ *
+*/
+._parts_footer{
+	width:100%;
+	padding:20px 0 0;
+	height:130px;
+	background:#191919;
+	overflow: hidden;
+	position: relative;
+}
+	._parts_footer ul{
+		position: relative;
+		left: 50%;
+		float: left;
+	}
+	._parts_footer li{
+		padding:0 10px;
+		float:left;
+		position: relative;
+		left: -50%;
+		float: left;
+	}
+	
+	._parts_footer .ps4{
+		width:178px;
+	}
+	._parts_footer .ps3{
+		width:110px;
+	}
+	._parts_footer .windows{
+		width:160px;
+	}
+	._parts_footer .cero{
+		width:32px;
+	}
+
+/* 横幅 730px以下 */
+@media screen and (max-width: 729px) {
+._parts_footer{
+	padding:10px 0 25px;
+	height:110px;
+}
+	._parts_footer li{
+		padding:0 5px;
+	}
+	._parts_footer .ps4{
+		width:89px;
+	}
+	._parts_footer .ps3{
+		width:55px;
+	}
+	._parts_footer .windows{
+		width:80px;
+	}
+	._parts_footer .cero{
+		width:16px;
+	}
+}
+/*
+ *
+ * $_parts_footerCredit
+ *
+ *
+*/
+._parts_footerCredit{
+	width:700px;
+	height:45px;
+	clear:both;
+	padding:15px 0 0;
+	margin:0 auto;
+	background:url(../img/parts/_parts_footerCredit.jpg) no-repeat center left;
+}
+
+/* 横幅 730px以下 */
+@media screen and (max-width: 729px) {
+._parts_footerCredit{
+	width:263px;
+	height:65px;
+	background:url(../img/parts/_parts_footerCredit@2x.jpg) no-repeat center left;
+	background-size:263px 65px;
+}
+}

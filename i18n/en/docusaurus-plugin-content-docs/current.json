@@ -1,0 +1,3110 @@
+{
+  "sidebar.news.category.レスタニアニュース": {
+    "message": "Lestania News"
+  },
+  "sidebar.news.doc.トップ": {
+    "message": "Top"
+  },
+  "sidebar.news.category.スクリーンショット": {
+    "message": "Screenshots"
+  },
+  "sidebar.news.doc.ギャラリー": {
+    "message": "Gallery"
+  },
+  "sidebar.news.category.アイテム": {
+    "message": "Item"
+  },
+  "sidebar.news.category.武器": {
+    "message": "Weapons"
+  },
+  "sidebar.news.doc.片手剣": {
+    "message": "Sword"
+  },
+  "sidebar.news.doc.盾": {
+    "message": "Shield"
+  },
+  "sidebar.news.doc.大剣": {
+    "message": "Greatsword"
+  },
+  "sidebar.news.doc.大盾": {
+    "message": "Greatshield"
+  },
+  "sidebar.news.doc.ロッド": {
+    "message": "Rod"
+  },
+  "sidebar.news.doc.ダガー": {
+    "message": "Daggers"
+  },
+  "sidebar.news.doc.弓": {
+    "message": "Bow"
+  },
+  "sidebar.news.doc.魔道篭手": {
+    "message": "Magick Gauntlets"
+  },
+  "sidebar.news.doc.魔道弓": {
+    "message": "Magick Bow"
+  },
+  "sidebar.news.doc.杖": {
+    "message": "Staff"
+  },
+  "sidebar.news.doc.大杖": {
+    "message": "Archistaff"
+  },
+  "sidebar.news.doc.精霊槍": {
+    "message": "Spirit Lance"
+  },
+  "sidebar.news.doc.魔道剣": {
+    "message": "Magick Sword"
+  },
+  "sidebar.news.category.防具": {
+    "message": "Armor"
+  },
+  "sidebar.news.doc.頭防具": {
+    "message": "Head Armor"
+  },
+  "sidebar.news.doc.胴アーマー": {
+    "message": "Torso Armor"
+  },
+  "sidebar.news.doc.胴ウェア": {
+    "message": "Torso Clothing"
+  },
+  "sidebar.news.doc.腕防具": {
+    "message": "Arm Armor"
+  },
+  "sidebar.news.doc.脚アーマー": {
+    "message": "Leg Armor"
+  },
+  "sidebar.news.doc.脚ウェア": {
+    "message": "Leg Clothing"
+  },
+  "sidebar.news.doc.オーバーウェア": {
+    "message": "Overwear"
+  },
+  "sidebar.news.doc.ジュエリー": {
+    "message": "Jewelry"
+  },
+  "sidebar.news.doc.ランタン": {
+    "message": "Lantern"
+  },
+  "sidebar.news.doc.一式装備": {
+    "message": "Full-Body Armor"
+  },
+  "sidebar.news.category.素材": {
+    "message": "Material"
+  },
+  "sidebar.news.doc.金属": {
+    "message": "Metal"
+  },
+  "sidebar.news.doc.鉱石": {
+    "message": "ore|mineral|crystal"
+  },
+  "sidebar.news.doc.砂材": {
+    "message": "Sand"
+  },
+  "sidebar.news.doc.布": {
+    "message": "Cloth"
+  },
+  "sidebar.news.doc.糸": {
+    "message": "String"
+  },
+  "sidebar.news.doc.毛": {
+    "message": "Fur"
+  },
+  "sidebar.news.doc.皮": {
+    "message": "Skin"
+  },
+  "sidebar.news.doc.骨": {
+    "message": "Bone"
+  },
+  "sidebar.news.doc.牙": {
+    "message": "Fang"
+  },
+  "sidebar.news.doc.角": {
+    "message": "Horn"
+  },
+  "sidebar.news.doc.羽": {
+    "message": "Feather"
+  },
+  "sidebar.news.doc.宝石": {
+    "message": "Gem"
+  },
+  "sidebar.news.doc.草": {
+    "message": "Grass"
+  },
+  "sidebar.news.doc.キノコ": {
+    "message": "mushroom"
+  },
+  "sidebar.news.doc.木材": {
+    "message": "Lumber"
+  },
+  "sidebar.news.doc.液体": {
+    "message": "Liquid"
+  },
+  "sidebar.news.doc.巻物": {
+    "message": "Scroll"
+  },
+  "sidebar.news.doc.肉": {
+    "message": "meat|flesh"
+  },
+  "sidebar.news.doc.その他": {
+    "message": "Other"
+  },
+  "sidebar.news.doc.クレスト：武器": {
+    "message": "Crest: Weapons"
+  },
+  "sidebar.news.doc.クレスト：防具": {
+    "message": "Crest: Armor"
+  },
+  "sidebar.news.doc.精錬材：武器": {
+    "message": "Refining Material: Weapons"
+  },
+  "sidebar.news.doc.精錬材：防具": {
+    "message": "Refining Material: Armor"
+  },
+  "sidebar.news.doc.染料": {
+    "message": "Dye"
+  },
+  "sidebar.news.doc.鑑定ジュエリー": {
+    "message": "Appraised Jewelry"
+  },
+  "sidebar.news.doc.地域素材": {
+    "message": "Regional Material"
+  },
+  "sidebar.news.doc.特質材": {
+    "message": "Special Material"
+  },
+  "sidebar.news.doc.ポーンの閃き": {
+    "message": "Pawn Inspiration"
+  },
+  "sidebar.news.doc.使用アイテム": {
+    "message": "Usable Items"
+  },
+  "sidebar.news.category.ワールドクエスト": {
+    "message": "World Quest"
+  },
+  "sidebar.news.doc.一覧で探す": {
+    "message": "Browse List"
+  },
+  "sidebar.news.doc.報酬から探す": {
+    "message": "Search by Reward"
+  },
+  "sidebar.news.category.武器詳細": {
+    "message": "Weapon Details"
+  },
+  "sidebar.news.doc.item/weapon/detail/013bf87367b961e9945a8aedeebd4b1e": {
+    "message": "Rousing Schlucht Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/02100b522d0a2c1a903f78276979d389": {
+    "message": "Hero's Ranger Hands"
+  },
+  "sidebar.news.doc.item/weapon/detail/0282112be7e558ab4a8a6a52b0c483ba": {
+    "message": "Magicka Shapur"
+  },
+  "sidebar.news.doc.item/weapon/detail/02af2a8ece82ea6bbcf4d99911cf2f8d": {
+    "message": "Solitary's Snipe Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/03dad2146ad351d321905da856b1742d": {
+    "message": "Fierte Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/043f6097885f52895f5489197e2abb07": {
+    "message": "Spirit's Archistaff"
+  },
+  "sidebar.news.doc.item/weapon/detail/06e22dbea062600ab7fc8395fd42a978": {
+    "message": "Rousing Schlucht Guard"
+  },
+  "sidebar.news.doc.item/weapon/detail/07c21548b0f58c57c03c9935eecb91f1": {
+    "message": "Puissance Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/08497b94f07a7f0fd90caedfbff1413f": {
+    "message": "Red Dawn's Steel Saber"
+  },
+  "sidebar.news.doc.item/weapon/detail/0900ccd46fcf4f21570661c8285915a2": {
+    "message": "Fire King's Archistaff"
+  },
+  "sidebar.news.doc.item/weapon/detail/098d7159c9da74911a6cedc51f22b430": {
+    "message": "Espadon of Orage"
+  },
+  "sidebar.news.doc.item/weapon/detail/099df084b6085e0b4c3119127a623305": {
+    "message": "Red Dawn's Steel Guard"
+  },
+  "sidebar.news.doc.item/weapon/detail/0ad77afd573bc8d67ca355dcd1b372a5": {
+    "message": "Rod of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/0ae3f52264729572b4aa18097e729af3": {
+    "message": "Hero's Assault Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/0b863a1e2abcc1c6afe16aef4f3b17ab": {
+    "message": "Red Dawn's Steel Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/0cc6bf24aa53e225ec6a9692341af9d8": {
+    "message": "Solitary Ranger's Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/0e1d920f9aeab315107b85fd19087d5b": {
+    "message": "Fire King's Magick Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/0eb3679620b05823ccff22839f6842bf": {
+    "message": "Solitary Snipe Arrow"
+  },
+  "sidebar.news.doc.item/weapon/detail/0fbaef22b571423ac50ba355b8c1c2d3": {
+    "message": "Solitary Magick Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/0fef92c97a445d0a18b460f34bee8786": {
+    "message": "Keyumars Glinz"
+  },
+  "sidebar.news.doc.item/weapon/detail/1027b5980e163e6435b3f41a87a73e78": {
+    "message": "Rousing Schlucht Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/10d707be8999143d30983fa1bdd42658": {
+    "message": "Krater"
+  },
+  "sidebar.news.doc.item/weapon/detail/115059ee41e3391e2a6eb391e82943ee": {
+    "message": "Edge of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/1186fe288e1a525ee6d629d009eff399": {
+    "message": "Dúva's Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/1363677e27fb74b829a2ab75dcb22ccc": {
+    "message": "Shield of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/15f6d76a2d32ddd5cb1c65a50222b8a8": {
+    "message": "Solitary Magick Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/16a64f2936f90462a0739ac8671ee650": {
+    "message": "Blackshatter Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/18f03346d1a255764c48c02584974bfd": {
+    "message": "Fallen Truth"
+  },
+  "sidebar.news.doc.item/weapon/detail/19d05c61631c889b13cf181fc2761940": {
+    "message": "Daggers of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/1b093fd43c2fa87cd2424cb905724a73": {
+    "message": "Saber of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/1b9827fc6a291c987716cca251c47a24": {
+    "message": "Magick Gauntlet of the Spirit"
+  },
+  "sidebar.news.doc.item/weapon/detail/1c4464f9f299b28636034a536b879e19": {
+    "message": "Solitary Assault Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/1c5d372b58a869820873bbdc10216298": {
+    "message": "Fire King's Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/2009068573e6fe3d64be171dc26d6b50": {
+    "message": "Blackshatter Magick Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/206d61b8cbcf2fdacff43eb42ec7aa37": {
+    "message": "Dina Soliferreum"
+  },
+  "sidebar.news.doc.item/weapon/detail/2109fa191157026e0ea841b1b2642381": {
+    "message": "Rousing Schlucht Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/2115d98312678d8d8c834a40d4957241": {
+    "message": "Rousing Schlucht Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/22778b1caef0e42adb916e70dc98881e": {
+    "message": "Solitary Ranger's Hands"
+  },
+  "sidebar.news.doc.item/weapon/detail/25a6b17b20d735a45939892a993f7f77": {
+    "message": "Staff of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/277f64fc46dd3402158d04422899c234": {
+    "message": "White Wings' Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/29dce341cfc94554ce4bcd5f35f5a5db": {
+    "message": "Rousing Schlucht Shooter"
+  },
+  "sidebar.news.doc.item/weapon/detail/2a0af05b2d5897f37377a5b0d8888578": {
+    "message": "Solitary's Snipe Lance"
+  },
+  "sidebar.news.doc.item/weapon/detail/2a0efb963e87ea59c38af7dc69bb6f58": {
+    "message": "White Wings' Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/2ae29c6336255c884745ee9cae8ea3d6": {
+    "message": "Cane of Lumiere"
+  },
+  "sidebar.news.doc.item/weapon/detail/2b408461bc5a4e2edc6034876fc918ef": {
+    "message": "Brave Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/2b7890ea46853411f90d5a9f5ea49a89": {
+    "message": "Saar's Vessel"
+  },
+  "sidebar.news.doc.item/weapon/detail/2c50df6ee4a10e9f0089e7a8d151a5d6": {
+    "message": "Sagesse Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/2dfc6931cdd5129a258be8c7886e1ee8": {
+    "message": "Edge of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/2f32e240ef5da214d23ba1578c3581fe": {
+    "message": "Savage Courage Magick Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/2fc0866eb23c6337758f8b01df878c65": {
+    "message": "White Wings' Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/2fc0ff641bc138b352b2b67a881f46e8": {
+    "message": "White Wings's Magick Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/30770d43297eba025ff5fc7085713a99": {
+    "message": "Ideal Scimitar"
+  },
+  "sidebar.news.doc.item/weapon/detail/308eb6a0020902769198daabb84702ed": {
+    "message": "Spirit's Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/30e95c23acba70223423ce4362126056": {
+    "message": "Guard of Ghirkud"
+  },
+  "sidebar.news.doc.item/weapon/detail/32032762be1fb51a9d9556300700298d": {
+    "message": "Savage Courage Magick Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/327c36e325aa455d1246cc5e8784c7ff": {
+    "message": "Staff of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/355df720860e5e879390df7795ff96f8": {
+    "message": "Farzaneh Guard"
+  },
+  "sidebar.news.doc.item/weapon/detail/35725790e11785f14dbc144df255ba02": {
+    "message": "Solitary Assault Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/36a2fcc0b9888b9f881835a81dd43410": {
+    "message": "Golden Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/37e493bd8efee18d31311b1a0e977957": {
+    "message": "Savage Courage Ranger Hands"
+  },
+  "sidebar.news.doc.item/weapon/detail/384a94918d328ea036193773585c8235": {
+    "message": "Hand of Kurts"
+  },
+  "sidebar.news.doc.item/weapon/detail/3951f431ec8691ceba1fec539882a223": {
+    "message": "Purgatoire"
+  },
+  "sidebar.news.doc.item/weapon/detail/39f2e44f2d43e4b2f199cc96455becc0": {
+    "message": "Blackshatter Magick Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/3a1c6a3910cb4c80eb1499e95b7c7e42": {
+    "message": "Garip's Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/3b83f6e9e77f51f64edc2bd2a5bb07b7": {
+    "message": "Youches' Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/3c46d80b140fb0851d714eba643d9e44": {
+    "message": "Savage Courage Ranger Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/3d4e39bb33e75467263aed496809da5b": {
+    "message": "Blade of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/3e40a651bd1619ddd263a297814e5103": {
+    "message": "Chaleur"
+  },
+  "sidebar.news.doc.item/weapon/detail/3e571e87ec7fc5fbb57410b729fe84df": {
+    "message": "Cruel Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/3f91ba4c4c10cd38724921a9b67fb6c8": {
+    "message": "White Wings' Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/4088f20cd276e36b986946ad0aa46854": {
+    "message": "Explosion"
+  },
+  "sidebar.news.doc.item/weapon/detail/42a36228f0666572845d572fe7b17301": {
+    "message": "White Wings's Magick Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/434236880bbcf8724749a473a719734f": {
+    "message": "Raoxshna's Veil"
+  },
+  "sidebar.news.doc.item/weapon/detail/4410b65f9d9d7eed486c4d390ba06d67": {
+    "message": "Zarrin-dokht Axe"
+  },
+  "sidebar.news.doc.item/weapon/detail/4528cdcf6c7505727bc639ec7c2303f1": {
+    "message": "Patlat Edge"
+  },
+  "sidebar.news.doc.item/weapon/detail/460eb931db56adabf6fbce121d8ef481": {
+    "message": "Savage Courage Snipe dagger"
+  },
+  "sidebar.news.doc.item/weapon/detail/4889c10e6ba12a6be92b25d99b0e806a": {
+    "message": "White Wings' Greatsword"
+  },
+  "sidebar.news.doc.item/weapon/detail/49ba7fa8b5e55f13d0df1887794016ba": {
+    "message": "Chained Wall of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/4b690cef4da59268ee784a27eb16677b": {
+    "message": "Irade of Pavese"
+  },
+  "sidebar.news.doc.item/weapon/detail/4c7db7d17be37a694ea53baa528d61a6": {
+    "message": "Red Dawn's Steel Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/4dc13da936ab9ec32d9a8d87c929daa8": {
+    "message": "Savage Courage Assault Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/4ef69d2e4dae5930948a58daf379aab0": {
+    "message": "Golden Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/4fb36d75f460481dd2b62ece88a65c9b": {
+    "message": "Lance of Kapran"
+  },
+  "sidebar.news.doc.item/weapon/detail/507b9a1030ded1659873512996d21b77": {
+    "message": "Altinon Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/51b3c1d831528646e99f82d62dde605c": {
+    "message": "Fire King's Magick Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/51d9800070e5014e5afbb92796afe8ee": {
+    "message": "Spirit's Greatsword"
+  },
+  "sidebar.news.doc.item/weapon/detail/52023e99db6e6c531a0c7bcde05e238e": {
+    "message": "Daggers of Ombre"
+  },
+  "sidebar.news.doc.item/weapon/detail/53125a7f61278a4a831ab7e44e3dac01": {
+    "message": "Red Dawn's Steel Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/544610d75338dd976515b0753132ec28": {
+    "message": "Plaisance Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/57ac874a4f20dc9ca9405ddfb82b3d45": {
+    "message": "Iron Glaive of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/5801a1cdaa5340ae42940d4268c9d40e": {
+    "message": "Hand of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/58a2b6125e040f7f90b8f2480506fa4f": {
+    "message": "Fire King's Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/59666d4563ac2db7cae259447b32ba00": {
+    "message": "Blackshatter Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/5aaa6777ad441acfd2a03cb71ead6e0e": {
+    "message": "Epic Sohrab"
+  },
+  "sidebar.news.doc.item/weapon/detail/5b7d0c0f88b8dc2ab607e052eaa99a4f": {
+    "message": "Wand of Ejderha"
+  },
+  "sidebar.news.doc.item/weapon/detail/5c9d7ab4153905713dcc11ec363342b8": {
+    "message": "Arshak's Throes"
+  },
+  "sidebar.news.doc.item/weapon/detail/5e9e1643a8b6ca1483ab5a5af93cb2b2": {
+    "message": "Savage Courage Snipe Arrow"
+  },
+  "sidebar.news.doc.item/weapon/detail/6026316fa0b10b5d8c929bbff7c24513": {
+    "message": "Guillotine Edge of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/602ac4a092fe7dd1a339d9c3a18935e6": {
+    "message": "Spirit's Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/605d822428f07af076cad3713dba6313": {
+    "message": "Bow of Tourbillon"
+  },
+  "sidebar.news.doc.item/weapon/detail/613967b615220a6a072488574560ceb7": {
+    "message": "Blackshatter Greatsword"
+  },
+  "sidebar.news.doc.item/weapon/detail/622a24a81a8f5599901fa2667c287f97": {
+    "message": "Rod of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/6239f50f5c76723ec79d00b2428a0fbe": {
+    "message": "Shortbow of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/62a8e9f4ff006271fbe328ca5a625e3a": {
+    "message": "Golden Magick Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/64d8c40bdd4d4f74388565af5a051874": {
+    "message": "Guard of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/6537cb52026cb1f0351ef360f3aab9f8": {
+    "message": "Solitary Ranger's Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/667a6a8c2f9598d61d15f5511bf7ab87": {
+    "message": "Spell of Youran"
+  },
+  "sidebar.news.doc.item/weapon/detail/67195b926b933b04eaca2cd63ffea63a": {
+    "message": "Rousing Schlucht Scimitar"
+  },
+  "sidebar.news.doc.item/weapon/detail/679cf4b13a0a9c64795f94ec062ec6fa": {
+    "message": "Fire King's Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/680647a6f6575e34036ee10c1184721c": {
+    "message": "Dilime Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/683cc640e3a9d4ec332d04f6afb1a0ba": {
+    "message": "Fire King's Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/69ad704ec181bc8b582d798f5579aa8c": {
+    "message": "Blackshatter Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/69d197f7d11021706cd209b5d737d9a7": {
+    "message": "Sublimation"
+  },
+  "sidebar.news.doc.item/weapon/detail/69e9658531a0cd25d6f8631dc6de1dbe": {
+    "message": "White Wings' Greatshield"
+  },
+  "sidebar.news.doc.item/weapon/detail/6b56b16b85045f1092ff6bb1baf972f9": {
+    "message": "Arrow of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/6b678e5807a54c4da3ee060bc5451269": {
+    "message": "Golden Greatsword"
+  },
+  "sidebar.news.doc.item/weapon/detail/6ea6061a0b95cfb2c00df99ef2f38b7d": {
+    "message": "Sanaz Scramaseax"
+  },
+  "sidebar.news.doc.item/weapon/detail/7034bc31245bfa82da0651286884c3d1": {
+    "message": "Spirit's Magick Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/71bca364a2ef3a289e462c81cd3e4537": {
+    "message": "Aim of Kal Tal"
+  },
+  "sidebar.news.doc.item/weapon/detail/71d1613cde9ee4ece582fb567d19e2bf": {
+    "message": "White Wings' Archistaff"
+  },
+  "sidebar.news.doc.item/weapon/detail/73933e4297057262f60bed53d3595a49": {
+    "message": "Staff of Younes"
+  },
+  "sidebar.news.doc.item/weapon/detail/7431bc9340502b2b9b9957bca426580a": {
+    "message": "Hero's Snipe Lance"
+  },
+  "sidebar.news.doc.item/weapon/detail/74729171b252796f8639eb820061f686": {
+    "message": "Passion Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/748f9d4d31a4214c755a4bd48cbb76fd": {
+    "message": "Avare Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/7593d8a6eb26196307b9ad6e91293dad": {
+    "message": "Jinas Shooter"
+  },
+  "sidebar.news.doc.item/weapon/detail/76a344fe79a5693c2ae2ca6265f01fff": {
+    "message": "White Wings' Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/77f96e0e359d50326796ed8dcd2058d3": {
+    "message": "Saw Blade of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/7960135d30a774b84167f831b22c4287": {
+    "message": "Solitary Ranger's Scimitar"
+  },
+  "sidebar.news.doc.item/weapon/detail/7980d3f00e1bd369eac1e74ebd633354": {
+    "message": "Fire King's Magick Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/7b529d66b08fc106ae3afaf559ae003b": {
+    "message": "Arm of Grace"
+  },
+  "sidebar.news.doc.item/weapon/detail/7c4c68c14fa22be6590bcd7053647919": {
+    "message": "Fort of Fonse"
+  },
+  "sidebar.news.doc.item/weapon/detail/7ce092a0d82947be9ea64d33e8446881": {
+    "message": "Flamme"
+  },
+  "sidebar.news.doc.item/weapon/detail/7d7095d18b5006cee3792335b4511714": {
+    "message": "Lux's Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/7f113f748e2ccf33cbb4a5f4d658fd47": {
+    "message": "Éruption"
+  },
+  "sidebar.news.doc.item/weapon/detail/7fb9d234e33873ce8ce226f750082349": {
+    "message": "Blackshatter Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/81dbbc0e21d5bd372df0c0269f7f9cd4": {
+    "message": "Rousing Schlucht Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/83054fdac29cbbd8360218fa04bf3d0f": {
+    "message": "Blackshatter Magick Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/830e3d18481129225a7417315ffc7c4d": {
+    "message": "Solitary Magick Spell"
+  },
+  "sidebar.news.doc.item/weapon/detail/83657f502662851ad677469c982bec9f": {
+    "message": "Savage Courage Assault Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/8381be81c783dd0170bc6bc5400a9b03": {
+    "message": "Wand of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/84d73b70305d28facc2888c6f9cf435c": {
+    "message": "Kinky Cane of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/85f0053542e904f6749e17a5e7cc460f": {
+    "message": "Red Dawn's Steel Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/86f8d0eca97616a514faa8b556c20dc7": {
+    "message": "Spell of Typhoon"
+  },
+  "sidebar.news.doc.item/weapon/detail/8835e6510bf5d42161e7a0bac66c24f3": {
+    "message": "Golden Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/8a0035811775001e561e7cc24c568d9f": {
+    "message": "Auxilia"
+  },
+  "sidebar.news.doc.item/weapon/detail/8cea6c7bb238ad7a2d994edb41bcf866": {
+    "message": "Shahnaz Sceptre"
+  },
+  "sidebar.news.doc.item/weapon/detail/8d8343014ec0d0727f6c5790fe60d9c8": {
+    "message": "Blessed Ardashir"
+  },
+  "sidebar.news.doc.item/weapon/detail/8e6526813c6621b9376b843192fff15a": {
+    "message": "Red Dawn's Steel Shooter"
+  },
+  "sidebar.news.doc.item/weapon/detail/8e7524eb7f04f93b07140bfc78aa43be": {
+    "message": "Taraneh Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/913f0c728774f658e4e49e88f07fbed0": {
+    "message": "Fort of Ferey"
+  },
+  "sidebar.news.doc.item/weapon/detail/9177de257ca0e5af6cd4e3cf2f74cdda": {
+    "message": "Hero's Assault Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/931c67decd5d7ca6c2c2131fc8814212": {
+    "message": "Jaria"
+  },
+  "sidebar.news.doc.item/weapon/detail/96ab254a97aa091e206653fb6c2a847f": {
+    "message": "Avalanche"
+  },
+  "sidebar.news.doc.item/weapon/detail/98d3c476b50892db4ae7d47f4cf109fc": {
+    "message": "Rousing Schlucht Cane"
+  },
+  "sidebar.news.doc.item/weapon/detail/9a4fb5280e4180535ae4bceee68fbce1": {
+    "message": "Genereux Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/9b8f540cfcc104f3a06620257f62e38d": {
+    "message": "Savage Courage Ranger Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/9f854c6f968b885b1dc864f5c7f00b45": {
+    "message": "Fire King's Greatshield"
+  },
+  "sidebar.news.doc.item/weapon/detail/a1c400dd6153a671c94c071c485e7a59": {
+    "message": "White Wings' Magick Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/a303434f173ec73cee1b8a900b8e88c0": {
+    "message": "Désastre"
+  },
+  "sidebar.news.doc.item/weapon/detail/a3bba062aa996660f9f4ce880b772567": {
+    "message": "Blackshatter Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/a40b7451d798cc3c4378b8ab6486bea0": {
+    "message": "Rousing Schlucht Arm"
+  },
+  "sidebar.news.doc.item/weapon/detail/a482cf8119e96153286f6a5031dc86ca": {
+    "message": "Red Dawn's Steel Cane"
+  },
+  "sidebar.news.doc.item/weapon/detail/a4ab0d7561c220a8c0c01913625ae549": {
+    "message": "Rousing Schlucht Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/a55b755fec0c5c3777ef7fc8be223adc": {
+    "message": "Spirit's Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/a637444325ac30c7a70d54a9614c8723": {
+    "message": "Bow of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/a66e0b287ac40497a596d6e76c599985": {
+    "message": "Sword of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/a681590222e045656057982b8acb254a": {
+    "message": "Réverie Shooter"
+  },
+  "sidebar.news.doc.item/weapon/detail/a6904c3ca1effef7e6fc4d4014f0cfe1": {
+    "message": "Iskandar Seals"
+  },
+  "sidebar.news.doc.item/weapon/detail/a72177c224ce5a50776edcf1c0e3d38c": {
+    "message": "Fire King's Greatsword"
+  },
+  "sidebar.news.doc.item/weapon/detail/a72390eec4dd78d62573f9fbb610ae90": {
+    "message": "Lance of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/a77e8f7244236382de6e711277219c22": {
+    "message": "Tri-Spell of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/a7e8d33c0994c993046ad5506a616a5a": {
+    "message": "Anstaing Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/a8189d0e3f862ddd244592330cfe5747": {
+    "message": "Lance of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/a82932fb4b5681f031e6a5a99a2ec91b": {
+    "message": "Red Dawn's Steel Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/aa379f7a26e6ce84654ef5c7f1ea5bb1": {
+    "message": "Rod of Ethane"
+  },
+  "sidebar.news.doc.item/weapon/detail/aa968e3ddba256f76517fcbbc36cd2e0": {
+    "message": "Solitary Assault Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/ab95e844c5b5b782fdc4fa2d5a2d54bb": {
+    "message": "Spirit's Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/ac43304e4ac62d676eb8e9fc75145743": {
+    "message": "Bozorg Kaldo"
+  },
+  "sidebar.news.doc.item/weapon/detail/acffc31164f2c9ea565ffada674a3176": {
+    "message": "Shams Shooter"
+  },
+  "sidebar.news.doc.item/weapon/detail/ad81d3e374569a3e0ac5822617f79620": {
+    "message": "Savage Courage Assault Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/ae9cc7f1cecb16865dd9fb4063c1d63a": {
+    "message": "Rostam's Blaze"
+  },
+  "sidebar.news.doc.item/weapon/detail/aec8634568f96b5515b65836898788da": {
+    "message": "Effort Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/b03dc7fbd004673c519f45b5f2cb0e05": {
+    "message": "Red Dawn's Steel Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/b04ba08bd3b9b8dbc665593d67ea8ea5": {
+    "message": "Maryam Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/b24e4106e00c97f24c76e3117ab06660": {
+    "message": "Pastry Pavise"
+  },
+  "sidebar.news.doc.item/weapon/detail/b3e2a7e7d24e6c6f447cb68712e618d3": {
+    "message": "Haiz Fereydun"
+  },
+  "sidebar.news.doc.item/weapon/detail/b576d0fd67d9d3f796a959878860ef8b": {
+    "message": "White Wings' Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/b6d5649f26b2aa274b679f3521486fec": {
+    "message": "Red Dawn's Steel Arm"
+  },
+  "sidebar.news.doc.item/weapon/detail/b743b0dda1b0e923623c90cfc8127cde": {
+    "message": "Hero's Assault Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/b85d42eddd7d349527e273b47a824e21": {
+    "message": "Hero's Magick Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/ba8397dfca395ab9c9d85783f029dc7e": {
+    "message": "Hero's Ranger Wall"
+  },
+  "sidebar.news.doc.item/weapon/detail/bce0b525ab9f6fe35e205d9aa72f7b15": {
+    "message": "Wand of La Mer"
+  },
+  "sidebar.news.doc.item/weapon/detail/bdb5c45375ae4a64eda9cf4c7a9b3269": {
+    "message": "Golden Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/c03ef24c888fe8f4ab62bbb102b0f634": {
+    "message": "Saif of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/c2920b9f6ff40d7fb28a5d31f1345af8": {
+    "message": "Relief Shield of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/c6ce924128215b4bcb10881957b5c5be": {
+    "message": "Blackshatter Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/c9b8923044260a963fe593be36bb6324": {
+    "message": "Spirit's Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/ca64bf817777fceee073594afccf5892": {
+    "message": "Savage Courage Ranger Scimitar"
+  },
+  "sidebar.news.doc.item/weapon/detail/ca9a9c11e032749892b25c7080c0e87f": {
+    "message": "Flamberge of Grail"
+  },
+  "sidebar.news.doc.item/weapon/detail/cc587d78a91902e322c2fe3c851584f0": {
+    "message": "Savage Courage Magick Spell"
+  },
+  "sidebar.news.doc.item/weapon/detail/cc822113e4310a779b14e10e7e59a094": {
+    "message": "Blade of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/cd9a764028808ee899dd050d91f2ab1a": {
+    "message": "Rapier of Deev"
+  },
+  "sidebar.news.doc.item/weapon/detail/cf04dd938e13ebdb4980e83394c8ecb6": {
+    "message": "Edge of Aslan"
+  },
+  "sidebar.news.doc.item/weapon/detail/cf1c0c5ce623a0dbed611dfe66637ee5": {
+    "message": "Hero's Snipe Arrow"
+  },
+  "sidebar.news.doc.item/weapon/detail/cf4172a522787eeab04450765f20ba01": {
+    "message": "Jamshid Dart"
+  },
+  "sidebar.news.doc.item/weapon/detail/cf42f95d8a4532bf2e8db0e9f0302e50": {
+    "message": "Rousing Schlucht Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/cf5e51f06e7f13bd79f10e751b990804": {
+    "message": "Spell of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/d0f2a819947390492dacda6790868162": {
+    "message": "Golden Archistaff"
+  },
+  "sidebar.news.doc.item/weapon/detail/d1baa3d8ac555baf18d21f955ba81344": {
+    "message": "Golden Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/d40851a23c3a76a2f8a29eb638b9d7c2": {
+    "message": "Breath of Eclair"
+  },
+  "sidebar.news.doc.item/weapon/detail/d50e7f3cd41676359fe330642704659b": {
+    "message": "Blackshatter Archistaff"
+  },
+  "sidebar.news.doc.item/weapon/detail/d512cb464b334a64b65983081c37bec0": {
+    "message": "Fire King's Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/d5b1f7ec0acc907e1a3f90ca51567f27": {
+    "message": "Spell of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/d6451e6d2cf71f3a509ba0c1a7803a80": {
+    "message": "Hero's Magick Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/d6f127901ded534df09bf26e68145674": {
+    "message": "Hoshang's Scythe"
+  },
+  "sidebar.news.doc.item/weapon/detail/d7ae5819a99ac08db66d0a22d2bb7543": {
+    "message": "Golden Magick Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/d7c63615819a27ba134e9f2699030ff4": {
+    "message": "Firash Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/d7ce003ffe2110d10debfbff891b36e1": {
+    "message": "Enfer"
+  },
+  "sidebar.news.doc.item/weapon/detail/d8c01dd527195436f049144f8502cc47": {
+    "message": "Hero's Ranger Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/da0eb634fae868bf9db16979679814cf": {
+    "message": "Hero's Ranger Scimitar"
+  },
+  "sidebar.news.doc.item/weapon/detail/da2da2ac16f0cfc55caeeb863734ce86": {
+    "message": "Afet Baselards"
+  },
+  "sidebar.news.doc.item/weapon/detail/dc3931e9fcf68e79755f7b9bdd7be453": {
+    "message": "White Wings' Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/dd0d834bad131eb6204254ee376401bd": {
+    "message": "Torch of Horos"
+  },
+  "sidebar.news.doc.item/weapon/detail/dd1c8c1eb1b2c8a5669a0e4d22e384d7": {
+    "message": "Hero's Snipe Daggers"
+  },
+  "sidebar.news.doc.item/weapon/detail/deee6e7e99178552ebbffb44304f2a42": {
+    "message": "Spinel Arm of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/df498a1ed71ee3c375e0969afb4b9ac9": {
+    "message": "Wand of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/e0905b6275cab6c0d8ebe25f1bbbd9de": {
+    "message": "Işık Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/e0d2f2e49109523d5926491644e23b0c": {
+    "message": "Funeri Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/e19809e86b1509a51d77e8824c163cbe": {
+    "message": "Spirit's Greatshield"
+  },
+  "sidebar.news.doc.item/weapon/detail/e1def3c0ea7e52788ae6b8921d27303b": {
+    "message": "Spirit's Magick Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/e2ca2ec86f28915fab5370a0d4aaa3df": {
+    "message": "Sholeha Blade"
+  },
+  "sidebar.news.doc.item/weapon/detail/e2dd52776dbb00eb5c12b1bc9fe52f1b": {
+    "message": "Bastard Sword of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/e40400a5d6f1a481325c5505d54ae6f7": {
+    "message": "Savage Courage Snipe Lance"
+  },
+  "sidebar.news.doc.item/weapon/detail/e4e9c1fc1c4ab062a24456495b54198e": {
+    "message": "Spirit's Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/e51920b6714fa80a0df1730cfa4d06f1": {
+    "message": "Wall of Altura"
+  },
+  "sidebar.news.doc.item/weapon/detail/e6ffdbd7eeeb115d1e87be600ee7a93c": {
+    "message": "Golden Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/e7717ded48cebc5fa7329163815d1428": {
+    "message": "Blackshatter Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/e9887eadf1a728934a9bf29f7af97e76": {
+    "message": "Spirit's Rod"
+  },
+  "sidebar.news.doc.item/weapon/detail/eb02e4869d2fe52b8b52c49dd8401d80": {
+    "message": "Sphene Wand of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/ebbc9eb2cd6bc21f342c40ec5a8c88a6": {
+    "message": "Red Dawn's Steel Edge"
+  },
+  "sidebar.news.doc.item/weapon/detail/ebc6bd0828f9f87b35aa66d1809ae2a4": {
+    "message": "Urughan Kris"
+  },
+  "sidebar.news.doc.item/weapon/detail/ed6a7722bdd7a3812b72c14c04eaf2d8": {
+    "message": "Blackshatter Greatshield"
+  },
+  "sidebar.news.doc.item/weapon/detail/edef8752016bdffa454bdb06f7710459": {
+    "message": "Hero's Magick Spell"
+  },
+  "sidebar.news.doc.item/weapon/detail/ee1b4d6a8af652a2b581c6843c81e1de": {
+    "message": "Fire King's Staff"
+  },
+  "sidebar.news.doc.item/weapon/detail/ee45be91832619de4b285ec6489b3f27": {
+    "message": "Wall of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/f07b247d182ce0a55ec4071134fdda8c": {
+    "message": "Roshni Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/f1870780e4fec766811a99cab70280d8": {
+    "message": "Hand of Vermilion"
+  },
+  "sidebar.news.doc.item/weapon/detail/f1da73a59896946e09f38b78a0c8a796": {
+    "message": "Fire King's Spear"
+  },
+  "sidebar.news.doc.item/weapon/detail/f213147eb0f735380e63ded54b09fd80": {
+    "message": "Rousing Schlucht Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/f2b127feb87663ba97522331a81d4046": {
+    "message": "Golden Bow"
+  },
+  "sidebar.news.doc.item/weapon/detail/f3548256a34bd0b3de87a02868a1844a": {
+    "message": "Golden Shield"
+  },
+  "sidebar.news.doc.item/weapon/detail/f3808e2bf9735b90066ee1e035ad3ae7": {
+    "message": "Red Dawn's Steel Lance"
+  },
+  "sidebar.news.doc.item/weapon/detail/f6dc2de5c4b8293ea699fa0b06ac7d45": {
+    "message": "Delbar Wand"
+  },
+  "sidebar.news.doc.item/weapon/detail/f8d79e787708507c851b1448faf60de2": {
+    "message": "Dagger of Vashak"
+  },
+  "sidebar.news.doc.item/weapon/detail/f9884a43dd78f35f1d61c886d8cea716": {
+    "message": "Golden Magick Sword"
+  },
+  "sidebar.news.doc.item/weapon/detail/fbb4e11d04f58fcfa46c242eccf0fa26": {
+    "message": "Volcan"
+  },
+  "sidebar.news.doc.item/weapon/detail/fc726ed9f543f6fec85fa3ea54b7f7ec": {
+    "message": "Spike Mace of Resentment"
+  },
+  "sidebar.news.doc.item/weapon/detail/fd0e69b7ecff3ec4cec3082ff61755e6": {
+    "message": "Setareh Gauntlet"
+  },
+  "sidebar.news.doc.item/weapon/detail/fd98715f65b5fd81fed9cf86a25f7c97": {
+    "message": "Évaporation"
+  },
+  "sidebar.news.doc.item/weapon/detail/fffe25cf765db0d0446cebfeec2fe062": {
+    "message": "Malachite Rod of Resentment"
+  },
+  "sidebar.news.category.防具詳細": {
+    "message": "Armor Details"
+  },
+  "sidebar.news.doc.item/armor/detail/002244e7e075383643520568ba5083cb": {
+    "message": "Depth Opal Ring"
+  },
+  "sidebar.news.doc.item/armor/detail/004880940df1a85ad09a02ffea841109": {
+    "message": "Drachenschuppe"
+  },
+  "sidebar.news.doc.item/armor/detail/053daf7ac90a6e707b88b1875fd232b0": {
+    "message": "Blackshatter Magick Robe"
+  },
+  "sidebar.news.doc.item/armor/detail/0657dfc44befb89bd2c753552d50b3b6": {
+    "message": "Sauveur Mantle of the Royal Family"
+  },
+  "sidebar.news.doc.item/armor/detail/0680156b1df61d5d74ef5650d14bc329": {
+    "message": "Fire King's Underwear"
+  },
+  "sidebar.news.doc.item/armor/detail/0795234bb77bbfaec34c366c1af7b001": {
+    "message": "White Wings Arisen Corps Steel Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/07f32224e4a6da03ccb953db958af16b": {
+    "message": "Ring of the Flame Demon"
+  },
+  "sidebar.news.doc.item/armor/detail/08e8fe0c73524e98edb8e704df322b39": {
+    "message": "Savage Courage Assault Poleyn"
+  },
+  "sidebar.news.doc.item/armor/detail/091621d017f894e313715cc2ef9bc651": {
+    "message": "Blessing Earrings"
+  },
+  "sidebar.news.doc.item/armor/detail/09646fa62987b03c7eab338c0ec42501": {
+    "message": "Passion Town Maiden's Dress"
+  },
+  "sidebar.news.doc.item/armor/detail/09b95c6314a2f7823da10f7a103f1a92": {
+    "message": "Savage Courage Assault Cutter"
+  },
+  "sidebar.news.doc.item/armor/detail/0a0e3b7e983387e4b7caa0bc3dda9d21": {
+    "message": "Traître Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/0cf87d83259325326d85a26a69454f66": {
+    "message": "Asker Tights"
+  },
+  "sidebar.news.doc.item/armor/detail/0e02601233c1b493dbeff5b2d48ced02": {
+    "message": "Hero's Magick Claw"
+  },
+  "sidebar.news.doc.item/armor/detail/0fb628a8386b43aeafb0bdbe504680af": {
+    "message": "Spirit's Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/1028009da159f25456907bc78887b211": {
+    "message": "Savage Courage Magick high boots"
+  },
+  "sidebar.news.doc.item/armor/detail/133b891877e448999d02cb42abc80c17": {
+    "message": "Rébellion Pants"
+  },
+  "sidebar.news.doc.item/armor/detail/167ed63e5d31b7ca288621f945f418fc": {
+    "message": "Drachenatem"
+  },
+  "sidebar.news.doc.item/armor/detail/17481605c7c0f834f0cbfda9a82b02d5": {
+    "message": "Solitary Assault Helm"
+  },
+  "sidebar.news.doc.item/armor/detail/19e9a8ca61e60957a57dcbba80e9bfb7": {
+    "message": "Blackshatter Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/1a5cc26f6bd758d38b584080b3d83229": {
+    "message": "Spirit's Magick Combat Arms"
+  },
+  "sidebar.news.doc.item/armor/detail/1b558ce9e609d0712321826ab67acc09": {
+    "message": "Solitary Ranger's Head"
+  },
+  "sidebar.news.doc.item/armor/detail/1c3c84d4180743e98018fd961d3bd4ab": {
+    "message": "Hero's Assault Head"
+  },
+  "sidebar.news.doc.item/armor/detail/1e29aaa098d373b41220249666ccdda5": {
+    "message": "Krall Banded"
+  },
+  "sidebar.news.doc.item/armor/detail/1e4564029894a7ebacc39b1c40f3eb39": {
+    "message": "Zephyr Town Maiden's Dress"
+  },
+  "sidebar.news.doc.item/armor/detail/1ec89078578ee70a0ef1a572babb6cd0": {
+    "message": "Golden Eye Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/1ecac83c40ddd0003d878a6580504a76": {
+    "message": "Savage Courage Ranger Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/211d0730852974885b50c6939faa6c3e": {
+    "message": "Blackshatter Magick Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/26399ec742ba7631e4fec3ee5617d0b5": {
+    "message": "Golden Magick Battle Boots"
+  },
+  "sidebar.news.doc.item/armor/detail/286841a3652e295b22b1456df89f7c7a": {
+    "message": "Biyabaan Mail"
+  },
+  "sidebar.news.doc.item/armor/detail/29b125a7dd756e4d8048639008bf43b9": {
+    "message": "Solitary's Snipe Vest"
+  },
+  "sidebar.news.doc.item/armor/detail/2af8f230eb42626a9a44b42ea0f1f02a": {
+    "message": "Casanance Tunic"
+  },
+  "sidebar.news.doc.item/armor/detail/2cba58ae95d850b34ea938c5f2660130": {
+    "message": "Heliodor Earrings"
+  },
+  "sidebar.news.doc.item/armor/detail/2e422caffb46e4e6e1c7f1de5740f458": {
+    "message": "Evil Eye Ring"
+  },
+  "sidebar.news.doc.item/armor/detail/2f9e0cc35b754ebd45ca7d1b4f4d128c": {
+    "message": "Wings of Lahar"
+  },
+  "sidebar.news.doc.item/armor/detail/2fc4dfe33e89d7ac78e9c3f0f4182f7f": {
+    "message": "Hero's Ranger Mask"
+  },
+  "sidebar.news.doc.item/armor/detail/309ca0de6ae0d20391d8626b5e7a728c": {
+    "message": "Hero's Ranger Bangle"
+  },
+  "sidebar.news.doc.item/armor/detail/331dacd68de2e513aaa41687c2975c1a": {
+    "message": "Artisan's Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/33fb9aa13b1570102a37df38da130584": {
+    "message": "Rébellion Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/3450d463fbdb3de36868d8577c24e777": {
+    "message": "Suiere Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/346ba123c58020b56ebbdecdf4101090": {
+    "message": "Tricksters's Lively Pants"
+  },
+  "sidebar.news.doc.item/armor/detail/34de0f013bba6d7176eaad0d8cd3f54d": {
+    "message": "Hero's Lively Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/377fe82287a323621cf3178c4b5aed68": {
+    "message": "Traître Gambeson"
+  },
+  "sidebar.news.doc.item/armor/detail/39a4c8fcbc79430ea40f72afcc1c430f": {
+    "message": "Trickster's Lively Clothing"
+  },
+  "sidebar.news.doc.item/armor/detail/3a6f7977d82b5e66fd1777ae2849c6f0": {
+    "message": "Blackshatter Light Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/3b1e1ba0c9d022ac487d26fd2388cece": {
+    "message": "Acrean Tunic"
+  },
+  "sidebar.news.doc.item/armor/detail/3c2d55a411c1df1cfbc4893febbae718": {
+    "message": "Hero's Lively Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/3c5c3ea08a46bb931445b305871c208f": {
+    "message": "Hero's Snipe Hood"
+  },
+  "sidebar.news.doc.item/armor/detail/3d0f23bc2506bf210e696cd1d916add4": {
+    "message": "Trickster's Lively Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/40e2771e80ed6aebb4df0eb1ed770027": {
+    "message": "Fire King's Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/41bd86fdd54fbfaf9f09a5d528f16f46": {
+    "message": "Dark Green Nobleman's Garment"
+  },
+  "sidebar.news.doc.item/armor/detail/41fa6343dbd57b8443650e71b5a75dc1": {
+    "message": "Golden Magick Battle Helmet"
+  },
+  "sidebar.news.doc.item/armor/detail/425cd133acb69d450b703723e4a4ceaf": {
+    "message": "Blackshatter Heavy Duty Helmet"
+  },
+  "sidebar.news.doc.item/armor/detail/438a6836ec8630003fc5fa2c7c3fe7b1": {
+    "message": "Blackshatter Light Helmet"
+  },
+  "sidebar.news.doc.item/armor/detail/43e9fbd97e94a9400eabbf9f67de62e9": {
+    "message": "Anima Clothes"
+  },
+  "sidebar.news.doc.item/armor/detail/472628d755c614f938fb86626866a1e3": {
+    "message": "Hero's Snipe Bottom"
+  },
+  "sidebar.news.doc.item/armor/detail/4996ddd5dfb20d6be7718e3594a41e5b": {
+    "message": "Blackshatter Battle Dress"
+  },
+  "sidebar.news.doc.item/armor/detail/4a838c459a7105179dce152b044bf594": {
+    "message": "Hero's Assault Gauntlets"
+  },
+  "sidebar.news.doc.item/armor/detail/4c62fc9d0005903ffd25cb7cf5df7d18": {
+    "message": "Star Ruby Ring"
+  },
+  "sidebar.news.doc.item/armor/detail/4c6ef2c3fc24907581e2119192d07546": {
+    "message": "White Wings' Combat Attire"
+  },
+  "sidebar.news.doc.item/armor/detail/4cedee78b471614fceba282154f53ca5": {
+    "message": "Hero's Ranger Coat"
+  },
+  "sidebar.news.doc.item/armor/detail/4d274f0945924f37d2cef7488bbd9583": {
+    "message": "Blackshatter Magick Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/4d7d30cb355e3552ffcd51d24851550f": {
+    "message": "Oracle's Earrings"
+  },
+  "sidebar.news.doc.item/armor/detail/4f7f3bdab8e4712febbecd6755f16b91": {
+    "message": "Spirit's Magick Combat Attire"
+  },
+  "sidebar.news.doc.item/armor/detail/50983e4e37e4aeb346eac1498c448c05": {
+    "message": "Ring of the Wise Dragon"
+  },
+  "sidebar.news.doc.item/armor/detail/515537dbf7248624a4d6b98f3d89c1f4": {
+    "message": "Blackshatter Light Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/52c99dff9c12b988d3944e3191b88f84": {
+    "message": "Casanance Hose"
+  },
+  "sidebar.news.doc.item/armor/detail/52e393dada17e867e5f517bcf938f62b": {
+    "message": "Ring of Order"
+  },
+  "sidebar.news.doc.item/armor/detail/53afb02516fbe0e625a77e8a3a526f1d": {
+    "message": "Phindym Bracelet"
+  },
+  "sidebar.news.doc.item/armor/detail/55c13130eccd8ee965e3015920a9c0fd": {
+    "message": "Solitary Magick Jacket"
+  },
+  "sidebar.news.doc.item/armor/detail/55e9f11a0c6a57050c78822cc0f02d56": {
+    "message": "Arabesque Wear"
+  },
+  "sidebar.news.doc.item/armor/detail/5c687c41c53ed2deccd83199b031925f": {
+    "message": "Savage Courage Magick Glove"
+  },
+  "sidebar.news.doc.item/armor/detail/5c9289c1a55081aaf7bd31c8af9f3d16": {
+    "message": "Golden Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/5f1903f16c60e8d926739e89371d3ab1": {
+    "message": "Animus Clothes"
+  },
+  "sidebar.news.doc.item/armor/detail/603cec46213db136be727ac5b55318af": {
+    "message": "White Wings' Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/6115c66f0f5cfd783abfcdb091706ec5": {
+    "message": "Bitterblack Bracelet"
+  },
+  "sidebar.news.doc.item/armor/detail/626184947210e7d2e10a618539635fe2": {
+    "message": "Sparkling Wings of Lahar"
+  },
+  "sidebar.news.doc.item/armor/detail/63efae728c8aa3f36ca1f6d5d874db1d": {
+    "message": "White Wings' Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/650054dfd766009af3cb614908039484": {
+    "message": "Rébellion Suit"
+  },
+  "sidebar.news.doc.item/armor/detail/65e9645f96d43e2c84fe62105cd288e8": {
+    "message": "Hero's Magick Gloves"
+  },
+  "sidebar.news.doc.item/armor/detail/6622b91720de951c2053241091441327": {
+    "message": "Mandragora Lantern [Gold]"
+  },
+  "sidebar.news.doc.item/armor/detail/66a53c6e3724622ce35a097f7f34e052": {
+    "message": "Golden Underwear"
+  },
+  "sidebar.news.doc.item/armor/detail/66fade3068d432843f5386e31a717915": {
+    "message": "Blackshatter Magick Helm"
+  },
+  "sidebar.news.doc.item/armor/detail/66fd0b7818c6e6cf7efe567fcf5130ec": {
+    "message": "Cyclops Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/67a79f3ee3f036e8c851962ab9d7ce47": {
+    "message": "Blackshatter light armor leg"
+  },
+  "sidebar.news.doc.item/armor/detail/68184d993091e5fc97ff857248012b16": {
+    "message": "Hero's Snipe Gloves"
+  },
+  "sidebar.news.doc.item/armor/detail/69736ab0bd1b401516e4c08f04270f12": {
+    "message": "Revanche Wear"
+  },
+  "sidebar.news.doc.item/armor/detail/6a28aab04fcf3c5e9823d3371d5c7c7f": {
+    "message": "Arabesque Backs"
+  },
+  "sidebar.news.doc.item/armor/detail/6ab17ec06350adf51a625ed97efcff27": {
+    "message": "Fire King's Magick Combat Helm"
+  },
+  "sidebar.news.doc.item/armor/detail/6d59eb030f0d7b227f5ffaa5ceb9c152": {
+    "message": "Solitary's Snipe Hat"
+  },
+  "sidebar.news.doc.item/armor/detail/6ffb669278e31fd23f91f5dd6db523b3": {
+    "message": "Krall Breastplate"
+  },
+  "sidebar.news.doc.item/armor/detail/70882c01801368d1f8225c3b2188172f": {
+    "message": "Solitary Ranger's Bottoms"
+  },
+  "sidebar.news.doc.item/armor/detail/7090b2ce9d408c3572d685c06746a226": {
+    "message": "Saint's Bracelet"
+  },
+  "sidebar.news.doc.item/armor/detail/70c9de409d651839f824b059d13ae7bb": {
+    "message": "Solitary Ranger's Robe"
+  },
+  "sidebar.news.doc.item/armor/detail/70edcf9a96da0f4ad5bd05dbd0fc1f0b": {
+    "message": "Solitary Magick Head"
+  },
+  "sidebar.news.doc.item/armor/detail/72984f88d7eb51c4663450cef82d814c": {
+    "message": "Blackshatter Heavy Armor Leg"
+  },
+  "sidebar.news.doc.item/armor/detail/74cbd58a2e806cba561421aa266b337e": {
+    "message": "Hero's Lively Top"
+  },
+  "sidebar.news.doc.item/armor/detail/751ac46425c11732ac2a7c823769efbc": {
+    "message": "Cloak of Lament"
+  },
+  "sidebar.news.doc.item/armor/detail/78033b4290bdadb54c2eed6bd200aa4c": {
+    "message": "Bracelet of the First King"
+  },
+  "sidebar.news.doc.item/armor/detail/79ca3b420a6b5d42c2742f43d5a139f9": {
+    "message": "Solitary Ranger's Arms"
+  },
+  "sidebar.news.doc.item/armor/detail/7b91e4cf651781d138fb6333c1f4f29f": {
+    "message": "Fire King's Magick Combat Arms"
+  },
+  "sidebar.news.doc.item/armor/detail/7be453f0a603efa0076cac7b9f9810ee": {
+    "message": "Savage Courage Ranger Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/7f1c273656112fb48eae02f9c134cef4": {
+    "message": "Holy Seal's Lively Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/7f4a20c194691427c4b75ecdcb76a5af": {
+    "message": "Spirit's Magick Combat Helm"
+  },
+  "sidebar.news.doc.item/armor/detail/80b8daa52dda5644f11ab7d3f05b6e03": {
+    "message": "Fire King's Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/8486fe97eb7d4609415caa852dd2efa4": {
+    "message": "Solitary Magick Boots"
+  },
+  "sidebar.news.doc.item/armor/detail/8637576ad33235849da99bcdfcac466c": {
+    "message": "Revanche Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/86d5ff24807d45dcbc4812faf4f3a93d": {
+    "message": "Blackshatter Underwear"
+  },
+  "sidebar.news.doc.item/armor/detail/8d9f2e774fbb4c744e68a4f238f5723e": {
+    "message": "Cyclops Lantern (Silver)"
+  },
+  "sidebar.news.doc.item/armor/detail/917086c01338f4cf2b31ab22b941bd1c": {
+    "message": "Ancient Clear Shell Ring"
+  },
+  "sidebar.news.doc.item/armor/detail/91e1f9d6d27be3285cf5c1ab4d5b35ca": {
+    "message": "Savage Courage Magick Mask"
+  },
+  "sidebar.news.doc.item/armor/detail/9382b40ba6db562255c462e7ba54e6aa": {
+    "message": "Blackshatter Heavy Gauntlet"
+  },
+  "sidebar.news.doc.item/armor/detail/94663fdd8179da906f8be69944d2482e": {
+    "message": "Fire King's Magick Combat Attire"
+  },
+  "sidebar.news.doc.item/armor/detail/96a16a1c3eadbf6e4ff6e35ea905822f": {
+    "message": "Heroes Ranger Cuirass"
+  },
+  "sidebar.news.doc.item/armor/detail/9a1dfd8db7aeaca333d7c12cf6590589": {
+    "message": "Kenneby's Pants"
+  },
+  "sidebar.news.doc.item/armor/detail/9a2e3284f1351b7ae8b0c6f9654be989": {
+    "message": "Shining Bangle"
+  },
+  "sidebar.news.doc.item/armor/detail/9c05e9ff1fbaa2524ee254bb658539bc": {
+    "message": "Solitary Assault Greaves"
+  },
+  "sidebar.news.doc.item/armor/detail/9e2d260086023041bf59abd437f6844a": {
+    "message": "White Wings's Combat Helm"
+  },
+  "sidebar.news.doc.item/armor/detail/a0aa2e07abd31c4910c0b1da4f88b1af": {
+    "message": "Holy Warrior Female Arisen's Battle Attire"
+  },
+  "sidebar.news.doc.item/armor/detail/a1cd0297754bae7cbb9622973d5e31ab": {
+    "message": "Rahatz Surcoat"
+  },
+  "sidebar.news.doc.item/armor/detail/a2c18ea77889540a51ef3c83e29159eb": {
+    "message": "Spirit's Underwear"
+  },
+  "sidebar.news.doc.item/armor/detail/a2c401b4bd5793cc8bda46b7d1b7c74a": {
+    "message": "Kenneby's Wear"
+  },
+  "sidebar.news.doc.item/armor/detail/a3c385d6b5fed6b5ec4186a7dfe299ba": {
+    "message": "Macera Mesh"
+  },
+  "sidebar.news.doc.item/armor/detail/a3ef8e06593525064fd486ba7edebb55": {
+    "message": "Golden Magick Battle Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/a5d9117c29ba7b249714d910b9813f42": {
+    "message": "Acrean Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/a6f093b4655b7c54af9054b80f70e244": {
+    "message": "Solitary Assault Gauntlets"
+  },
+  "sidebar.news.doc.item/armor/detail/acece02ec66f7a508cd3a15debf1f4f2": {
+    "message": "Blackshatter Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/adaabceb7f95b7399cb35d919a9bb048": {
+    "message": "Acrean Hose"
+  },
+  "sidebar.news.doc.item/armor/detail/b01f6ec84c2bf1ed469b15ee32712db2": {
+    "message": "Scapular Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/b3782c9b18c134a7cb1ce47d722c1743": {
+    "message": "Dark Red Nobleman's Garment"
+  },
+  "sidebar.news.doc.item/armor/detail/b5ae5c4614c0bd9621b0477e68c4bc26": {
+    "message": "Hero's Magick Mask"
+  },
+  "sidebar.news.doc.item/armor/detail/b67985e694548434d9735614b3788957": {
+    "message": "Hero's Magick Breast"
+  },
+  "sidebar.news.doc.item/armor/detail/b6c45fc4366e2ee489ea368442808aa5": {
+    "message": "Solitary's Snipe Gloves"
+  },
+  "sidebar.news.doc.item/armor/detail/b775e1698415fec5c4806fef45e739a8": {
+    "message": "Holy Seal's Lively Hose"
+  },
+  "sidebar.news.doc.item/armor/detail/b7b5e7ec0c0e52ddd07e2c84e2f8c58d": {
+    "message": "Brilliant Gem Bracelet"
+  },
+  "sidebar.news.doc.item/armor/detail/b969162c80d0a5dd3b8c30e355f9e90d": {
+    "message": "Savage Courage Assault Mail"
+  },
+  "sidebar.news.doc.item/armor/detail/bbb064e7a5af467961f5c04c8796deef": {
+    "message": "Hero's Snipe Jacket"
+  },
+  "sidebar.news.doc.item/armor/detail/bfe6107f4a8556b671dd2523e882b623": {
+    "message": "Asker Suit"
+  },
+  "sidebar.news.doc.item/armor/detail/c1057840293e98d0fa1ea06cc0076451": {
+    "message": "Blackshatter Magick Boots"
+  },
+  "sidebar.news.doc.item/armor/detail/c1adf2cc112acda8244fab2fddfeb36b": {
+    "message": "Savage Courage Snipe Arm"
+  },
+  "sidebar.news.doc.item/armor/detail/c31a54e2ab06db287fe9b2c9c7fecda9": {
+    "message": "Biyabaan Tights"
+  },
+  "sidebar.news.doc.item/armor/detail/c33780cea60001ce71313c11384ee58c": {
+    "message": "Holy Seal's Lively Gambeson"
+  },
+  "sidebar.news.doc.item/armor/detail/c3c930c34ebfa8a0c62a4566bb40d2ff": {
+    "message": "Savage Courage Snipe Legs"
+  },
+  "sidebar.news.doc.item/armor/detail/c71f7e3a26765e90259d66e4a7b79654": {
+    "message": "Solitary Magick Bracer"
+  },
+  "sidebar.news.doc.item/armor/detail/cf88ea9a302b019bd8479b1dfa38fbd4": {
+    "message": "Traître Hose"
+  },
+  "sidebar.news.doc.item/armor/detail/d0e7d55379c378f8e02106be3d38ef0c": {
+    "message": "Hero's Assault Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/d284c85826164cb7e50b8580f17041a0": {
+    "message": "Savage Courage Assault Skull"
+  },
+  "sidebar.news.doc.item/armor/detail/d28b3c4467e3c9918f927e686d790a7a": {
+    "message": "Bitterblack Earring"
+  },
+  "sidebar.news.doc.item/armor/detail/d4317325aae6af851ee13557795c3a14": {
+    "message": "Golden Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/d4c1a26aaefa37e1b89979d55323b004": {
+    "message": "Blackshatter Magick Battle Helmet"
+  },
+  "sidebar.news.doc.item/armor/detail/d625d76a1833fd2cd831247d7f8625bf": {
+    "message": "Spirit's Underpants"
+  },
+  "sidebar.news.doc.item/armor/detail/db0ca6a758d6f7df76b6c04f50175179": {
+    "message": "White Wings' Combat Legs"
+  },
+  "sidebar.news.doc.item/armor/detail/dd84d7dee4b37e5c23e691513c511478": {
+    "message": "White Wings' Combat Arms"
+  },
+  "sidebar.news.doc.item/armor/detail/ddc7433d4c7888b81e50f12431e616fd": {
+    "message": "Fire King's Magick Combat Legs"
+  },
+  "sidebar.news.doc.item/armor/detail/de20bb0a01b4828bd62ff47d7e6881e3": {
+    "message": "Hero's Assault Cuirass"
+  },
+  "sidebar.news.doc.item/armor/detail/e0d7634f85bb608a5cf4db96ebdc2587": {
+    "message": "Blackshatter Magick Leg"
+  },
+  "sidebar.news.doc.item/armor/detail/e0ef2960094fd624904d51a6110b6097": {
+    "message": "Bachelor's Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/e307f1f5110eabda33d19806eec4295f": {
+    "message": "Savage Courage Snipe Mask"
+  },
+  "sidebar.news.doc.item/armor/detail/e34c650652bf7636573c13a122856b24": {
+    "message": "Death Hunter's Corpse Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/e46ac5a4eeb5c2ca943b078183ac07c8": {
+    "message": "Corpse Mantle"
+  },
+  "sidebar.news.doc.item/armor/detail/e4cad864100b614a24b1b07df65fd679": {
+    "message": "Spirit's Magick Combat Legs"
+  },
+  "sidebar.news.doc.item/armor/detail/e525901f58bb02c6b485d818500cb10f": {
+    "message": "Revanche Pants"
+  },
+  "sidebar.news.doc.item/armor/detail/e56d7538ed1cb8ff1944d2fe278bd782": {
+    "message": "Solitary's Snipe Cuirass"
+  },
+  "sidebar.news.doc.item/armor/detail/e59b0ff17d3c64adff522b19359cb3ca": {
+    "message": "Mandragora Lantern (Copper)"
+  },
+  "sidebar.news.doc.item/armor/detail/e69460e3a561082d72f3d6b3caa29391": {
+    "message": "Savage Courage Snipe vest"
+  },
+  "sidebar.news.doc.item/armor/detail/e710ba9565f138e44750b93b87bc536a": {
+    "message": "Rahatz Tied"
+  },
+  "sidebar.news.doc.item/armor/detail/e7f66347d2f32d20ae1043479cec9407": {
+    "message": "Macera Hose"
+  },
+  "sidebar.news.doc.item/armor/detail/e7fb4834dc8fe9d8faa19051a9ef420a": {
+    "message": "Valkyrie Ring"
+  },
+  "sidebar.news.doc.item/armor/detail/e9af43504785ba794c5c6c99d842d324": {
+    "message": "Golden Magick Battle Dress"
+  },
+  "sidebar.news.doc.item/armor/detail/ea256b068456142c8819b21c30fafeb1": {
+    "message": "Solitary Assault Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/ed841084eba47c3a85c124f43f9aa350": {
+    "message": "Blackshatter Heavy Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/f027a7711894c289303dd7de8717975a": {
+    "message": "Yggdrasil Bracelet"
+  },
+  "sidebar.news.doc.item/armor/detail/f0f81adcab63413c93e88cd89e66f90a": {
+    "message": "White Wings Arisen Corps Adamantine Armor"
+  },
+  "sidebar.news.doc.item/armor/detail/f5e88f565c7e00199ca3da0d0b85bf55": {
+    "message": "White Dragon Temple Priestess"
+  },
+  "sidebar.news.doc.item/armor/detail/f682b4c5c93f5be5bc8fcff230c8d086": {
+    "message": "Golden Warrior Female Arisen's Battle Attire"
+  },
+  "sidebar.news.doc.item/armor/detail/f6e2f5ffac8b0b11ee9069f1d94825df": {
+    "message": "Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/f77ee3bc5928fda22a308c76b0206d06": {
+    "message": "Blackshatter Cloak"
+  },
+  "sidebar.news.doc.item/armor/detail/f7f96006bc3dca0fbed6f5daaaaa9ac6": {
+    "message": "Savage Courage Ranger Legs"
+  },
+  "sidebar.news.doc.item/armor/detail/f80879e3a689bf31cad6171783e5e4ab": {
+    "message": "White Wings' Underwear"
+  },
+  "sidebar.news.doc.item/armor/detail/f94b0179c95307ac7767c4dbb9941860": {
+    "message": "Elite Lantern"
+  },
+  "sidebar.news.doc.item/armor/detail/f9548e5d85fd00e6ae7500c611cbeef1": {
+    "message": "Mandragora Lantern (Silver)"
+  },
+  "sidebar.news.doc.item/armor/detail/f9c64c1dee32a429142d105cc9e761d9": {
+    "message": "Savage Courage Magick Robe"
+  },
+  "sidebar.news.doc.item/armor/detail/fcac8eb87c99ad06eda9a7e8359a710a": {
+    "message": "Savage Courage Ranger Turban"
+  },
+  "sidebar.news.doc.item/armor/detail/fce5c1b88a9a064a30facb2b16960fc0": {
+    "message": "White Dragon Temple Priest"
+  },
+  "sidebar.news.doc.item/armor/detail/fe2c55b2ce32b45910ba4c9691384992": {
+    "message": "Ring of the First King"
+  },
+  "sidebar.news.category.素材詳細": {
+    "message": "Material Details"
+  },
+  "sidebar.news.doc.item/material/detail/00406d09cb3b441a01fbe4fd66ce61d7": {
+    "message": "Royal Family Chants Grimoire"
+  },
+  "sidebar.news.doc.item/material/detail/01c8156dcbd78c35383aca9fad79d6b6": {
+    "message": "Smoky Quartz"
+  },
+  "sidebar.news.doc.item/material/detail/032bbac511bedc11fa39f3c44716422d": {
+    "message": "Dragon Horn"
+  },
+  "sidebar.news.doc.item/material/detail/035fd6454012f8f66dd1556134697fbc": {
+    "message": "Highly Viscous Slime Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/03a2ff3edc10574dc5bb6e645e150ffe": {
+    "message": "Crest of Curse Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/03ad9030d7a7b328747e7cbf9c45d378": {
+    "message": "Relic Steel <Urteca Region>"
+  },
+  "sidebar.news.doc.item/material/detail/041a2d07e562e543fce3c1b3231fc5a8": {
+    "message": "Quality Defense Upgrade Rock"
+  },
+  "sidebar.news.doc.item/material/detail/04ffe5c19c3906b4959e70a728cfef12": {
+    "message": "Mystery Organs"
+  },
+  "sidebar.news.doc.item/material/detail/06f4bc501c8c3f6d0dd7ea056def5035": {
+    "message": "Demon Dog Pelt"
+  },
+  "sidebar.news.doc.item/material/detail/075d47a795c05075dc18fbd842330faf": {
+    "message": "Jet-black Dragon Scale"
+  },
+  "sidebar.news.doc.item/material/detail/0773def3117d003e27df636b22181c47": {
+    "message": "Scroll of Magickal Protection"
+  },
+  "sidebar.news.doc.item/material/detail/07ac07ea4a8bf9cda86279a06d0632b5": {
+    "message": "Bitterblack Deed Box"
+  },
+  "sidebar.news.doc.item/material/detail/0899262ee4e5277845d5e972729e0492": {
+    "message": "Strong Acid Pouch"
+  },
+  "sidebar.news.doc.item/material/detail/08f2f890e3c9c9e17fa9ca02c90577c9": {
+    "message": "Volcanic Sand"
+  },
+  "sidebar.news.doc.item/material/detail/09eebeef15f29644264d6fcf18b905cb": {
+    "message": "Harpy Flight Feather"
+  },
+  "sidebar.news.doc.item/material/detail/09f203fe4a87c09e9853732d6dae4161": {
+    "message": "Spun Yarn"
+  },
+  "sidebar.news.doc.item/material/detail/0a05c5b4d530f9b7f88ff6c561d47fc4": {
+    "message": "Blazing Magma Lump"
+  },
+  "sidebar.news.doc.item/material/detail/0a59146f91c4adb8bbd8c7e8743cb6be": {
+    "message": "Blow-Resistant Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/0ab6f11d9203b883cbe11395119523b3": {
+    "message": "Plankton Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/0b3392acee6a658737f4605d36f5568b": {
+    "message": "Crest of Blind Immunity+"
+  },
+  "sidebar.news.doc.item/material/detail/0bbb64948ba34b509da2905ee7369fbc": {
+    "message": "Sacred Blessed Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/0bccb9573fa2ab76f6ea3818d7f255df": {
+    "message": "Northern Oregano"
+  },
+  "sidebar.news.doc.item/material/detail/0befe7a14c382acbd29d340646e01164": {
+    "message": "Premium Shiny Silk"
+  },
+  "sidebar.news.doc.item/material/detail/0bff542d3c4fe2c6ad363ab236a1019f": {
+    "message": "Yellow-dye color liquid."
+  },
+  "sidebar.news.doc.item/material/detail/0c8a726d4f9f8d8634b2f3c773c46b74": {
+    "message": "Undead Nail Shaving"
+  },
+  "sidebar.news.doc.item/material/detail/0c9a7c8e77a5475881a308366bc31b3e": {
+    "message": "Ape Fur"
+  },
+  "sidebar.news.doc.item/material/detail/0cda53d1ad22019f1365bcaa62b99882": {
+    "message": "Unappraised Water Trinket (General)"
+  },
+  "sidebar.news.doc.item/material/detail/0d25e88f84ce49b2b0475c69fc616dc1": {
+    "message": "Alchemit"
+  },
+  "sidebar.news.doc.item/material/detail/0d9c29921259d24c7dce34ccee4c9b96": {
+    "message": "Warm Mud"
+  },
+  "sidebar.news.doc.item/material/detail/0da2b8ee371a4a9a4d8a3176d797e36d": {
+    "message": "Demon Wolf Sinew"
+  },
+  "sidebar.news.doc.item/material/detail/0dc7156d9138ea1a32adfd9f916bd0ad": {
+    "message": "Red Garnet"
+  },
+  "sidebar.news.doc.item/material/detail/0e6378efc41d698e039a5064483eb1cb": {
+    "message": "Corrupted Sealer Stone"
+  },
+  "sidebar.news.doc.item/material/detail/10337491a0ef9abc9025866ccf9148bb": {
+    "message": "Cursed Withered Grass"
+  },
+  "sidebar.news.doc.item/material/detail/104af76b5ecccd0938c8f99da570bbaf": {
+    "message": "Coarse Sand"
+  },
+  "sidebar.news.doc.item/material/detail/10c30abcc98c32fb2df4fbc081a27afe": {
+    "message": "White Shining Sand"
+  },
+  "sidebar.news.doc.item/material/detail/11655c806cd62622f0c13689d574a6f1": {
+    "message": "Goremanticore's White Beard"
+  },
+  "sidebar.news.doc.item/material/detail/11927dc2ee1398eaf45b14c3c00df4ae": {
+    "message": "Bluecurrant"
+  },
+  "sidebar.news.doc.item/material/detail/11f19c2f537c1b5f33d3ed50469bdecb": {
+    "message": "Cursed Bone Fragment"
+  },
+  "sidebar.news.doc.item/material/detail/1210d4e9ae8d6ccc9eb25357f97b251f": {
+    "message": "Cockatrice Raven Pinion"
+  },
+  "sidebar.news.doc.item/material/detail/12a28f580850b530f68f42eadc85d7ad": {
+    "message": "Royal Crest Medal <Megdosis Region>"
+  },
+  "sidebar.news.doc.item/material/detail/14e890349ed1eb87d5e169b53d4b3b39": {
+    "message": "Victorious Chance Stone"
+  },
+  "sidebar.news.doc.item/material/detail/15511946bab4e7585291cdc2086d88b3": {
+    "message": "Crystal Glass"
+  },
+  "sidebar.news.doc.item/material/detail/1574c5c84dbd504d2f177ca0b35b2b46": {
+    "message": "Feryana Sweet Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/15a04ef6027702467dc76e302b0d821b": {
+    "message": "Demonic Gem"
+  },
+  "sidebar.news.doc.item/material/detail/163d83da72bdbb8eeb153464a1c1ad5d": {
+    "message": "Sphinx Azure Pinion"
+  },
+  "sidebar.news.doc.item/material/detail/1642474d7cf2c7601f7b6fb241ec3fe4": {
+    "message": "Giant Eyeball"
+  },
+  "sidebar.news.doc.item/material/detail/1663a1fb88f2f0d88186331da15b39ac": {
+    "message": "Giant's Molar"
+  },
+  "sidebar.news.doc.item/material/detail/174fc18530bf14952b0a51a32108953e": {
+    "message": "Topaz"
+  },
+  "sidebar.news.doc.item/material/detail/1797ada7ef171dd3832ec071f26e0409": {
+    "message": "Alchemy Sealer Stone"
+  },
+  "sidebar.news.doc.item/material/detail/17e004f600c05110f08a253960810c7c": {
+    "message": "Illusion Scroll"
+  },
+  "sidebar.news.doc.item/material/detail/18a3900385fcf149e9e08a6f8789b35e": {
+    "message": "Petrified Curse Large Tear"
+  },
+  "sidebar.news.doc.item/material/detail/1948a19dfb7d0d49ff19c6bd019381b5": {
+    "message": "Murky Dragon Fang"
+  },
+  "sidebar.news.doc.item/material/detail/19eaad43c76e010367b5c1dbad491af7": {
+    "message": "Giant Animal Skull"
+  },
+  "sidebar.news.doc.item/material/detail/1a52fd1ca8bef584b43771d2244eb76a": {
+    "message": "Blazing Ore"
+  },
+  "sidebar.news.doc.item/material/detail/1b0966568eacde5d947b343a75ffc6af": {
+    "message": "Holy Blessing Crest (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/1b65ed2370b9d620bd210c296831c82c": {
+    "message": "Composite Organ"
+  },
+  "sidebar.news.doc.item/material/detail/1c4dee358158fb9bf717b6c912dfd173": {
+    "message": "Hematite Sand"
+  },
+  "sidebar.news.doc.item/material/detail/1d498a334d310a8a47aea634db36fa6e": {
+    "message": "Blaze Grass"
+  },
+  "sidebar.news.doc.item/material/detail/1da3de0af433c147b898763f4e592e8d": {
+    "message": "Nightmare's Vocal Cords"
+  },
+  "sidebar.news.doc.item/material/detail/1decf2103acc9bff40b806a349e1bf78": {
+    "message": "Beast-Luring Meat"
+  },
+  "sidebar.news.doc.item/material/detail/1df5f4556193b3013c172c3aa5cbc42e": {
+    "message": "Hard Leather Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/1e301ce718d8a23fd5b925f72388612e": {
+    "message": "Dragonleather"
+  },
+  "sidebar.news.doc.item/material/detail/1eb615b3fd817e30601b7547273f0ff8": {
+    "message": "Universal Dissolution Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/1ee3e17a7898911a3e43d099c302eee0": {
+    "message": "Transmuted Gold Feather"
+  },
+  "sidebar.news.doc.item/material/detail/1f04ebf30133fe23140e1c0448b31442": {
+    "message": "Spirit Dragon's Fang"
+  },
+  "sidebar.news.doc.item/material/detail/1fe04795b3e1e4146ff97c97a8583b7f": {
+    "message": "Fruit of Inspiration (Concentration)"
+  },
+  "sidebar.news.doc.item/material/detail/200efc33ae3835d71b33ed1defb69807": {
+    "message": "Fire Crystal"
+  },
+  "sidebar.news.doc.item/material/detail/20165a7b3c795ae08efa2ba0dbaac0d4": {
+    "message": "Otherworldly Drop"
+  },
+  "sidebar.news.doc.item/material/detail/2053b52d1f737ca916166491e5469852": {
+    "message": "Coconut-Scented Milkcap"
+  },
+  "sidebar.news.doc.item/material/detail/22564b658398da9b2a22f29f9d8ef638": {
+    "message": "Emerald"
+  },
+  "sidebar.news.doc.item/material/detail/2289eccc81b935d8634021f8f8c56379": {
+    "message": "Witch's Grimoire"
+  },
+  "sidebar.news.doc.item/material/detail/22ae7142087129f5e277d23345932977": {
+    "message": "Forbidden Horn of Corruption"
+  },
+  "sidebar.news.doc.item/material/detail/22fe05dd4179a2b67f6e32e0384c2cbc": {
+    "message": "Seabird Syrinx"
+  },
+  "sidebar.news.doc.item/material/detail/232aacfe8dccd6794811338439f670cb": {
+    "message": "Ice Blessing Crest (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/23a4a738300d11cf4526af5c5214a93c": {
+    "message": "High-Purity Magic Ore Medal"
+  },
+  "sidebar.news.doc.item/material/detail/256d252314e71391a42f70a44f2ac786": {
+    "message": "Giant Hard Bone"
+  },
+  "sidebar.news.doc.item/material/detail/261f116a4896e83df15fdb6819a5f6fa": {
+    "message": "Unappraised Flight Trinket (General)"
+  },
+  "sidebar.news.doc.item/material/detail/26899a1d0649a241d958c6e951c29f64": {
+    "message": "Black Claw of Calamity"
+  },
+  "sidebar.news.doc.item/material/detail/26980cc181de7edab4cfea9f1649b019": {
+    "message": "Tuff"
+  },
+  "sidebar.news.doc.item/material/detail/26fb63ab7346ea67095033994dbaa6ba": {
+    "message": "Scroll of Defense"
+  },
+  "sidebar.news.doc.item/material/detail/2738ac4a28eebc521ec89c14210ffb6e": {
+    "message": "Ghoul Horn"
+  },
+  "sidebar.news.doc.item/material/detail/275aeece399cb8b38f7f4641cc427128": {
+    "message": "Spirit Dragon's Claw"
+  },
+  "sidebar.news.doc.item/material/detail/294419de26c5f4bfc5047ffabf3ed0d2": {
+    "message": "Scroll of Great Sorcery"
+  },
+  "sidebar.news.doc.item/material/detail/294d60fe3181f243f7e6a4e6cfe9d1a7": {
+    "message": "Mandrake Leaf"
+  },
+  "sidebar.news.doc.item/material/detail/2962a1d41f498755ef7b8316a98dfe54": {
+    "message": "Unappraised Snow Trinket (Emperor)"
+  },
+  "sidebar.news.doc.item/material/detail/29c82440acaaf76f45263536f8135383": {
+    "message": "Beast Claw"
+  },
+  "sidebar.news.doc.item/material/detail/2a56d7462baed4e3d547ebd03e03698a": {
+    "message": "Mark of the Underworld"
+  },
+  "sidebar.news.doc.item/material/detail/2b748bcf379a054215496b628b0e96f8": {
+    "message": "Undead Extract"
+  },
+  "sidebar.news.doc.item/material/detail/2bd4a8a2885fdb6faef8b252e29ffe53": {
+    "message": "Ancient Warrior's Bone"
+  },
+  "sidebar.news.doc.item/material/detail/2d94667c89cfe74b86bf2380b11421e1": {
+    "message": "Mad Giant Ulna"
+  },
+  "sidebar.news.doc.item/material/detail/2df653765dfb484afc853499b35a4024": {
+    "message": "Rough Thread"
+  },
+  "sidebar.news.doc.item/material/detail/2df65e8a9abe67082ce05300f6aa86aa": {
+    "message": "Protective Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/2ea162a36843e89cfc3591be250ef5ab": {
+    "message": "Cockatrice Magic Stone"
+  },
+  "sidebar.news.doc.item/material/detail/30bd516403a186ac6f59fec1636bae5a": {
+    "message": "/ Highland Red Clay"
+  },
+  "sidebar.news.doc.item/material/detail/30dafde9c2c9a579db5661bb34404e4b": {
+    "message": "Volcanic Glass"
+  },
+  "sidebar.news.doc.item/material/detail/318b00e80a8ea4a83bfaa1e3a390bb2e": {
+    "message": "Eroded Giant Eyebrow"
+  },
+  "sidebar.news.doc.item/material/detail/32878c10c97a361f77dc63e41716707b": {
+    "message": "Lestania Marble"
+  },
+  "sidebar.news.doc.item/material/detail/32cd49bee1d6885e3bf66573567f592e": {
+    "message": "Mergan Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/334b2c514b29886e042a7db2d348e043": {
+    "message": "Giant's Wart Horn"
+  },
+  "sidebar.news.doc.item/material/detail/33f56900165d18e323d092a4d3a07513": {
+    "message": "Azure Dragon Scale"
+  },
+  "sidebar.news.doc.item/material/detail/33fbbc4adf64a9cd1a09e314e09febf2": {
+    "message": "Eye Ore"
+  },
+  "sidebar.news.doc.item/material/detail/34d645f23960622b8f5cd45a0888e8a8": {
+    "message": "Unappraised Water Trinket (Soldier)"
+  },
+  "sidebar.news.doc.item/material/detail/350c88f1146eab1fc25ed03f9cad0719": {
+    "message": "Moaning and Whispering Skull"
+  },
+  "sidebar.news.doc.item/material/detail/351a29d37f591dd85c2eca3392d0e66e": {
+    "message": "Natural Charcoal"
+  },
+  "sidebar.news.doc.item/material/detail/3582a3e245eab7ae606fdfa2cd83412c": {
+    "message": "Sinister Black Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/36019cda1837433bc394b52801b3a783": {
+    "message": "Kingalite"
+  },
+  "sidebar.news.doc.item/material/detail/36061297362de49d530023d00f796af1": {
+    "message": "Howling Blaze Lump"
+  },
+  "sidebar.news.doc.item/material/detail/361c60ff057616fa92ba6fe794b869f3": {
+    "message": "Spirit Crystal"
+  },
+  "sidebar.news.doc.item/material/detail/371214601191cb0ae0be08e23d3c1502": {
+    "message": "Shadow-Clad Claw"
+  },
+  "sidebar.news.doc.item/material/detail/37386f40826b5657c7c01e4f266d709c": {
+    "message": "Royal Crest Medal <Urteka Region>"
+  },
+  "sidebar.news.doc.item/material/detail/37b0be8a514fda316e5d3b9c4dbed11d": {
+    "message": "Retainer's Spirit"
+  },
+  "sidebar.news.doc.item/material/detail/38d1b60458e3a4c991776a6016521101": {
+    "message": "Pearl Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/39385d5273ec31918eea82133ac58ec6": {
+    "message": "Peach-Dyed Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/3951e021d9992829ea5a7d699875f153": {
+    "message": "Tree Man's Charred Branch"
+  },
+  "sidebar.news.doc.item/material/detail/3ae1f3cd7177e4d27045d4387c756329": {
+    "message": "Dragon Temple's Blessed Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/3bd5d85689ff88853a0ee711bee6f470": {
+    "message": "Beast Guardian's Green Fur"
+  },
+  "sidebar.news.doc.item/material/detail/3cf60023aa3c4468184116c087b7ec52": {
+    "message": "Platinum Blood"
+  },
+  "sidebar.news.doc.item/material/detail/3d53b357d45540cea1e6eb135d8690d3": {
+    "message": "Dragon Fang"
+  },
+  "sidebar.news.doc.item/material/detail/3ea0f14bde2f0cfeeda5d4ae136cd31e": {
+    "message": "Fiend's Perch"
+  },
+  "sidebar.news.doc.item/material/detail/3feb28d2d649c8ba16a3fad4fadcb696": {
+    "message": "Gleaming Golden Feather"
+  },
+  "sidebar.news.doc.item/material/detail/4042a71bc0b17f1d404bfb608da532b6": {
+    "message": "Unappraised Snow Trinket (King)"
+  },
+  "sidebar.news.doc.item/material/detail/40752a592f80a4ffae612048b5f31c84": {
+    "message": "Soft Tissue Erasure Gemstone"
+  },
+  "sidebar.news.doc.item/material/detail/4176d8a36d991c11e345bbc1f43dc1c0": {
+    "message": "Sinister Carrion"
+  },
+  "sidebar.news.doc.item/material/detail/4190f5d07b27cdfed0be6df64b671d56": {
+    "message": "Mement Fiber <Urteca Region>"
+  },
+  "sidebar.news.doc.item/material/detail/4219bcf5af44dfbbdb862ebdf8c4487d": {
+    "message": "Fruit of Inspiration (Resurrection)"
+  },
+  "sidebar.news.doc.item/material/detail/42d4ea086ac19b873d728c8759ba788f": {
+    "message": "Mithril Ore"
+  },
+  "sidebar.news.doc.item/material/detail/45727c098c6129217a98a052f01f3917": {
+    "message": "Ashen Flower Rock"
+  },
+  "sidebar.news.doc.item/material/detail/45984935c93841dd630bbd74e594bf17": {
+    "message": "Silvery Bristles"
+  },
+  "sidebar.news.doc.item/material/detail/45d4716a821ffd93b04b0760f97f0a14": {
+    "message": "Crest of Golden Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/46635848869d8a09a7eabfc365a57aee": {
+    "message": "Magick-Tinged Bone"
+  },
+  "sidebar.news.doc.item/material/detail/46826901939cd93f6d16d62cf78148ca": {
+    "message": "Scroll of Tribute"
+  },
+  "sidebar.news.doc.item/material/detail/470c74d299bda96ec4884faff33cbd96": {
+    "message": "Unappraised Snow Trinket (General)"
+  },
+  "sidebar.news.doc.item/material/detail/47b4c142b195ea2934cbb226eee218eb": {
+    "message": "Healing Drop"
+  },
+  "sidebar.news.doc.item/material/detail/47c674f49bf9e63b6e14a61b131bf92c": {
+    "message": "Petrified Wood"
+  },
+  "sidebar.news.doc.item/material/detail/47e398f8bcbe67e2a363180f365b09c9": {
+    "message": "Shock Crest [Lightning Def Down] Custom"
+  },
+  "sidebar.news.doc.item/material/detail/48375565fab3d768ce1da5db62163183": {
+    "message": "Zandoratalis"
+  },
+  "sidebar.news.doc.item/material/detail/483eaaa6c1cc29bfe165c47d3bca675a": {
+    "message": "Crest of Crystallization+"
+  },
+  "sidebar.news.doc.item/material/detail/4877f7b251e7a64bc11be37f0c5eb873": {
+    "message": "Crest of Depleted Magick Defense+"
+  },
+  "sidebar.news.doc.item/material/detail/48b9b0be4e78ae66e9cbb80023404f6d": {
+    "message": "Quality Attack Upgrade Rock"
+  },
+  "sidebar.news.doc.item/material/detail/491ea34b8ff8ea30cdbc1e8e155f3e22": {
+    "message": "Mandrake Twig"
+  },
+  "sidebar.news.doc.item/material/detail/49df5790e92e35d0b2d4dc2fd0a278a9": {
+    "message": "Great Ogre's Raw Striped Hide"
+  },
+  "sidebar.news.doc.item/material/detail/4a9e5d98645b1a0274793349526f8593": {
+    "message": "Dark Blessing Crest (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/4c06884a4375aa21117269bbcb6bbfde": {
+    "message": "Special Grade Fragrant Wood"
+  },
+  "sidebar.news.doc.item/material/detail/4c4982551ea8401c944fd884fd4164ad": {
+    "message": "Dual-Resist Crest [Magic Attack & Magic Defense] (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/4cc683ed21fba172092718f58a73dc02": {
+    "message": "Soft Soil"
+  },
+  "sidebar.news.doc.item/material/detail/4cd9cc9724406d68eb65cbb7e895d884": {
+    "message": "Demon's Secret Aged Sake"
+  },
+  "sidebar.news.doc.item/material/detail/4d64dff7284a1af9b4a38ecd0728acb8": {
+    "message": "Troll's Poisonous Moss"
+  },
+  "sidebar.news.doc.item/material/detail/4d8d1c71a2f2979893915ed73767b26d": {
+    "message": "Crest of Stunning Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/4dcca8e0e84a730e9d74d7703f6f8241": {
+    "message": "/ Colossus Horn"
+  },
+  "sidebar.news.doc.item/material/detail/4e207246757ab89c0fdb983bd40fe0fb": {
+    "message": "Red Dye Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/4e5b643cb25e81ab5fde39b62006e9be": {
+    "message": "Wind-Twisted Thread"
+  },
+  "sidebar.news.doc.item/material/detail/4f904cf731d80e1dd9d7625ee16200bb": {
+    "message": "Demihuman Cutter Stone"
+  },
+  "sidebar.news.doc.item/material/detail/5017771f52391aaf54c159738c2d0d31": {
+    "message": "Scroll of Holy"
+  },
+  "sidebar.news.doc.item/material/detail/516aa2ce7c2dbdfbc899c288dc6eb852": {
+    "message": "Aerated Water"
+  },
+  "sidebar.news.doc.item/material/detail/540341fd21a3e12c0b89aef425309999": {
+    "message": "Rainbow-Dyed Curved Claw"
+  },
+  "sidebar.news.doc.item/material/detail/54125d0a2e79119b9a5d38831bdbea25": {
+    "message": "Old Brick Material"
+  },
+  "sidebar.news.doc.item/material/detail/541e3dd0638f5d8150c2ad633a3241a8": {
+    "message": "Bewitching Twig"
+  },
+  "sidebar.news.doc.item/material/detail/54dc806d0b5aff84ad905494ddd2b1cd": {
+    "message": "Crest of Sidesplitting Laughter+"
+  },
+  "sidebar.news.doc.item/material/detail/55c9178cba4ab1773ca297161ae8505b": {
+    "message": "Cockatrice Poison Gland"
+  },
+  "sidebar.news.doc.item/material/detail/55e3ef6bc95f775a7d58ec29d1d11cf4": {
+    "message": "Griffin Spinel"
+  },
+  "sidebar.news.doc.item/material/detail/55f05298f506ebbbd6191c0514cea756": {
+    "message": "Silken Sand"
+  },
+  "sidebar.news.doc.item/material/detail/57637fe235d65ddfa4bff1466f425a6d": {
+    "message": "Crest of Depleted Defense+"
+  },
+  "sidebar.news.doc.item/material/detail/58501680c4ccfb6f4310202ba22a4e7b": {
+    "message": "Spirit Iron Stone Fragment"
+  },
+  "sidebar.news.doc.item/material/detail/5893b517bde5989f2f6c0123e15da99c": {
+    "message": "Scroll of Magickal Defense"
+  },
+  "sidebar.news.doc.item/material/detail/58b3a17af997eadae16d26a51ecc0dd1": {
+    "message": "Madness Amulet"
+  },
+  "sidebar.news.doc.item/material/detail/599e0146c44a0db68d72a4869de5024f": {
+    "message": "Rathnite Local Hardwood"
+  },
+  "sidebar.news.doc.item/material/detail/5a8a1fb2bd1a7ec741f13ae8ec2d7412": {
+    "message": "Black Wood"
+  },
+  "sidebar.news.doc.item/material/detail/5b2f223dd1027eb39adc546d98ad85b9": {
+    "message": "Spore-Covered Discolored Feather"
+  },
+  "sidebar.news.doc.item/material/detail/5b89d24331f9b2a1fad7675d37d0c013": {
+    "message": "Fruit of Inspiration (Restoration)"
+  },
+  "sidebar.news.doc.item/material/detail/5c104759ab3840b62afe3acb5ce714b4": {
+    "message": "Spider Thread"
+  },
+  "sidebar.news.doc.item/material/detail/5cbc6c4df827855ec3ecbcf4d8828b33": {
+    "message": "The Wise Wizard's Chronicles"
+  },
+  "sidebar.news.doc.item/material/detail/5cef00faf21833b119fa493723221e52": {
+    "message": "Ancient Wheat Ear"
+  },
+  "sidebar.news.doc.item/material/detail/5d57796e73f6cc6e50ec01f05e76e4b8": {
+    "message": "Gala Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/5e47e53047ea6737e4fe0dab42144d03": {
+    "message": "Flame Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/5ef1c08bd7398ced2ad79cd70903012f": {
+    "message": "Magick Silt"
+  },
+  "sidebar.news.doc.item/material/detail/5fa8f601470f79cee79ed39bd244a469": {
+    "message": "Wijnruit"
+  },
+  "sidebar.news.doc.item/material/detail/60f3e832a59dd8adac4233b0d4fa171a": {
+    "message": "Blazing Lizard Pelt"
+  },
+  "sidebar.news.doc.item/material/detail/622ffe6f19fdbce4aa8cefb736c85a5c": {
+    "message": "Rotten Tree"
+  },
+  "sidebar.news.doc.item/material/detail/626953b25ca857ce242f31a29ac51c4f": {
+    "message": "Ancient Grimoire"
+  },
+  "sidebar.news.doc.item/material/detail/62a652a9684ca0f7bb3ea0954c7d5038": {
+    "message": "Sphinx Hair"
+  },
+  "sidebar.news.doc.item/material/detail/62badf3d61621e9f8ae6b97f80cbfdfb": {
+    "message": "Cave Shrimp Eggs"
+  },
+  "sidebar.news.doc.item/material/detail/6367a21bd86e61e0b6ffafb22d7937ba": {
+    "message": "Bird Feather"
+  },
+  "sidebar.news.doc.item/material/detail/65e9f148cad99b9aea3de65a8c9334ce": {
+    "message": "Fruit of Inspiration (Protection)"
+  },
+  "sidebar.news.doc.item/material/detail/6603659b3226c69a9381d823511dc5d6": {
+    "message": "Ringing Ore"
+  },
+  "sidebar.news.doc.item/material/detail/66192327012375690f37032a928e5d90": {
+    "message": "Flexible Beast Fur"
+  },
+  "sidebar.news.doc.item/material/detail/66bc091d4f1348a83df3391508d7a138": {
+    "message": "High Quality Gala Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/67a50d9d7f218c52d00ff0461efe44cb": {
+    "message": "Crest of Greater Tarring+"
+  },
+  "sidebar.news.doc.item/material/detail/67b1ae3b91860f2fca61c6623ee4591b": {
+    "message": "Crest of Sealing+"
+  },
+  "sidebar.news.doc.item/material/detail/694005a26c0a5ad5f85c30c5315c7803": {
+    "message": "Fruit of Inspiration (Heavy)"
+  },
+  "sidebar.news.doc.item/material/detail/6944378df58a6a5c07a11487b2b3d750": {
+    "message": "Pigeon Blood"
+  },
+  "sidebar.news.doc.item/material/detail/69bc571bd8e9ab1fdec8d36e498b665b": {
+    "message": "Rose Megadosys"
+  },
+  "sidebar.news.doc.item/material/detail/6a8cf050a2c5fdd869f588858d3c54e1": {
+    "message": "Crest of Fatal Poison+"
+  },
+  "sidebar.news.doc.item/material/detail/6b4aee90f7841295a5465604a38edf19": {
+    "message": "Thick Dragon Scale"
+  },
+  "sidebar.news.doc.item/material/detail/6bcd1df69bc50bf7becd62f6bc0f4699": {
+    "message": "Fallen Soldier Stone"
+  },
+  "sidebar.news.doc.item/material/detail/6c702edfd5c26b621952b0aca32382aa": {
+    "message": "Snow-White Mane"
+  },
+  "sidebar.news.doc.item/material/detail/6d2f3f23e80b0a6d6fd91773d1871666": {
+    "message": "Flame Blessing Crest (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/6e9b7123b27d692149f4d19c8431692c": {
+    "message": "Scroll of Dream and Reality"
+  },
+  "sidebar.news.doc.item/material/detail/6ee4edfe7f0f6cec602d72cbe80dc5be": {
+    "message": "Animal Bone"
+  },
+  "sidebar.news.doc.item/material/detail/6f0038c783a589d4855018f02914b688": {
+    "message": "Scroll of Thunder"
+  },
+  "sidebar.news.doc.item/material/detail/70107faa93ff6acf6db25435811e49d9": {
+    "message": "Black Dye"
+  },
+  "sidebar.news.doc.item/material/detail/70b9358b03ba110a658cb75d6cafd569": {
+    "message": "Holy Crest [Holy Def Down] Custom"
+  },
+  "sidebar.news.doc.item/material/detail/71c9b1df17996aee6502d66aa6cfc65c": {
+    "message": "White Wood"
+  },
+  "sidebar.news.doc.item/material/detail/71c9b382f7fba2046e373c3674d1370b": {
+    "message": "Demon Horn of the Messenger"
+  },
+  "sidebar.news.doc.item/material/detail/73838e7c604f8de1068c0bf5def6cd42": {
+    "message": "Steel Featherwork"
+  },
+  "sidebar.news.doc.item/material/detail/73bbbf83e6eafccf87ec6bb377a0ceea": {
+    "message": "Giant Killer Stone"
+  },
+  "sidebar.news.doc.item/material/detail/73e95924d408d3355c60cef3d6518560": {
+    "message": "Bone Pearl"
+  },
+  "sidebar.news.doc.item/material/detail/74549a7a024f119cda72314b532f7777": {
+    "message": "Keystone to Ruin"
+  },
+  "sidebar.news.doc.item/material/detail/7458f869b8954cab98231cbc6b9cc419": {
+    "message": "Pyroclastic Rock"
+  },
+  "sidebar.news.doc.item/material/detail/75fff80dc48c871a4c2f66e8007a72b0": {
+    "message": "Giant's Single Hide"
+  },
+  "sidebar.news.doc.item/material/detail/76fbfb76ae1750bda17091e6821a7b03": {
+    "message": "Simple Purification Crystal"
+  },
+  "sidebar.news.doc.item/material/detail/77722d4f40336d7f07f80d1dbbe7bcc5": {
+    "message": "Filament"
+  },
+  "sidebar.news.doc.item/material/detail/77ab2f341d7838e8509b4a7844b71817": {
+    "message": "Dragon Cotton Flower in the Temple Medicinal Garden"
+  },
+  "sidebar.news.doc.item/material/detail/77bdba53fd8dbd5dfbef15ad2b9ac7fb": {
+    "message": "Bright Fire Wing"
+  },
+  "sidebar.news.doc.item/material/detail/77d454d8d1a5ecc6d54076cee6304797": {
+    "message": "Iron Thread"
+  },
+  "sidebar.news.doc.item/material/detail/77de0c6d66556162cde9ccd8ae18e9ba": {
+    "message": "Lindwurm Fin"
+  },
+  "sidebar.news.doc.item/material/detail/77f41a80998962fa0642b2033966c435": {
+    "message": "Sand of Reminiscence"
+  },
+  "sidebar.news.doc.item/material/detail/788f0a2aacc29fd39d832ef15b4dc7de": {
+    "message": "Scroll of Fire"
+  },
+  "sidebar.news.doc.item/material/detail/7891776d4c3cf843f611a1165ef1bd57": {
+    "message": "Fine Femur"
+  },
+  "sidebar.news.doc.item/material/detail/78a96a78623a35d9e53b697db4a0b347": {
+    "message": "Blazing Crown Horn"
+  },
+  "sidebar.news.doc.item/material/detail/7a6dae33e60b0a28f58c9ce9383ee6ca": {
+    "message": "Memento Fiber <Megdosis Region>"
+  },
+  "sidebar.news.doc.item/material/detail/7bb6385ef06205748cd2e7cc5be08b19": {
+    "message": "Star Sphene"
+  },
+  "sidebar.news.doc.item/material/detail/7c0bb4f2ad3a271b42ba569aa15ffda1": {
+    "message": "Unappraised Cloud Trinket (Soldier)"
+  },
+  "sidebar.news.doc.item/material/detail/7c31dc0b57de158476584b55cdd68e5f": {
+    "message": "Scaly Hide Engraved with Old Scars"
+  },
+  "sidebar.news.doc.item/material/detail/7c3440dde5c25fbfdd18ea3356c71c04": {
+    "message": "False Wings of the Pixie"
+  },
+  "sidebar.news.doc.item/material/detail/7d11ea0e6a50c7d0ad111ca9d50dfe7e": {
+    "message": "Low-Grade Reinforced Armor"
+  },
+  "sidebar.news.doc.item/material/detail/7d1244e6e200e9d8aec03c4bc4d1950e": {
+    "message": "Smooth White Mud"
+  },
+  "sidebar.news.doc.item/material/detail/7d70ac3feab239bef90950833326dea8": {
+    "message": "Giant Fur"
+  },
+  "sidebar.news.doc.item/material/detail/7de05b94fb9a153c742cc5fe660b47a1": {
+    "message": "Amber Dragon Scale"
+  },
+  "sidebar.news.doc.item/material/detail/80cbf136e8391adfd75de409e5853694": {
+    "message": "Envoy's Loathsome Tail"
+  },
+  "sidebar.news.doc.item/material/detail/80f187e3ae387024090dd5a6f4fde5a9": {
+    "message": "Griffin Feather"
+  },
+  "sidebar.news.doc.item/material/detail/81800ef62ff029a0826c53f7dad821f0": {
+    "message": "Fruit of Inspiration (Weaken)"
+  },
+  "sidebar.news.doc.item/material/detail/8238a4df3b1c57d320ff6c9881078ed8": {
+    "message": "Troll Blue Poison Moss"
+  },
+  "sidebar.news.doc.item/material/detail/825221028c42192ecc9540a784e34225": {
+    "message": "Cracked Black Horn"
+  },
+  "sidebar.news.doc.item/material/detail/853319011d7a13e2b4f2456e9ba47da3": {
+    "message": "Goblin Horn"
+  },
+  "sidebar.news.doc.item/material/detail/85c8856af0716a0cb5c531e65362d53f": {
+    "message": "Giant Apophyllite"
+  },
+  "sidebar.news.doc.item/material/detail/85f167fa77b4f10e2720c86a42230f98": {
+    "message": "Flicker Gem"
+  },
+  "sidebar.news.doc.item/material/detail/862b63a2ec1f34e786cfe7f92ee58eca": {
+    "message": "Reward Medal"
+  },
+  "sidebar.news.doc.item/material/detail/873c5477ecd90e3bf3759f3a250bb969": {
+    "message": "Dual-Resist Crest [Physical Attack & Physical Defense] (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/87942d97d5f55d8cc119d32f3f9f7eb2": {
+    "message": "Leather Cord"
+  },
+  "sidebar.news.doc.item/material/detail/8875f5819b05b43acc540a22b385d634": {
+    "message": "Fine mahogany wood"
+  },
+  "sidebar.news.doc.item/material/detail/88f089d18efaf6c9ead6b00faa68a5ce": {
+    "message": "Unappraised Cloud Trinket (Emperor)"
+  },
+  "sidebar.news.doc.item/material/detail/89501ebfcefa2d5461d68e78101d7823": {
+    "message": "Magical Potion"
+  },
+  "sidebar.news.doc.item/material/detail/8a1f5c47dc62a377ca19adba86b9bc72": {
+    "message": "Fruit of Inspiration (Fearless)"
+  },
+  "sidebar.news.doc.item/material/detail/8a718045109c6d7746b41ca175f92044": {
+    "message": "White Bone Rock"
+  },
+  "sidebar.news.doc.item/material/detail/8ae4acf76ae251096b7c659072ac2c5b": {
+    "message": "Wet Black Feather"
+  },
+  "sidebar.news.doc.item/material/detail/8b4abbf4730d67f4a7feed87927d7b00": {
+    "message": "Vulture Talon of Ruin"
+  },
+  "sidebar.news.doc.item/material/detail/8b8f7e3d2714b1e3d2487ccf4fb814c0": {
+    "message": "Demon Expeller Stone"
+  },
+  "sidebar.news.doc.item/material/detail/8b9e1bdd4eebc4f735dd2727d0553a93": {
+    "message": "Rosewood"
+  },
+  "sidebar.news.doc.item/material/detail/8bcdbcbe542ba04f89efca7ed1a254ed": {
+    "message": "Soul Siphoning Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/8d8f996988ebd9eed7b3e5741eeac466": {
+    "message": "Dark Clouds Smoky Quartz"
+  },
+  "sidebar.news.doc.item/material/detail/8e271b77076acdf9244327fd814f3230": {
+    "message": "Crest of Superior Magick (Freezing)+"
+  },
+  "sidebar.news.doc.item/material/detail/8e9913421a8393eb74f58c4699c1631a": {
+    "message": "Crest of Tar Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/8eb8065f17c36c25272251358ff38c0f": {
+    "message": "Relic Steel <Megdosis Region>"
+  },
+  "sidebar.news.doc.item/material/detail/9050e3c90ea8ed391061a16d62552207": {
+    "message": "Orcish Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/905c0b1afe4db20c0f6404b4b433c998": {
+    "message": "Witch's Velvet"
+  },
+  "sidebar.news.doc.item/material/detail/910bc0bff9a2d91d03122237776cbd1e": {
+    "message": "Millennium Moss"
+  },
+  "sidebar.news.doc.item/material/detail/911ae8acaa330f44906e5ede59bd1747": {
+    "message": "Ent Seed"
+  },
+  "sidebar.news.doc.item/material/detail/91e7dabb3de1910dbff349a592c40a14": {
+    "message": "Crest of Poison Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/92b15ea3028b15b6d983e6157c694a6d": {
+    "message": "Blue-Gray Dragon Scale"
+  },
+  "sidebar.news.doc.item/material/detail/92cb6556b1aebd75b689856586642d97": {
+    "message": "Gleipnir"
+  },
+  "sidebar.news.doc.item/material/detail/93c808774e3ec3b56da1c491d4df813e": {
+    "message": "Executor's Spirit"
+  },
+  "sidebar.news.doc.item/material/detail/93d06e32296a04d215adf4c0ac725baf": {
+    "message": "Demon Leather Tanning Solution"
+  },
+  "sidebar.news.doc.item/material/detail/94ba711aae377b2996ce1069a9c78201": {
+    "message": "High Quality Wood"
+  },
+  "sidebar.news.doc.item/material/detail/955b35de83f811b03ce4529b3dcd6e0f": {
+    "message": "Moonlight Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/9618879378a85a98c9b50c97335a7792": {
+    "message": "Crab Brittlegill"
+  },
+  "sidebar.news.doc.item/material/detail/9628a6d6294e0ce08b02fa4c083bae1d": {
+    "message": "Crest of Drench Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/96de01662e45ed4568931735f593079a": {
+    "message": "Bone Meal"
+  },
+  "sidebar.news.doc.item/material/detail/96ee04b0647b31ad6f0f699fb0a1a4c3": {
+    "message": "Wriggling Living Tree Bark"
+  },
+  "sidebar.news.doc.item/material/detail/97005aaf91cf4d9b6a2b8ab70a1f8317": {
+    "message": "Bloodied Giant Tusk"
+  },
+  "sidebar.news.doc.item/material/detail/975a6d13a78cb5afe072f8767c8f4461": {
+    "message": "Spirit Resonance Mudsand"
+  },
+  "sidebar.news.doc.item/material/detail/977a40356a06e4eec5e4fe0042e39222": {
+    "message": "Urteca Hot Spring Water"
+  },
+  "sidebar.news.doc.item/material/detail/97f3e09cc3d1972b58afa7fa04345575": {
+    "message": "Drómi"
+  },
+  "sidebar.news.doc.item/material/detail/990a0dc6f8872e3540398632089ebcca": {
+    "message": "Ancient Wheat"
+  },
+  "sidebar.news.doc.item/material/detail/99161db56430533d3d815fdb16a5215c": {
+    "message": "Scorched Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/991b83cd5b944827219c90fdc8970a9c": {
+    "message": "Energy Liquid"
+  },
+  "sidebar.news.doc.item/material/detail/99282b33baa88b0c794820d60c954546": {
+    "message": "Harpy Breast Meat"
+  },
+  "sidebar.news.doc.item/material/detail/9943a598c33ebf708c113d7aa0864dd8": {
+    "message": "Crest of Fragility+"
+  },
+  "sidebar.news.doc.item/material/detail/99fa66a31eab260b0dd5cbe6bf214b76": {
+    "message": "Green Dye"
+  },
+  "sidebar.news.doc.item/material/detail/9a3c83febeff936194eedd2a1745a7bf": {
+    "message": "Unappraised Snow Trinket (Soldier)"
+  },
+  "sidebar.news.doc.item/material/detail/9ab018f727acddd2107ff6b8467f7699": {
+    "message": "Sanct Sap"
+  },
+  "sidebar.news.doc.item/material/detail/9b3f9337b62cfe642f796f64e2192335": {
+    "message": "Dazzling Silver Plume"
+  },
+  "sidebar.news.doc.item/material/detail/9b51dc87ad301dad008006395c6b9f5d": {
+    "message": "Water Dragon's Sharp Fang"
+  },
+  "sidebar.news.doc.item/material/detail/9bac34aca9daa30344f556a4818ee489": {
+    "message": "Strong Thread"
+  },
+  "sidebar.news.doc.item/material/detail/9c2d88ccf519901151f8b9a29ad7edcd": {
+    "message": "Griffin's Glossy Feather"
+  },
+  "sidebar.news.doc.item/material/detail/9c367e04fbd05c6210db73a2f8eb776b": {
+    "message": "Beast Fur"
+  },
+  "sidebar.news.doc.item/material/detail/9d18b815cc84ff58952dd0f552198b15": {
+    "message": "Darkness Crest [Dark Def Down] Custom"
+  },
+  "sidebar.news.doc.item/material/detail/9db44c4855f1f9ed87d72e847083f3ac": {
+    "message": "Water-Carved Unidentified Equipment [King]"
+  },
+  "sidebar.news.doc.item/material/detail/9e7f6ef2eb29f96bbd61c3851d4be580": {
+    "message": "Ogre's Horn"
+  },
+  "sidebar.news.doc.item/material/detail/a10c9410b1a0959f8f57aaf626509cce": {
+    "message": "Ribbon of Rich Bounty"
+  },
+  "sidebar.news.doc.item/material/detail/a35a416b5ad0621432d24a03c98b6a24": {
+    "message": "Charged Great Vessel"
+  },
+  "sidebar.news.doc.item/material/detail/a395d0b573307b500ad8c1fc33eba913": {
+    "message": "Golden Mistletoe"
+  },
+  "sidebar.news.doc.item/material/detail/a3cf40344fdfb218b8c03eea83add88b": {
+    "message": "Animal Fur"
+  },
+  "sidebar.news.doc.item/material/detail/a3ddbba0a495d7c987d6faef6998f682": {
+    "message": "Forbidden Gold Sand"
+  },
+  "sidebar.news.doc.item/material/detail/a533bc2d3ad45e9d68f3134a9ab408b0": {
+    "message": "Demon Dragon Jaw Thorn"
+  },
+  "sidebar.news.doc.item/material/detail/a5a3c2335a220044c82f76c50fc31907": {
+    "message": "Scroll of Darkness"
+  },
+  "sidebar.news.doc.item/material/detail/a600ff05efe11e13c3fb7c12a9867809": {
+    "message": "Padding"
+  },
+  "sidebar.news.doc.item/material/detail/a6800c9c32effe7e0e4092cb5b73b435": {
+    "message": "Tree Core Grass"
+  },
+  "sidebar.news.doc.item/material/detail/a72acea0da7ab2d0d275d516ae1dd5a8": {
+    "message": "Scroll of True Shadow"
+  },
+  "sidebar.news.doc.item/material/detail/a784988a634539f718c7e934ab592427": {
+    "message": "Alchemic Wood"
+  },
+  "sidebar.news.doc.item/material/detail/a8a5ce2e587c5904f54203a2593d020f": {
+    "message": "Black Ore"
+  },
+  "sidebar.news.doc.item/material/detail/a8c3f2da6341e09ca0372941a873b5a2": {
+    "message": "Underworld Drop"
+  },
+  "sidebar.news.doc.item/material/detail/a8d5d695a6de42a67494bca08fefab37": {
+    "message": "Strong Acid Slime Piece"
+  },
+  "sidebar.news.doc.item/material/detail/a8f662cd5fc32a709f733c5b5582785d": {
+    "message": "Transmuted Fur"
+  },
+  "sidebar.news.doc.item/material/detail/a907e20b03364b777160ff694170a001": {
+    "message": "Blob Flesh"
+  },
+  "sidebar.news.doc.item/material/detail/a9df8f15db0977950ba645dbaf0db489": {
+    "message": "King Bay Leaf"
+  },
+  "sidebar.news.doc.item/material/detail/aa0753a6a0cbe6478e2698a070f83f5c": {
+    "message": "Tinctura"
+  },
+  "sidebar.news.doc.item/material/detail/aa49645d5a2ee4630f78fe4e04530412": {
+    "message": "Dragonkin Stone"
+  },
+  "sidebar.news.doc.item/material/detail/ab0c002316ead413575bf65301531725": {
+    "message": "Unappraised Cloud Trinket (King)"
+  },
+  "sidebar.news.doc.item/material/detail/ab421dc4566a4bba402cde3a23061776": {
+    "message": "Manticore Raw Pelt"
+  },
+  "sidebar.news.doc.item/material/detail/abf7623abc38eb5e0f7d70044cb9f456": {
+    "message": "Ogre Fur"
+  },
+  "sidebar.news.doc.item/material/detail/addace6786bf6d650b500b76a3ace104": {
+    "message": "Speckled Mood Garnet"
+  },
+  "sidebar.news.doc.item/material/detail/ade28f73261f7b2895fd40400b3dc35e": {
+    "message": "Cave Shrimp"
+  },
+  "sidebar.news.doc.item/material/detail/adeff52bbb1a7d0ff303f877b9e2e065": {
+    "message": "Crest of Sleep Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/ae7f03ef34db418d2b1ddd9284f90cc3": {
+    "message": "Demon Thread"
+  },
+  "sidebar.news.doc.item/material/detail/af458d59bdf7aaaee8d31b164da785d0": {
+    "message": "Fireproof Cord"
+  },
+  "sidebar.news.doc.item/material/detail/af4bc327d1fd2ba19c741a6e9acff533": {
+    "message": "Cursed Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/af5891c3f220588184b975aa8e07b285": {
+    "message": "Blue Alluvial Gold"
+  },
+  "sidebar.news.doc.item/material/detail/af7f8f634f4543266b30890963f304b1": {
+    "message": "Fruit of Inspiration (Attraction)"
+  },
+  "sidebar.news.doc.item/material/detail/b01bff98d19d90c4104fa609907b0807": {
+    "message": "Sequoia Wood"
+  },
+  "sidebar.news.doc.item/material/detail/b1189429d97adb50ed2f5f464b5eba97": {
+    "message": "Distorted Horn of Calamity"
+  },
+  "sidebar.news.doc.item/material/detail/b27d9badde9f999ce3ebede1ed93f49e": {
+    "message": "Ogre Bristles"
+  },
+  "sidebar.news.doc.item/material/detail/b3a5e325543122eee4e82eb754581d37": {
+    "message": "Bronze Tail Feather"
+  },
+  "sidebar.news.doc.item/material/detail/b3e99a8ded075de1c2e6f678c9580b75": {
+    "message": "Demon Bird Feather"
+  },
+  "sidebar.news.doc.item/material/detail/b4a4b29c814bf04c137055808c5803ce": {
+    "message": "Discolored Hard Horn"
+  },
+  "sidebar.news.doc.item/material/detail/b4ae60c8ad881e173fbb721aa94cbce2": {
+    "message": "Anti-Magic Satin"
+  },
+  "sidebar.news.doc.item/material/detail/b4cd625e50d01b006f38bd773a2ba548": {
+    "message": "Large Caterpillar"
+  },
+  "sidebar.news.doc.item/material/detail/b56fe261441f95a680e3dc0a48d84b3e": {
+    "message": "Void Pulsation"
+  },
+  "sidebar.news.doc.item/material/detail/b5efcc39aa56f2fa1da437df3436ddf0": {
+    "message": "Unappraised Cloud Trinket (General)"
+  },
+  "sidebar.news.doc.item/material/detail/b6986850bed40b68e8b40d956bfa8750": {
+    "message": "Crest of Torpor Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/b6af000a08aab7e21285bf0090c54542": {
+    "message": "Moth Hard Gem"
+  },
+  "sidebar.news.doc.item/material/detail/b719c18c79b78a9bfa15b008b3f358cf": {
+    "message": "Volcanic Mountain Ash"
+  },
+  "sidebar.news.doc.item/material/detail/b76cbe34b64df2fb9fc0178453d56669": {
+    "message": "Fine Bleached Bone"
+  },
+  "sidebar.news.doc.item/material/detail/b7d5e7622ba3c95d078bf1f1fe3c1b78": {
+    "message": "Brittle Sandstone"
+  },
+  "sidebar.news.doc.item/material/detail/b9dd1372da9818dbfc0cc56f15a62274": {
+    "message": "Lightning Blessing Crest (Modified)"
+  },
+  "sidebar.news.doc.item/material/detail/b9ef467ef50edcc431a600597bfdbf9c": {
+    "message": "Silver Eye Ore"
+  },
+  "sidebar.news.doc.item/material/detail/bb737ac35f0248414e33e2b77cb024e0": {
+    "message": "Crest of Deeper Sleep+"
+  },
+  "sidebar.news.doc.item/material/detail/bb8794700a73da385df869b579ac501d": {
+    "message": "Toadstool Sitter"
+  },
+  "sidebar.news.doc.item/material/detail/bc5ed6f888754a894ba0ef14a9aa74ef": {
+    "message": "Unappraised Flight Trinket (Soldier)"
+  },
+  "sidebar.news.doc.item/material/detail/bcd3698966b974448f74f0ddf13d888d": {
+    "message": "Mandragora Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/be67ccd5bc24824cea5eac6eab6a6a2c": {
+    "message": "Attack Upgrade Rock"
+  },
+  "sidebar.news.doc.item/material/detail/be6fc6153f6e4258a543311b7484a138": {
+    "message": "Dragon Temple's Charm"
+  },
+  "sidebar.news.doc.item/material/detail/be94e6eaadb09390d35ccfd2055d2373": {
+    "message": "Clear Insect Wing"
+  },
+  "sidebar.news.doc.item/material/detail/bea6f15aedcfcca8c84b1329479b7523": {
+    "message": "Cursed Spine"
+  },
+  "sidebar.news.doc.item/material/detail/c068415c821b6b45d6872d9eea3396bc": {
+    "message": "Crest of Greater Torpor+"
+  },
+  "sidebar.news.doc.item/material/detail/c1461eb097e596a93e72ddf29af7daca": {
+    "message": "Royal Blazing Rock"
+  },
+  "sidebar.news.doc.item/material/detail/c1564e3db904b60ccea0c1b16320f8ce": {
+    "message": "Morrow Lauan Wood"
+  },
+  "sidebar.news.doc.item/material/detail/c15c039f781bc75eade4d6291bf0ba86": {
+    "message": "Goblin's Flower"
+  },
+  "sidebar.news.doc.item/material/detail/c1649b0b406cfc97c96031d1c55d5f76": {
+    "message": "Crest of Glittering Gold+"
+  },
+  "sidebar.news.doc.item/material/detail/c16d5e8e55b54d3e033a2910319080fc": {
+    "message": "Belladonna"
+  },
+  "sidebar.news.doc.item/material/detail/c233846e35f748fb734b8a5f511bb38f": {
+    "message": "Water Purification Stone Powder"
+  },
+  "sidebar.news.doc.item/material/detail/c27f3f9e0d3f614e7cb35cd53b8de993": {
+    "message": "Crimson Dragon-Sculpted Scale"
+  },
+  "sidebar.news.doc.item/material/detail/c302b4f2591d977017f5f13108d15c7c": {
+    "message": "Sacred Flame Steel"
+  },
+  "sidebar.news.doc.item/material/detail/c3f3c0fa7c165926baaa6a2c186ec1b6": {
+    "message": "Cursed Skull"
+  },
+  "sidebar.news.doc.item/material/detail/c405896a311b4a9426fb4d19413eaa8c": {
+    "message": "Cobalt Heliotrope"
+  },
+  "sidebar.news.doc.item/material/detail/c47e68e7e5d55b0c79c55812dc69c9b7": {
+    "message": "Zircon"
+  },
+  "sidebar.news.doc.item/material/detail/c49c5b58075c3490701e4a8ff6b01c0e": {
+    "message": "Crest of Sanctity+"
+  },
+  "sidebar.news.doc.item/material/detail/c4e9ab18f6a1485a07edf3123ddff865": {
+    "message": "Fruit of Inspiration (Harden)"
+  },
+  "sidebar.news.doc.item/material/detail/c5bf0df2a7a9113ae2a4308ad4ea8bf1": {
+    "message": "Thick Hard Bone"
+  },
+  "sidebar.news.doc.item/material/detail/c5d0fe0c78833066bd52e6158f0f007d": {
+    "message": "Blue Dye Fluid"
+  },
+  "sidebar.news.doc.item/material/detail/c5f7ccf2b62968a583d63026b03a8161": {
+    "message": "Chimera Goat Horn"
+  },
+  "sidebar.news.doc.item/material/detail/c5fb40111f4249a3f18d01143014b877": {
+    "message": "Elemental Lace"
+  },
+  "sidebar.news.doc.item/material/detail/c609fd20cba7cf3160e8c0fb6125ab2d": {
+    "message": "Deenan Hyssop"
+  },
+  "sidebar.news.doc.item/material/detail/c67179f051cc3d4de2c97f1d99cf179e": {
+    "message": "Gold-Striped Hardwood"
+  },
+  "sidebar.news.doc.item/material/detail/c7a3c2ce741a1be682e3b8cb34ae7601": {
+    "message": "Beast's Mane"
+  },
+  "sidebar.news.doc.item/material/detail/c7c8baf787e75962dcc5f7816483dd0a": {
+    "message": "Gold Mica"
+  },
+  "sidebar.news.doc.item/material/detail/c7e553508088a971ee74499f14bde115": {
+    "message": "/ Atonement Magic Crystal"
+  },
+  "sidebar.news.doc.item/material/detail/c7f6565e4eb9e1b597eda9969b7e1ecf": {
+    "message": "Huge Dragon Bone Lump"
+  },
+  "sidebar.news.doc.item/material/detail/c8282181c19c0d9de56b33d2df342da5": {
+    "message": "Shiny white Bonebiter Beetle"
+  },
+  "sidebar.news.doc.item/material/detail/c92ebeafac865bfaf970b4700ec2a3f9": {
+    "message": "Demon Beast's Liver"
+  },
+  "sidebar.news.doc.item/material/detail/c9eff8d80b97411b9cd16db839f40edf": {
+    "message": "Magickal Giant Bones"
+  },
+  "sidebar.news.doc.item/material/detail/cb08dfa5316672498c4e37a40be59f5c": {
+    "message": "Black Blade Fragment"
+  },
+  "sidebar.news.doc.item/material/detail/cb4e5cdc3dc6c189e1680d0f67d33f0b": {
+    "message": "Farana Mint"
+  },
+  "sidebar.news.doc.item/material/detail/cb5b35b3af41f59ac48bf5b6dc14a526": {
+    "message": "Crest of Petrification Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/cb95513cffb888a28d53da546de5dd2b": {
+    "message": "Lock Leather"
+  },
+  "sidebar.news.doc.item/material/detail/cbacfabb87b45c9652880ed93de321c1": {
+    "message": "War Demon's Ancestor Nasal Cartilage"
+  },
+  "sidebar.news.doc.item/material/detail/cd18f883d72dd3108ab7fd4f4f81fb9b": {
+    "message": "Courtly Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/cd2b0127365bf5c5ce96e8a936fcfa86": {
+    "message": "Griffin Beak"
+  },
+  "sidebar.news.doc.item/material/detail/cd88cfa06e7ab595d3f52fb9bff8cdc3": {
+    "message": "Mutated Bone Lump"
+  },
+  "sidebar.news.doc.item/material/detail/ce899320e61e32ae2b664cab5d9aebbe": {
+    "message": "Defense Upgrade Rock"
+  },
+  "sidebar.news.doc.item/material/detail/ce93eb6c9d4c588aaf4fe3f5eed1a094": {
+    "message": "Scroll of Great Strength"
+  },
+  "sidebar.news.doc.item/material/detail/cf70cd6356a265e216808a2230b1c144": {
+    "message": "Manticore Scorpion Tail"
+  },
+  "sidebar.news.doc.item/material/detail/d0139a2ad37e715599cffc8ca1c0ca04": {
+    "message": "Crest of Stifle Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/d0760335655fbe13963f499318be5b21": {
+    "message": "Waterweed"
+  },
+  "sidebar.news.doc.item/material/detail/d0eaae87e48d705017db357d806846af": {
+    "message": "Demonic Slasher Stone"
+  },
+  "sidebar.news.doc.item/material/detail/d10ad0bdbe8b8f03676f648ddc6f86f9": {
+    "message": "Crest of Firm Protection+"
+  },
+  "sidebar.news.doc.item/material/detail/d1f53bb18aa72f2da6a328bc43cffe44": {
+    "message": "Ominous Horn"
+  },
+  "sidebar.news.doc.item/material/detail/d3a3036ed00bdac5700b103e80fb854b": {
+    "message": "Angus Horn"
+  },
+  "sidebar.news.doc.item/material/detail/d3b621a0b366bc99f9d0f78ef68231ab": {
+    "message": "Demonic Beast Snakeskin"
+  },
+  "sidebar.news.doc.item/material/detail/d48e93c68589594f13e9841c8c3c306a": {
+    "message": "Rainbow-Colored Eyebright Stone"
+  },
+  "sidebar.news.doc.item/material/detail/d4b27889b9df51562df11afd15df6c00": {
+    "message": "Undead Destroyer Stone"
+  },
+  "sidebar.news.doc.item/material/detail/d4ebc52c25d71165cc2ccebd6aa09c58": {
+    "message": "Chaotic Dark Dragonscale"
+  },
+  "sidebar.news.doc.item/material/detail/d653437001235d94ad9c3b9daff1e5f7": {
+    "message": "Skeleton Smasher Stone"
+  },
+  "sidebar.news.doc.item/material/detail/d7e756863f71814a23234b68f3c902c2": {
+    "message": "Eye Gem"
+  },
+  "sidebar.news.doc.item/material/detail/d9ab1ccf72502afc91da4da813b83789": {
+    "message": "Crest of Blunt Impact+"
+  },
+  "sidebar.news.doc.item/material/detail/da720754d34540b182adfa33b45a8d25": {
+    "message": "Rock Cutter"
+  },
+  "sidebar.news.doc.item/material/detail/db7895e4bbbce3b02927fe9f1cb6c402": {
+    "message": "Sharp Back Spikes"
+  },
+  "sidebar.news.doc.item/material/detail/dc5702af56655bc410fc145529f485f3": {
+    "message": "Unappraised Flight Trinket (Emperor)"
+  },
+  "sidebar.news.doc.item/material/detail/dd70929707ee393f0c5aa564fff943f9": {
+    "message": "Small Flame Remains"
+  },
+  "sidebar.news.doc.item/material/detail/df3f2b60e4db95149e8512f57815508b": {
+    "message": "Dragon's Inverse Scale"
+  },
+  "sidebar.news.doc.item/material/detail/df88dd6f879ecdcc1b592c0179405f48": {
+    "message": "Strong Heat-Resistant Scale"
+  },
+  "sidebar.news.doc.item/material/detail/df932f0df484d1a293a02e5a42ce7cd0": {
+    "message": "Scroll of Ice"
+  },
+  "sidebar.news.doc.item/material/detail/e104bd2c209baef6cc19cc8daa07ff9b": {
+    "message": "Scroll of Protection"
+  },
+  "sidebar.news.doc.item/material/detail/e124c7d10691189fd87c74122306ec2e": {
+    "message": "Spirit Purifier Stone"
+  },
+  "sidebar.news.doc.item/material/detail/e156c9665329e6b6b8b70cf2dd74bfe1": {
+    "message": "Animal Hunter Stone"
+  },
+  "sidebar.news.doc.item/material/detail/e158459384b5a175fd755f1550fad5b2": {
+    "message": "Phantom Beast Raw Meat"
+  },
+  "sidebar.news.doc.item/material/detail/e1e428f0d4de0f62f260c0b9fdef8ccf": {
+    "message": "Rough Crocodile Hide"
+  },
+  "sidebar.news.doc.item/material/detail/e2e31897e6e202fb45835f758eb49f8e": {
+    "message": "Black Skull"
+  },
+  "sidebar.news.doc.item/material/detail/e30c3574909176a711988626a85be038": {
+    "message": "Fluttering Rags"
+  },
+  "sidebar.news.doc.item/material/detail/e314872659f3a91035e5f2aaed2b0c43": {
+    "message": "Magickal Constructs Destruction Gemstone"
+  },
+  "sidebar.news.doc.item/material/detail/e39e36fc62c914a8050c5051883c530f": {
+    "message": "Unidentified Dragon Trinket (High Scepter)"
+  },
+  "sidebar.news.doc.item/material/detail/e4aa8ceec95834d47a8e8ae5a2555786": {
+    "message": "/ War Ogre Origin Fang"
+  },
+  "sidebar.news.doc.item/material/detail/e4f72bab1c71c66b7aee47e73f9e2811": {
+    "message": "Sandcrystal"
+  },
+  "sidebar.news.doc.item/material/detail/e572ab7cb1aad2241b427c74d2a3919d": {
+    "message": "Blessed Drop"
+  },
+  "sidebar.news.doc.item/material/detail/e5b8e2155e932266d4a91a844f457c24": {
+    "message": "Adamas Ore"
+  },
+  "sidebar.news.doc.item/material/detail/e5ffb0235f1a6d1ddfb150f8850da407": {
+    "message": "Dry Bone"
+  },
+  "sidebar.news.doc.item/material/detail/e61e5c06b412edaa78f8f573bd1d62bc": {
+    "message": "Craft-grade Small Sparkling Gemstones"
+  },
+  "sidebar.news.doc.item/material/detail/e67007bfb3e5d9e039519f2595bf71c0": {
+    "message": "Sharp Claw"
+  },
+  "sidebar.news.doc.item/material/detail/e822fceb30a3278fa7fb03dc6e70b2d3": {
+    "message": "Elana Water"
+  },
+  "sidebar.news.doc.item/material/detail/e8ab62c58cef67ac2993be42704948f7": {
+    "message": "Grotesque Burning Horn"
+  },
+  "sidebar.news.doc.item/material/detail/e92f837c777c0056fff37c5e5e1304ff": {
+    "message": "Winged Beast's Heart"
+  },
+  "sidebar.news.doc.item/material/detail/e968eeb665109e133d1ec18c7838f40a": {
+    "message": "Polishing Sand"
+  },
+  "sidebar.news.doc.item/material/detail/ea6a1bddc82dd2afda6265e81182275e": {
+    "message": "Demon Lion's Great Mane"
+  },
+  "sidebar.news.doc.item/material/detail/eb9a99bc44897733656c1893f3775d82": {
+    "message": "Forest Chernozem"
+  },
+  "sidebar.news.doc.item/material/detail/ebb32a439dfc4e710832b8d4dce6e06a": {
+    "message": "Fangs of a Skeleton Wolf"
+  },
+  "sidebar.news.doc.item/material/detail/ebfad453506c11d61dd43e526a869343": {
+    "message": "Bitterblack Orb"
+  },
+  "sidebar.news.doc.item/material/detail/ecd3ca3ff25d86cb4b77795cbc7812d6": {
+    "message": "Cursed Exorciser Stone"
+  },
+  "sidebar.news.doc.item/material/detail/ef0eb4edbe4e27aaaec818c2f5107154": {
+    "message": "War-Ready Break Stone"
+  },
+  "sidebar.news.doc.item/material/detail/ef6d7b623ea1dd32c2ccc7fb08a9bdd8": {
+    "message": "Transformed black wing membrane"
+  },
+  "sidebar.news.doc.item/material/detail/efa77b594a2d144042a89dcbb0d6ca0f": {
+    "message": "Crest of Twilight+"
+  },
+  "sidebar.news.doc.item/material/detail/efec1411473a13c8c9f378aba63fc971": {
+    "message": "Blue Flower"
+  },
+  "sidebar.news.doc.item/material/detail/f01ad1bd97f15aed905e5c6ece9ea04f": {
+    "message": "Old Geranium"
+  },
+  "sidebar.news.doc.item/material/detail/f1959ad5302d828db402dd351ee67228": {
+    "message": "Crest of Frail Prevention+"
+  },
+  "sidebar.news.doc.item/material/detail/f282f93652793d555a8ea6bf73910c31": {
+    "message": "Cockatrice Amniotic Fluid"
+  },
+  "sidebar.news.doc.item/material/detail/f2842d72dd5c028a7e04bd934ad4b87d": {
+    "message": "Gusty Winds Stone"
+  },
+  "sidebar.news.doc.item/material/detail/f383c55663a53769625dad248299a89c": {
+    "message": "Fluffly Ghost Cloth"
+  },
+  "sidebar.news.doc.item/material/detail/f453cb1d995cab1148192e46333d8c84": {
+    "message": "Orc's War Tusk"
+  },
+  "sidebar.news.doc.item/material/detail/f48b2eedf91fbda17d69c19675895e45": {
+    "message": "Bitterblack Chest of the Farthest End"
+  },
+  "sidebar.news.doc.item/material/detail/f4e0e80d514a9776745b8f39cad24fcb": {
+    "message": "Spider Mesh"
+  },
+  "sidebar.news.doc.item/material/detail/f5d1f18ddb9b6f48f290a5165c3bb181": {
+    "message": "Spectral Dragonscale"
+  },
+  "sidebar.news.doc.item/material/detail/f61144cfa3029337b3c7eaf08a6959ed": {
+    "message": "Stagnant Shroom"
+  },
+  "sidebar.news.doc.item/material/detail/f64616ae37e7384496643c6fff1c37cc": {
+    "message": "Flame Apex Sacred Tree"
+  },
+  "sidebar.news.doc.item/material/detail/f75b8f264409a833ec705da4ae58f71e": {
+    "message": "Cursed Letter"
+  },
+  "sidebar.news.doc.item/material/detail/f776d474235bdd72b241bc196bdeae20": {
+    "message": "Crest of Electrocution+"
+  },
+  "sidebar.news.doc.item/material/detail/f7bae727d21550cd6b195a87026d35b6": {
+    "message": "Ashen Grass"
+  },
+  "sidebar.news.doc.item/material/detail/f84046afca20946aa6cf11f3a852ed98": {
+    "message": "Unappraised Water Trinket (Emperor)"
+  },
+  "sidebar.news.doc.item/material/detail/f897f3ce0cfc23202c4f500e5b2c042a": {
+    "message": "Large Feather Dancing on the Battlefield"
+  },
+  "sidebar.news.doc.item/material/detail/f98650e1908e4090e6346321d891851a": {
+    "message": "Winged Slayer's Stone"
+  },
+  "sidebar.news.doc.item/material/detail/f9a2603be8cb5e4f0cec051baf7a862f": {
+    "message": "Still-Beating Heart"
+  },
+  "sidebar.news.doc.item/material/detail/f9b855290b399a0d08a0917d5416f2af": {
+    "message": "Canyon Spring Water"
+  },
+  "sidebar.news.doc.item/material/detail/fb0b815b24122de3e18f59bd4941a2fa": {
+    "message": "Behemoth Fang"
+  },
+  "sidebar.news.doc.item/material/detail/fbe8017fe998299e27d19f1206dbe2e1": {
+    "message": "Quality Gala Mushroom"
+  },
+  "sidebar.news.doc.item/material/detail/fc1fe624dfeabd260a20e05751e7bd2a": {
+    "message": "Unappraised Flight Trinket (King)"
+  },
+  "sidebar.news.doc.item/material/detail/fc6c9dd193f5621baa655ffe7966b40a": {
+    "message": "Wet Skin of the Black Eagle"
+  },
+  "sidebar.news.doc.item/material/detail/fcbe0fb2c6e1489a7c472a261756e385": {
+    "message": "Scroll of the Starry Sky"
+  },
+  "sidebar.news.doc.item/material/detail/fe4f00750492f25ba92af2db994a768f": {
+    "message": "Composite Gold Thread"
+  },
+  "sidebar.news.doc.item/material/detail/fec7c2981beb6adaee52a7c0647bc34b": {
+    "message": "Crest of Drowning+"
+  },
+  "sidebar.news.doc.item/material/detail/fefd7c6fba357a1ccf8d503e4529041e": {
+    "message": "Scroll of Sorcery"
+  },
+  "sidebar.news.doc.item/material/detail/ffc4bb93df7ef8fc717fa2a291b08c72": {
+    "message": "Darkness-filled Black Claw"
+  },
+  "sidebar.news.doc.item/material/detail/ffda1a103a69967e2c759b5382096e46": {
+    "message": "Harpy Pinion"
+  },
+  "sidebar.news.category.使用アイテム詳細": {
+    "message": "Usable Item Details"
+  },
+  "sidebar.news.doc.item/useitem/detail/0cac0f740e218824c9f4bad6bc2626e9": {
+    "message": "White Dragon Elixir"
+  },
+  "sidebar.news.doc.item/useitem/detail/0f1a635f2c0abc77ee405be2652c6747": {
+    "message": "Superior Anti-Corruption Medicine"
+  },
+  "sidebar.news.doc.item/useitem/detail/1a8b5c9c338a2d92c3dc98a95cedb937": {
+    "message": "Artisan's Pickaxe"
+  },
+  "sidebar.news.doc.item/useitem/detail/29a903f8e8edba716f478046d6294dab": {
+    "message": "Corruption Cure"
+  },
+  "sidebar.news.doc.item/useitem/detail/3653be1a3f9de58647308da29cdd7c88": {
+    "message": "Bonus Dungeon Ticket (JP)"
+  },
+  "sidebar.news.doc.item/useitem/detail/373ab8eeda0fdb6891157b870445e2c4": {
+    "message": "Key of Gemstones"
+  },
+  "sidebar.news.doc.item/useitem/detail/59b93448fba69be2c9663cbe15a891e0": {
+    "message": "Bonus Dungeon Ticket (G)"
+  },
+  "sidebar.news.doc.item/useitem/detail/5d9748182b9a9c52f5bfaad92dee1fc8": {
+    "message": "Dragon Fighting Talisman"
+  },
+  "sidebar.news.doc.item/useitem/detail/60a8d68276d9f9423ac7df4d93c7fc23": {
+    "message": "Bonus Dungeon Ticket (HO)"
+  },
+  "sidebar.news.doc.item/useitem/detail/8574c38e845a151fea5377a8b503d427": {
+    "message": "Bonus Dungeon Ticket (SP)"
+  },
+  "sidebar.news.doc.item/useitem/detail/a465f985f783280d4b1476d266c64dff": {
+    "message": "Carrie's Special Sandwich"
+  },
+  "sidebar.news.doc.item/useitem/detail/a4d0f19a392f2d7c3ec2027eba55ad16": {
+    "message": "Carrie's Special Lunchbox"
+  },
+  "sidebar.news.doc.item/useitem/detail/a7fdcf98cba049404758c07a30994bb0": {
+    "message": "Bonus Dungeon Ticket (BO)"
+  },
+  "sidebar.news.doc.item/useitem/detail/c9e531bec58775cb68d224419f626cf1": {
+    "message": "White Dragon Gala Extract"
+  },
+  "sidebar.news.doc.item/useitem/detail/da3a59877df66a21ea3c1f35349bf156": {
+    "message": "Key of Dragon Force"
+  },
+  "sidebar.news.doc.item/useitem/detail/da7cb991f2b11db55233f7e346fdfae0": {
+    "message": "Bonus Dungeon Ticket [XP]"
+  },
+  "sidebar.news.doc.item/useitem/detail/e110dbee0059121d4b8e4c2c3999e1f7": {
+    "message": "Key of Jewelry"
+  },
+  "sidebar.news.doc.item/useitem/detail/ead8c4d1b1c5b24fc518d0fcf36a2a43": {
+    "message": "Key of Treasures"
+  },
+  "sidebar.news.doc.item/useitem/detail/eb5c045f20f5782b515df4d1a4ccf144": {
+    "message": "Bonus Dungeon Ticket (R)"
+  },
+  "sidebar.news.doc.item/useitem/detail/ff3fd30ac27927f4fb8b4768b4d15457": {
+    "message": "Dragon Protection Talisman"
+  },
+  "sidebar.news.category.スクリーンショット詳細": {
+    "message": "Screenshot Details"
+  },
+  "sidebar.news.doc.ss/detail/121103": {
+    "message": "Puuko Yamada"
+  },
+  "sidebar.news.doc.ss/detail/127080": {
+    "message": "Toffy Apple: Taking Shelter from the Rain"
+  },
+  "sidebar.news.doc.ss/detail/149499": {
+    "message": "Huuka Familia: Orc Sitting with Knees Hugged"
+  },
+  "sidebar.news.doc.ss/detail/149791": {
+    "message": "Rice Ohmori: A Lonely Birthday"
+  },
+  "sidebar.news.doc.ss/detail/150093": {
+    "message": "Migogi Hatano: Gritten Defense Squad!!"
+  },
+  "sidebar.news.doc.ss/detail/204673": {
+    "message": "Hamachi Hachi: How many nights must pass before tears turn into strength?"
+  },
+  "sidebar.news.doc.ss/detail/211615": {
+    "message": "Hamachi Hachi: \"Master, you have to treat girls more gently!\" \"Wait, this thing is female?!\""
+  },
+  "sidebar.news.doc.ss/detail/216984": {
+    "message": "Hamachi Hachi: I shall hold these sins and transgressions within my heart."
+  },
+  "sidebar.news.doc.ss/detail/219448": {
+    "message": "Hamachi Hachi: Kish*da Mel-sensei Multiplying"
+  },
+  "sidebar.news.doc.ss/detail/220081": {
+    "message": "Hamachi Hachi: \"Hey, look! Aren't I frozen super cool right now?!\" \"Because you're always doing things like that...\""
+  },
+  "sidebar.news.doc.ss/detail/220410": {
+    "message": "Hamachi Hachi: Lestania is going to get lively again, isn't it?"
+  },
+  "sidebar.news.doc.ss/detail/228816": {
+    "message": "Hamachi Hachi: Happy New Year! I bet there are many Arisen watching the first sunrise in Mergoda..."
+  },
+  "sidebar.news.doc.ss/detail/230655": {
+    "message": "Tess Valsion: One more shot in collab equipment~"
+  },
+  "sidebar.news.doc.ss/detail/233884": {
+    "message": "Hamachi Hachi: How is everyone doing? I am living on as a Warrior of Light."
+  },
+  "sidebar.news.doc.ss/detail/246626": {
+    "message": "Tess Valsion: The appeal of apron-style torso armor is infinite..."
+  },
+  "sidebar.news.doc.ss/detail/247107": {
+    "message": "Tess Valsion: Black Alchemist ('ω')"
+  },
+  "sidebar.news.doc.ss/detail/247867": {
+    "message": "Tess Valsion: ( ˘ω˘ )"
+  },
+  "sidebar.news.doc.ss/detail/248178": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/detail/259093": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/detail/260847": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/detail/268188": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/detail/274974": {
+    "message": "Tess Valsion: My favorite ship."
+  },
+  "sidebar.news.doc.ss/detail/275418": {
+    "message": "Hamachi Hachi: Though I knew it wouldn't last forever, now that the time has actually come... with my Pawns, a new ser..."
+  },
+  "sidebar.news.doc.ss/detail/276218": {
+    "message": "Hamachi Hachi: \"Listen to this—I went into endgame content as a Tank for the first time in ages, and instead of an enemy attack, I fell...\""
+  },
+  "sidebar.news.doc.ss/detail/276339": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/detail/276794": {
+    "message": "Tess Valsion: My favorite ship."
+  },
+  "sidebar.news.doc.ss/detail/277866": {
+    "message": "Tess Valsion: Last Summer! Making memories!"
+  },
+  "sidebar.news.doc.ss/detail/277995": {
+    "message": "Ggggg Jigonsu"
+  },
+  "sidebar.news.doc.ss/detail/277999": {
+    "message": "Marsh Deckard"
+  },
+  "sidebar.news.doc.ss/detail/278010": {
+    "message": "Ryo Nanase: Ryo: \"The world is protected by the power of the Five Great Dragons—however, the Black Dragon's Dragon Force was never inherited, and vanish...\""
+  },
+  "sidebar.news.doc.ss/detail/278014": {
+    "message": "Tess Valsion: Speaking of a beach date, a white one-piece dress..."
+  },
+  "sidebar.news.doc.ss/detail/278019": {
+    "message": "Hagen Shine"
+  },
+  "sidebar.news.doc.ss/detail/278029": {
+    "message": "Volg Wanagar: For choosing and nominating me out of so many Pawns, this debt of gratitude!! Guhhh!! Thank..."
+  },
+  "sidebar.news.doc.ss/detail/278030": {
+    "message": "Cynthia Strain: I'm a bit late, but thank you, devs~ Enjoying the beach to the fullest with my Pawn..."
+  },
+  "sidebar.news.doc.ss/detail/278032": {
+    "message": "Road Light: The order for the Volcanic equipment is ready♪"
+  },
+  "sidebar.news.doc.ss/detail/278336": {
+    "message": "Tess Valsion: Exchanged words, a secret between just the two of us."
+  },
+  "sidebar.news.doc.ss/detail/278728": {
+    "message": "Tess Valsion: Lestania Last Summer. Our final Breya Beach date..."
+  },
+  "sidebar.news.doc.ss/detail/278968": {
+    "message": "Tess Valsion: Today is a home date."
+  },
+  "sidebar.news.doc.ss/detail/280211": {
+    "message": "Shalla Bal: \"Master really spoils #1, doesn't he?\" \"Yes, but... ever since I took on this form, the Arisen...\""
+  },
+  "sidebar.news.doc.ss/detail/280215": {
+    "message": "Volg Wanagar: Time won't stand still for us, but sometimes I take it easy in my room."
+  },
+  "sidebar.news.doc.ss/detail/280221": {
+    "message": "Owari Ichinose: @45 Fake Neka: \"Last time was @114. It's been quite a while.\" Arisen: \"Hmm, the Phantom Water Dragon...\""
+  },
+  "sidebar.news.category.覚者ギャラリー": {
+    "message": "Arisen Gallery"
+  },
+  "sidebar.news.doc.ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0": {
+    "message": "Ukon Uncini"
+  },
+  "sidebar.news.doc.ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19": {
+    "message": "Hamachi Hachi: \"Listen to this—I went into endgame content as a Tank for the first time in ages, and instead of an enemy attack, I fell...\""
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "members": [
+    {
+      "key": "お知らせ",
+      "ja": "お知らせ",
+      "en": "Announcements",
+      "items": [
+        {
+          "to": "/",
+          "ja": "トップ",
+          "en": "Top"
+        },
+        {
+          "to": "/info/list/0",
+          "ja": "一覧",
+          "en": "List"
+        },
+        {
+          "to": "/info/list/1",
+          "ja": "運営・サービス",
+          "en": "Operations & Service"
+        },
+        {
+          "to": "/info/list/2",
+          "ja": "イベント・キャンペーン",
+          "en": "Events & Campaigns"
+        },
+        {
+          "to": "/info/list/3",
+          "ja": "アップデート・メンテナンス",
+          "en": "Update & Maintenance"
+        },
+        {
+          "to": "/info/list/4",
+          "ja": "その他",
+          "en": "Other"
+        },
+        {
+          "to": "/info/special",
+          "ja": "スペシャル",
+          "en": "Special"
+        }
+      ]
+    },
+    {
+      "key": "プレイマナー",
+      "ja": "プレイマナー",
+      "en": "Play Manner",
+      "items": [
+        {
+          "to": "/support/playmanner",
+          "ja": "はじめてのDDONマナー講座",
+          "en": "First-Time DDON Manner Lesson"
+        },
+        {
+          "to": "/support/id_pass",
+          "ja": "ID・パスワードの管理",
+          "en": "ID and Password Management"
+        },
+        {
+          "to": "/support/security",
+          "ja": "セキュリティ対策をしよう",
+          "en": "Take Security Measures"
+        },
+        {
+          "to": "/support/crime",
+          "ja": "犯罪予告について",
+          "en": "Regarding Crime Threats"
+        },
+        {
+          "to": "/support/penalty",
+          "ja": "規約違反に関する罰則規定",
+          "en": "Penalty Regulations Regarding Terms of Service Violations"
+        }
+      ]
+    },
+    {
+      "key": "ヘルプ・サポート",
+      "ja": "ヘルプ・サポート",
+      "en": "Help & Support",
+      "items": [
+        {
+          "to": "/support/qa/search",
+          "ja": "Q＆A",
+          "en": "Q&A"
+        },
+        {
+          "to": "/support/bug/new",
+          "ja": "不具合対応状況",
+          "en": "Bug Response Status"
+        },
+        {
+          "to": "/support/inquiry",
+          "ja": "お問い合わせ",
+          "en": "Inquiries"
+        },
+        {
+          "to": "/support/opinion",
+          "ja": "ご意見・ご要望",
+          "en": "Opinions and Requests"
+        },
+        {
+          "to": "/support/usage",
+          "ja": "ご利用上の注意",
+          "en": "Notes on Usage"
+        },
+        {
+          "to": "/support/parent",
+          "ja": "保護者のみなさまへ",
+          "en": "To Parents and Guardians"
+        },
+        {
+          "to": "/support/rule",
+          "ja": "利用規約",
+          "en": "Terms of Service"
+        },
+        {
+          "to": "/support/purchase_policy",
+          "ja": "プレイ料金ポリシー",
+          "en": "Play Fee Policy"
+        },
+        {
+          "to": "/support/policy",
+          "ja": "プライバシーポリシー",
+          "en": "Privacy Policy"
+        }
+      ]
+    }
+  ],
+  "shop": [
+    {
+      "key": "stone",
+      "ja": "黄金石",
+      "en": "Golden Gemstones",
+      "to": "/payment/stone/top",
+      "items": null
+    },
+    {
+      "key": "冒険パスポート",
+      "ja": "パスポート",
+      "en": "Passport",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/course/1",
+          "ja": "冒険パスポート",
+          "en": "Adventure Passport"
+        },
+        {
+          "to": "/payment/course/9",
+          "ja": "格納チェストパスポート",
+          "en": "Storage Chest Passport"
+        },
+        {
+          "to": "/payment/course/set1",
+          "ja": "冒険+格納チェストパスポート1",
+          "en": "Adventure + Storage Chest Passport 1"
+        }
+      ]
+    },
+    {
+      "key": "オプションコース",
+      "ja": "オプションコース",
+      "en": "Option Course",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/course/3",
+          "ja": "成長サポートコース",
+          "en": "Growth Support Course"
+        },
+        {
+          "to": "/payment/course/2",
+          "ja": "報酬サポートコース",
+          "en": "Reward Support Course"
+        },
+        {
+          "to": "/payment/course/set2",
+          "ja": "【即時発動】成長+報酬サポートコース",
+          "en": "[Immediate Move] Growth + Reward Support Course"
+        },
+        {
+          "to": "/payment/course/4",
+          "ja": "安心アシストコース",
+          "en": "Reliable Assist Course"
+        },
+        {
+          "to": "/payment/course/beginner",
+          "ja": "新人覚者応援コース",
+          "en": "Newly Arisen Support Course"
+        },
+        {
+          "to": "/payment/course/fabio_present",
+          "ja": "ファビオからのプレゼント",
+          "en": "Present from Fabio"
+        }
+      ]
+    },
+    {
+      "key": "トレジャーズロット",
+      "ja": "トレジャーズロット",
+      "en": "Treasure Lot",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/lot/top",
+          "ja": "トレジャーズロットとは",
+          "en": "What is Treasure Lot"
+        }
+      ]
+    },
+    {
+      "key": "バトル",
+      "ja": "戦闘",
+      "en": "Combat",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/battle/1",
+          "ja": "ジョブエンブレム",
+          "en": "Vocation Emblem"
+        },
+        {
+          "to": "/payment/battle/2",
+          "ja": "リミット解除/極限合成",
+          "en": "Limit Break/Ultimate Synthesis"
+        },
+        {
+          "to": "/payment/battle/3",
+          "ja": "武具の資源分解 残り回数リセット",
+          "en": "Equipment Disassembly Reset Remaining"
+        },
+        {
+          "to": "/payment/pawn/top",
+          "ja": "クラフトマスターポーン",
+          "en": "Craft Master Pawns"
+        },
+        {
+          "to": "/payment/reset/2",
+          "ja": "クラフトスキルリセット/即時完成",
+          "en": "Reset Craft Skills/Immediate Completion"
+        },
+        {
+          "to": "/payment/stone/retry",
+          "ja": "黄金石復活",
+          "en": "Golden Gemstones Revive"
+        }
+      ]
+    },
+    {
+      "key": "会話・キャラクター",
+      "ja": "会話・キャラクター",
+      "en": "Conversation/Character",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/characters/3",
+          "ja": "ボイス定型文セット",
+          "en": "Voice Phrases Set"
+        },
+        {
+          "to": "/payment/characters/2",
+          "ja": "定型文ショートカット枠追加",
+          "en": "Add Phrase Shortcut Slot"
+        },
+        {
+          "to": "/payment/characters/1",
+          "ja": "美容院/転生",
+          "en": "Beauty Salon/Reincarnation"
+        },
+        {
+          "to": "/payment/voice/top",
+          "ja": "ポーンボイス",
+          "en": "Pawn Voice"
+        }
+      ]
+    },
+    {
+      "key": "その他",
+      "ja": "その他",
+      "en": "Other",
+      "to": null,
+      "items": [
+        {
+          "to": "/payment/other/7",
+          "ja": "ジョブ修練全解放",
+          "en": "Unlock All Job Training"
+        },
+        {
+          "to": "/payment/other/0",
+          "ja": "ボードクエスト一括クリア",
+          "en": "Board Quest All Clear"
+        },
+        {
+          "to": "/payment/other/4",
+          "ja": "スペシャルクエストボード",
+          "en": "Special Quest Board"
+        },
+        {
+          "to": "/payment/other/1",
+          "ja": "ポーン遠征隊",
+          "en": "Pawn Expedition Corps"
+        },
+        {
+          "to": "/payment/item/1",
+          "ja": "装備品/消耗品",
+          "en": "Equipment/Usable"
+        },
+        {
+          "to": "/payment/other/2",
+          "ja": "マンドラゴラ即時育成",
+          "en": "Mandragora Immediate Training"
+        },
+        {
+          "to": "/payment/other/3",
+          "ja": "DP倍加抽選",
+          "en": "DP Doubling Lottery"
+        },
+        {
+          "to": "/payment/course/7",
+          "ja": "【即時発動】グランドミッションコース",
+          "en": "[Instant Move] Grand Mission Course"
+        },
+        {
+          "to": "/payment/salon/top",
+          "ja": "美容院",
+          "en": "Beauty Salon"
+        }
+      ]
+    }
+  ],
+  "manual": [
+    {
+      "platform": "PS4",
+      "to": "/?platform=PS4",
+      "ja": "PlayStation®4",
+      "en": "PlayStation®4"
+    },
+    {
+      "platform": "PS3",
+      "to": "/?platform=PS3",
+      "ja": "PlayStation®3",
+      "en": "PlayStation®3"
+    },
+    {
+      "platform": "Windows",
+      "to": "/?platform=Windows",
+      "ja": "Windows®",
+      "en": "Windows®"
+    }
+  ],
+  "starting": [
+    {
+      "to": "/",
+      "ja": "公式トップ",
+      "en": "Official Top"
+    },
+    {
+      "to": "/starting",
+      "ja": "プラットフォーム選択",
+      "en": "Platform Selection"
+    },
+    {
+      "to": "/starting/ps4",
+      "ja": "PlayStation®4",
+      "en": "PlayStation®4"
+    },
+    {
+      "to": "/starting/ps3",
+      "ja": "PlayStation®3",
+      "en": "PlayStation®3"
+    },
+    {
+      "to": "/starting/win",
+      "ja": "Windows®",
+      "en": "Windows®"
+    },
+    {
+      "to": "/starting/netcafe",
+      "ja": "公認ネットカフェ",
+      "en": "Certified Net Cafe"
+    }
+  ],
+  "news": [
+    {
+      "to": "/",
+      "ja": "トップ",
+      "en": "Top"
+    },
+    {
+      "to": "/ss/gallery",
+      "ja": "スクリーンショットギャラリー",
+      "en": "Screenshot Gallery"
+    },
+    {
+      "to": "/item/weapon/handsword",
+      "ja": "武器",
+      "en": "Weapons"
+    },
+    {
+      "to": "/item/armor/head",
+      "ja": "防具",
+      "en": "Armor"
+    },
+    {
+      "to": "/item/material/ore",
+      "ja": "素材",
+      "en": "Materials"
+    },
+    {
+      "to": "/item/useitem",
+      "ja": "使用アイテム",
+      "en": "Usable Items"
+    },
+    {
+      "to": "/quest/list",
+      "ja": "ワールドクエスト",
+      "en": "World Quests"
+    }
+  ]
+}

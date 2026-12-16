@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8"><![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--><html class="no-js" lang="ja"><!-- InstanceBegin template="/Templates/tpl_lestanianews.dwt" codeOutsideHTMLIsLocked="false" --><!--<![endif]-->
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<!-- InstanceBeginEditable name="doctitle" -->
+	<title>アイテム検索【草】｜ドラゴンズドグマ オンライン(DDON) Web版レスタニアニュース</title>
+	
+	<meta name="description" content="【プレイヤー専用サイト】Web版レスタニアニュースでは、ドラゴンズドグマ オンラインの様々な情報を提供しています。"/>
+	<meta name="keywords" content="ドラゴンズドグマ,オンライン,DDON,Dragon's Dogma,online,アクション,オープンワールド,ハイファンタジー,ファンタジー,冒険"/>
+	<meta property="og:site_name" content="ドラゴンズドグマ オンライン(DDON) Web版レスタニアニュース"/>
+	<meta property="og:title" content="ドラゴンズドグマ オンライン(DDON) Web版レスタニアニュース"/>
+	<meta property="og:description" content="Web版レスタニアニュースでは、ドラゴンズドグマ オンラインの様々な情報を提供しています。"/>
+	
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="css_script" -->
+	<meta property="og:image" content="https://members.dd-on.jp/img/thumb.jpg"/>
+	<meta property="og:type" content="game"/>
+	<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://members.dd-on.jp/favicon.ico"/>
+	<link rel="apple-touch-icon" href="https://members.dd-on.jp/img/apple-touch-icon.png"/>
+	<link rel="stylesheet" href="/common/css/common.css"/>
+	<link rel="stylesheet" href="/common/css/parts.css"/>
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="/common/js/jquery/jquery-1.6.min.js"></script>
+	<script type="text/javascript" src="/common/js/lib/sp-slidemenu.js"></script>
+	<script type="text/javascript" src="/common/js/lib/jquery.snslink.js"></script>
+	<script type="text/javascript" src="/common/js/init.js"></script>
+	<script type="text/javascript" src="/common/js/common.js"></script>
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="localfile" -->
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="head" -->
+	<link rel="stylesheet" href="/lestanianews/css/lestanianews.layout.css"/>
+	<script type="text/javascript" src="/common/js/customForm.js"></script>
+	<script type="text/javascript" src="/lestanianews/js/lestanianews.js"></script>
+	<script type="text/javascript">
+		addOnload(function(){
+			/*
+			 *
+			 * グローバルメニューのアクティブ
+			 *
+			**/
+			tool.setGlobalActive('lestanianews');
+			/*
+			 *
+			 * サブメニューのアクティブ
+			 *
+			**/
+			var pageData={};
+			var url = __href.split(__host)[1].split('lestanianews/item/')[1].split('/');
+			pageData['category'] = url[0];
+			pageData['id']       = url[1];
+			pageData['name']     = $('#cat_name').html();
+			if(pageData['category']=='weapon'){pageData['category_name']='武器'}
+			else if(pageData['category']=='armor'){pageData['category_name']='防具'}
+			else if(pageData['category']=='material'){pageData['category_name']='素材'}
+			else if(pageData['category']=='useitem'){pageData['category_name']='使用アイテム'}
+			if(pageData['category_name']=='素材'){$('#searchName').html('アイテムランク');}
+			tool.setActive('item_' + url[0]);
+			/*
+			 *
+			 * カテゴリーのアクティブ
+			 *
+			**/
+			var target = $('#leftClm a[href="/lestanianews/item/'+ pageData['category']+ '/' + pageData['id'] +'"]');
+			target.addClass('select');
+			target.parent().parent().parent().show();
+			var sptarget = $('#spMenuLeft a[href="/lestanianews/item/'+ pageData['category']+ '/' + pageData['id'] +'"]');
+			sptarget.addClass('select');
+			sptarget.parent().parent().parent().show();
+			/*
+			 *
+			 * パンクズ作成
+			 *
+			**/
+			if(pageData['name'] != null){tool.setPankuzu(new Array(['/lestanianews/top','レスタニアニュース'],['','アイテム'],['',pageData['category_name']],['',pageData['name']]));}
+			else{tool.setPankuzu(new Array(['/lestanianews/top','レスタニアニュース'],['','アイテム'],['',pageData['category_name']]));}
+			/*
+			 *
+			 * セレクトボタンの制御
+			 *
+			**/
+			$('#itemRankFrom').custumSelect();
+			$('#itemRankTo').custumSelect();
+
+
+		});
+	</script>
+	<!-- InstanceEndEditable -->
+</head>
+<body>
+<noscript><div id="noscriptMessage"><div class="_parts_ui_noteIcon_s"></div><p>このWEBサイトはJavaScriptが必要です。ブラウザの設定を有効にする必要があります。</p></div></noscript>
+<div class="ie8"><div class="_parts_ui_noteIcon_s"></div><p>このブラウザではコンテンツが正しく表示されない場合がございます。最新のブラウザでご覧下さい。</p></div>
+	
+<div id="wrap">
+	<div class="wrap_inr">
+
+	<div id="headerContents"></div>
+	
+	<!--headerVisual-->
+	<div id="headerVisual">
+		<!-- InstanceBeginEditable name="headerVisual" -->
+	<!-- InstanceEndEditable -->
+	</div>
+	<!--//headerVisual-->
+
+
+	<!--contents-->
+	<div id="contents">
+		<!-- =====================================================
+		左カラム
+		 ===================================================== -->
+		<div id="leftClm">
+		<div class="leftWrap">
+				<div class="_parts_box" id="left-nav">
+					<div class="_parts_leftMenu">
+						<nav>
+							<dl class="start">
+								<dt>
+									<div class="_parts_ui_title001 radius">
+										<img src="/lestanianews/img/parts/_parts_leftClm_head.jpg" width="255" height="66" class="leftClm_head" alt="../../../lestanianews/img/parts/_parts_leftClm_head.jpg"/>
+
+										<div class="cat_head_border"><div class="inr"></div></div>
+
+										<p class="cat_read">Web版レスタニアニュースでは、<br/>『ドラゴンズドグマ オンライン』の様々な情報を提供しています。</p>
+									</div>
+								</dt>
+								<dd class="index"><a href="/lestanianews/top">トップ</a></dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_ss">スクリーンショット</div>
+									</div>
+								</dt>
+								<dd class="ss"><a href="/lestanianews/ss/gallery">ギャラリー</a></dd>
+								<dd><a href="/my/ss/public">SS管理 - マイページ</a></dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_item">アイテム</div>
+									</div>
+								</dt>
+								<dd class="item_weapon itemSeach">
+									<a href="javascript:void(0)">武器</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/weapon/handsword">片手剣</a></li><li class=""><a href="/lestanianews/item/weapon/shield">盾</a></li><li class=""><a href="/lestanianews/item/weapon/largesword">大剣</a></li><li class=""><a href="/lestanianews/item/weapon/largeshield">大盾</a></li><li class=""><a href="/lestanianews/item/weapon/rod">ロッド</a></li><li class=""><a href="/lestanianews/item/weapon/dagger">ダガー</a></li><li class=""><a href="/lestanianews/item/weapon/bow">弓</a></li><li class=""><a href="/lestanianews/item/weapon/gauntlet">魔道篭手</a></li><li class=""><a href="/lestanianews/item/weapon/magicbow">魔道弓</a></li><li class=""><a href="/lestanianews/item/weapon/staff">杖</a></li><li class=""><a href="/lestanianews/item/weapon/largestaff">大杖</a></li><li class=""><a href="/lestanianews/item/weapon/spear">精霊槍</a></li><li class=""><a href="/lestanianews/item/weapon/magicsword">魔道剣</a></li>
+										</ul>
+									</div>
+								</dd>
+								<dd class="item_armor itemSeach">
+									<a href="javascript:void(0)">防具</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/armor/head">頭防具</a></li><li class=""><a href="/lestanianews/item/armor/bodyarmor">胴アーマー</a></li><li class=""><a href="/lestanianews/item/armor/bodyware">胴ウェア</a></li><li class=""><a href="/lestanianews/item/armor/arm">腕防具</a></li><li class=""><a href="/lestanianews/item/armor/legsarmor">脚アーマー</a></li><li class=""><a href="/lestanianews/item/armor/legsware">脚ウェア</a></li><li class=""><a href="/lestanianews/item/armor/overware">オーバーウェア</a></li><li class=""><a href="/lestanianews/item/armor/jewelry">ジュエリー</a></li><li class=""><a href="/lestanianews/item/armor/lantern">ランタン</a></li><li class=""><a href="/lestanianews/item/armor/allparts">一式装備</a></li>
+										</ul>
+									</div>
+								</dd>
+								<dd class="item_material itemSeach">
+									<a href="javascript:void(0)">素材</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/material/metal">金属</a></li><li class=""><a href="/lestanianews/item/material/ore">鉱石</a></li><li class=""><a href="/lestanianews/item/material/sandmaterial">砂材</a></li><li class=""><a href="/lestanianews/item/material/cloth">布</a></li><li class=""><a href="/lestanianews/item/material/thread">糸</a></li><li class=""><a href="/lestanianews/item/material/hair">毛</a></li><li class=""><a href="/lestanianews/item/material/skin">皮</a></li><li class=""><a href="/lestanianews/item/material/bone">骨</a></li><li class=""><a href="/lestanianews/item/material/fang">牙</a></li><li class=""><a href="/lestanianews/item/material/corner">角</a></li><li class=""><a href="/lestanianews/item/material/feather">羽</a></li><li class=""><a href="/lestanianews/item/material/gem">宝石</a></li><li class=""><a href="/lestanianews/item/material/grass">草</a></li><li class=""><a href="/lestanianews/item/material/mushroom">キノコ</a></li><li class=""><a href="/lestanianews/item/material/wood">木材</a></li><li class=""><a href="/lestanianews/item/material/liquid">液体</a></li><li class=""><a href="/lestanianews/item/material/scroll">巻物</a></li><li class=""><a href="/lestanianews/item/material/meat">肉</a></li><li class=""><a href="/lestanianews/item/material/etc">その他</a></li><li class=""><a href="/lestanianews/item/material/crestweapon">クレスト：武器</a></li><li class=""><a href="/lestanianews/item/material/crestarmor">クレスト：防具</a></li><li class=""><a href="/lestanianews/item/material/refineweapon">精錬材：武器</a></li><li class=""><a href="/lestanianews/item/material/refinewarmor">精錬材：防具</a></li><li class=""><a href="/lestanianews/item/material/dyes">染料</a></li><li class=""><a href="/lestanianews/item/material/jewel">鑑定ジュエリー</a></li><li class=""><a href="/lestanianews/item/material/local">地域素材</a></li><li class=""><a href="/lestanianews/item/material/specialmaterial">特質材</a></li><li class=""><a href="/lestanianews/item/material/flair">ポーンの閃き</a></li>
+										</ul>
+									</div>
+								</dd>
+
+								<dd class="item_useitem useitemSeach">
+									<a href="/lestanianews/item/useitem">使用アイテム</a>
+								</dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001 radius">
+										<div class="read title_worldQuest">ワールドクエスト</div>
+									</div>
+								</dt>
+								<dd class="list"><a href="/lestanianews/quest/list">一覧で探す</a></dd>
+								<dd class="reword"><a href="/lestanianews/quest/reward">報酬から探す</a></dd>
+							</dl>
+
+							<dl class="end">
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_sns">SNSでも運営情報を配信しています</div>
+									</div>
+								</dt>
+								<dd class="sns">
+									<ul>
+										<li class="twitter"><a href="https://twitter.com/DDO_official_JP" target="_blank"></a></li>
+										<li class="facebook"><a href="https://www.facebook.com/ddo.capcom" target="_blank"></a></li>
+										<!--li class="youtube"><a href="https://www.youtube.com/playlist?list=PLYHfJOVzksMgHbWvybtqH5oknbd1fgvWO" target="_blank">Youtbe COGチャンネル</a></li-->
+									</ul>
+								</dd>
+							</dl>
+						</nav>
+					</div>
+				</div>
+				<div id="left-banner2"></div>
+			</div>
+		</div>
+		
+		<!-- =====================================================
+		メインカラム
+		 ===================================================== -->
+		<div id="MainClm">
+			<!-- InstanceBeginEditable name="MainClm" -->
+			<div class="_parts_box minHeight" id="item_seach">
+
+				<div class="_parts_ui_title001 radius" id="js-supportTitle">
+					<div class="read title_item">アイテム検索</div>
+				</div>
+
+				<div class="_parts_info_title">
+					<h3 id="js-opinionTitle">アイテム検索【 <span id="cat_name">草</span> 】</h3>
+				</div>
+
+				<div class="_parts_informationArticle">
+					<div class="informationBody">
+						<form method="post" name="form_regist" onsubmit="return seachSubmit(this);">
+
+							<!--=============================アイテムランク===========================-->
+							<div id="item_rank_for_item">
+								<dl class="seachBox">
+									<dt><p class="ttl_gray" id="searchName">アイテムランク</p></dt>
+									<dd>
+										<div id="itemRankFrom">
+											<select class="" name="item_rank_from" id="itemRank_low">
+												<option value="0">下限なし</option>
+												
+													
+													
+														<option value="1"><span>1</span></option>
+													
+												
+													
+													
+														<option value="2"><span>2</span></option>
+													
+												
+													
+													
+														<option value="3"><span>3</span></option>
+													
+												
+													
+													
+														<option value="4"><span>4</span></option>
+													
+												
+													
+													
+														<option value="5"><span>5</span></option>
+													
+												
+													
+													
+														<option value="6"><span>6</span></option>
+													
+												
+													
+													
+														<option value="7"><span>7</span></option>
+													
+												
+													
+													
+														<option value="8"><span>8</span></option>
+													
+												
+													
+													
+														<option value="9"><span>9</span></option>
+													
+												
+													
+													
+														<option value="10"><span>10</span></option>
+													
+												
+													
+													
+														<option value="11"><span>11</span></option>
+													
+												
+													
+													
+														<option value="12"><span>12</span></option>
+													
+												
+													
+													
+														<option value="13"><span>13</span></option>
+													
+												
+													
+													
+														<option value="14"><span>14</span></option>
+													
+												
+													
+													
+														<option value="15"><span>15</span></option>
+													
+												
+													
+													
+														<option value="16"><span>16</span></option>
+													
+												
+													
+													
+														<option value="17"><span>17</span></option>
+													
+												
+													
+													
+														<option value="18"><span>18</span></option>
+													
+												
+													
+													
+														<option value="19"><span>19</span></option>
+													
+												
+													
+													
+														<option value="20"><span>20</span></option>
+													
+												
+													
+													
+														<option value="21"><span>21</span></option>
+													
+												
+													
+													
+														<option value="22"><span>22</span></option>
+													
+												
+													
+													
+														<option value="23"><span>23</span></option>
+													
+												
+													
+													
+														<option value="24"><span>24</span></option>
+													
+												
+													
+													
+														<option value="25"><span>25</span></option>
+													
+												
+													
+													
+														<option value="26"><span>26</span></option>
+													
+												
+													
+													
+														<option value="27"><span>27</span></option>
+													
+												
+													
+													
+														<option value="28"><span>28</span></option>
+													
+												
+													
+													
+														<option value="29"><span>29</span></option>
+													
+												
+													
+													
+														<option value="30"><span>30</span></option>
+													
+												
+													
+													
+														<option value="31"><span>31</span></option>
+													
+												
+													
+													
+														<option value="32"><span>32</span></option>
+													
+												
+													
+													
+														<option value="33"><span>33</span></option>
+													
+												
+													
+													
+														<option value="34"><span>34</span></option>
+													
+												
+													
+													
+														<option value="35"><span>35</span></option>
+													
+												
+													
+													
+														<option value="36"><span>36</span></option>
+													
+												
+													
+													
+														<option value="37"><span>37</span></option>
+													
+												
+													
+													
+														<option value="38"><span>38</span></option>
+													
+												
+													
+													
+														<option value="39"><span>39</span></option>
+													
+												
+													
+													
+														<option value="40"><span>40</span></option>
+													
+												
+													
+													
+														<option value="41"><span>41</span></option>
+													
+												
+													
+													
+														<option value="42"><span>42</span></option>
+													
+												
+													
+													
+														<option value="43"><span>43</span></option>
+													
+												
+													
+													
+														<option value="44"><span>44</span></option>
+													
+												
+													
+													
+														<option value="45"><span>45</span></option>
+													
+												
+													
+													
+														<option value="46"><span>46</span></option>
+													
+												
+													
+													
+														<option value="47"><span>47</span></option>
+													
+												
+													
+													
+														<option value="48"><span>48</span></option>
+													
+												
+													
+													
+														<option value="49"><span>49</span></option>
+													
+												
+													
+													
+														<option value="50"><span>50</span></option>
+													
+												
+													
+													
+														<option value="51"><span>51</span></option>
+													
+												
+													
+													
+														<option value="52"><span>52</span></option>
+													
+												
+													
+													
+														<option value="53"><span>53</span></option>
+													
+												
+													
+													
+														<option value="54"><span>54</span></option>
+													
+												
+													
+													
+														<option value="55"><span>55</span></option>
+													
+												
+													
+													
+														<option value="56"><span>56</span></option>
+													
+												
+													
+													
+														<option value="57"><span>57</span></option>
+													
+												
+													
+													
+														<option value="58"><span>58</span></option>
+													
+												
+													
+													
+														<option value="59"><span>59</span></option>
+													
+												
+													
+													
+														<option value="60"><span>60</span></option>
+													
+												
+													
+													
+														<option value="61"><span>61</span></option>
+													
+												
+													
+													
+														<option value="62"><span>62</span></option>
+													
+												
+													
+													
+														<option value="63"><span>63</span></option>
+													
+												
+													
+													
+														<option value="64"><span>64</span></option>
+													
+												
+													
+													
+														<option value="65"><span>65</span></option>
+													
+												
+													
+													
+														<option value="66"><span>66</span></option>
+													
+												
+													
+													
+														<option value="67"><span>67</span></option>
+													
+												
+													
+													
+														<option value="68"><span>68</span></option>
+													
+												
+													
+													
+														<option value="69"><span>69</span></option>
+													
+												
+													
+													
+														<option value="70"><span>70</span></option>
+													
+												
+													
+													
+														<option value="71"><span>71</span></option>
+													
+												
+													
+													
+														<option value="72"><span>72</span></option>
+													
+												
+													
+													
+														<option value="73"><span>73</span></option>
+													
+												
+													
+													
+														<option value="74"><span>74</span></option>
+													
+												
+													
+													
+														<option value="75"><span>75</span></option>
+													
+												
+													
+													
+														<option value="76"><span>76</span></option>
+													
+												
+													
+													
+														<option value="77"><span>77</span></option>
+													
+												
+													
+													
+														<option value="78"><span>78</span></option>
+													
+												
+													
+													
+														<option value="79"><span>79</span></option>
+													
+												
+													
+													
+														<option value="80"><span>80</span></option>
+													
+												
+													
+													
+														<option value="81"><span>81</span></option>
+													
+												
+													
+													
+														<option value="82"><span>82</span></option>
+													
+												
+													
+													
+														<option value="83"><span>83</span></option>
+													
+												
+													
+													
+														<option value="84"><span>84</span></option>
+													
+												
+													
+													
+														<option value="85"><span>85</span></option>
+													
+												
+													
+													
+														<option value="86"><span>86</span></option>
+													
+												
+													
+													
+														<option value="87"><span>87</span></option>
+													
+												
+													
+													
+														<option value="88"><span>88</span></option>
+													
+												
+													
+													
+														<option value="89"><span>89</span></option>
+													
+												
+													
+													
+														<option value="90"><span>90</span></option>
+													
+												
+													
+													
+														<option value="91"><span>91</span></option>
+													
+												
+													
+													
+														<option value="92"><span>92</span></option>
+													
+												
+													
+													
+														<option value="93"><span>93</span></option>
+													
+												
+													
+													
+														<option value="94"><span>94</span></option>
+													
+												
+													
+													
+														<option value="95"><span>95</span></option>
+													
+												
+													
+													
+														<option value="96"><span>96</span></option>
+													
+												
+													
+													
+														<option value="97"><span>97</span></option>
+													
+												
+													
+													
+														<option value="98"><span>98</span></option>
+													
+												
+													
+													
+														<option value="99"><span>99</span></option>
+													
+												
+													
+													
+														<option value="100"><span>100</span></option>
+													
+												
+													
+													
+														<option value="101"><span>101</span></option>
+													
+												
+													
+													
+														<option value="102"><span>102</span></option>
+													
+												
+													
+													
+														<option value="103"><span>103</span></option>
+													
+												
+													
+													
+														<option value="104"><span>104</span></option>
+													
+												
+													
+													
+														<option value="105"><span>105</span></option>
+													
+												
+													
+													
+														<option value="106"><span>106</span></option>
+													
+												
+													
+													
+														<option value="107"><span>107</span></option>
+													
+												
+													
+													
+														<option value="108"><span>108</span></option>
+													
+												
+													
+													
+														<option value="109"><span>109</span></option>
+													
+												
+													
+													
+														<option value="110"><span>110</span></option>
+													
+												
+													
+													
+														<option value="111"><span>111</span></option>
+													
+												
+													
+													
+														<option value="112"><span>112</span></option>
+													
+												
+													
+													
+														<option value="113"><span>113</span></option>
+													
+												
+													
+													
+														<option value="114"><span>114</span></option>
+													
+												
+													
+													
+														<option value="115"><span>115</span></option>
+													
+												
+													
+													
+														<option value="116"><span>116</span></option>
+													
+												
+													
+													
+														<option value="117"><span>117</span></option>
+													
+												
+													
+													
+														<option value="118"><span>118</span></option>
+													
+												
+													
+													
+														<option value="119"><span>119</span></option>
+													
+												
+													
+													
+														<option value="120"><span>120</span></option>
+													
+												
+													
+													
+														<option value="121"><span>121</span></option>
+													
+												
+													
+													
+														<option value="122"><span>122</span></option>
+													
+												
+													
+													
+														<option value="123"><span>123</span></option>
+													
+												
+													
+													
+														<option value="124"><span>124</span></option>
+													
+												
+													
+													
+														<option value="125"><span>125</span></option>
+													
+												
+													
+													
+														<option value="126"><span>126</span></option>
+													
+												
+													
+													
+														<option value="127"><span>127</span></option>
+													
+												
+													
+													
+														<option value="128"><span>128</span></option>
+													
+												
+													
+													
+														<option value="129"><span>129</span></option>
+													
+												
+													
+													
+														<option value="130"><span>130</span></option>
+													
+												
+													
+													
+														<option value="131"><span>131</span></option>
+													
+												
+													
+													
+														<option value="132"><span>132</span></option>
+													
+												
+													
+													
+														<option value="133"><span>133</span></option>
+													
+												
+													
+													
+														<option value="134"><span>134</span></option>
+													
+												
+													
+													
+														<option value="135"><span>135</span></option>
+													
+												
+													
+													
+														<option value="136"><span>136</span></option>
+													
+												
+													
+													
+														<option value="137"><span>137</span></option>
+													
+												
+													
+													
+														<option value="138"><span>138</span></option>
+													
+												
+													
+													
+														<option value="139"><span>139</span></option>
+													
+												
+													
+													
+														<option value="140"><span>140</span></option>
+													
+												
+													
+													
+														<option value="141"><span>141</span></option>
+													
+												
+													
+													
+														<option value="142"><span>142</span></option>
+													
+												
+													
+													
+														<option value="143"><span>143</span></option>
+													
+												
+													
+													
+														<option value="144"><span>144</span></option>
+													
+												
+													
+													
+														<option value="145"><span>145</span></option>
+													
+												
+													
+													
+														<option value="146"><span>146</span></option>
+													
+												
+													
+													
+														<option value="147"><span>147</span></option>
+													
+												
+													
+													
+														<option value="148"><span>148</span></option>
+													
+												
+													
+													
+														<option value="149"><span>149</span></option>
+													
+												
+													
+													
+														<option value="150"><span>150</span></option>
+													
+												
+											</select>
+										</div>
+										<div class="floatText"><p>～</p></div>
+										<div id="itemRankTo">
+											<select class="" name="item_rank_to" id="itemRank_up">
+												<option value="0">上限なし</option>
+												
+													
+													
+														<option value="1"><span>1</span></option>
+													
+												
+													
+													
+														<option value="2"><span>2</span></option>
+													
+												
+													
+													
+														<option value="3"><span>3</span></option>
+													
+												
+													
+													
+														<option value="4"><span>4</span></option>
+													
+												
+													
+													
+														<option value="5"><span>5</span></option>
+													
+												
+													
+													
+														<option value="6"><span>6</span></option>
+													
+												
+													
+													
+														<option value="7"><span>7</span></option>
+													
+												
+													
+													
+														<option value="8"><span>8</span></option>
+													
+												
+													
+													
+														<option value="9"><span>9</span></option>
+													
+												
+													
+													
+														<option value="10"><span>10</span></option>
+													
+												
+													
+													
+														<option value="11"><span>11</span></option>
+													
+												
+													
+													
+														<option value="12"><span>12</span></option>
+													
+												
+													
+													
+														<option value="13"><span>13</span></option>
+													
+												
+													
+													
+														<option value="14"><span>14</span></option>
+													
+												
+													
+													
+														<option value="15"><span>15</span></option>
+													
+												
+													
+													
+														<option value="16"><span>16</span></option>
+													
+												
+													
+													
+														<option value="17"><span>17</span></option>
+													
+												
+													
+													
+														<option value="18"><span>18</span></option>
+													
+												
+													
+													
+														<option value="19"><span>19</span></option>
+													
+												
+													
+													
+														<option value="20"><span>20</span></option>
+													
+												
+													
+													
+														<option value="21"><span>21</span></option>
+													
+												
+													
+													
+														<option value="22"><span>22</span></option>
+													
+												
+													
+													
+														<option value="23"><span>23</span></option>
+													
+												
+													
+													
+														<option value="24"><span>24</span></option>
+													
+												
+													
+													
+														<option value="25"><span>25</span></option>
+													
+												
+													
+													
+														<option value="26"><span>26</span></option>
+													
+												
+													
+													
+														<option value="27"><span>27</span></option>
+													
+												
+													
+													
+														<option value="28"><span>28</span></option>
+													
+												
+													
+													
+														<option value="29"><span>29</span></option>
+													
+												
+													
+													
+														<option value="30"><span>30</span></option>
+													
+												
+													
+													
+														<option value="31"><span>31</span></option>
+													
+												
+													
+													
+														<option value="32"><span>32</span></option>
+													
+												
+													
+													
+														<option value="33"><span>33</span></option>
+													
+												
+													
+													
+														<option value="34"><span>34</span></option>
+													
+												
+													
+													
+														<option value="35"><span>35</span></option>
+													
+												
+													
+													
+														<option value="36"><span>36</span></option>
+													
+												
+													
+													
+														<option value="37"><span>37</span></option>
+													
+												
+													
+													
+														<option value="38"><span>38</span></option>
+													
+												
+													
+													
+														<option value="39"><span>39</span></option>
+													
+												
+													
+													
+														<option value="40"><span>40</span></option>
+													
+												
+													
+													
+														<option value="41"><span>41</span></option>
+													
+												
+													
+													
+														<option value="42"><span>42</span></option>
+													
+												
+													
+													
+														<option value="43"><span>43</span></option>
+													
+												
+													
+													
+														<option value="44"><span>44</span></option>
+													
+												
+													
+													
+														<option value="45"><span>45</span></option>
+													
+												
+													
+													
+														<option value="46"><span>46</span></option>
+													
+												
+													
+													
+														<option value="47"><span>47</span></option>
+													
+												
+													
+													
+														<option value="48"><span>48</span></option>
+													
+												
+													
+													
+														<option value="49"><span>49</span></option>
+													
+												
+													
+													
+														<option value="50"><span>50</span></option>
+													
+												
+													
+													
+														<option value="51"><span>51</span></option>
+													
+												
+													
+													
+														<option value="52"><span>52</span></option>
+													
+												
+													
+													
+														<option value="53"><span>53</span></option>
+													
+												
+													
+													
+														<option value="54"><span>54</span></option>
+													
+												
+													
+													
+														<option value="55"><span>55</span></option>
+													
+												
+													
+													
+														<option value="56"><span>56</span></option>
+													
+												
+													
+													
+														<option value="57"><span>57</span></option>
+													
+												
+													
+													
+														<option value="58"><span>58</span></option>
+													
+												
+													
+													
+														<option value="59"><span>59</span></option>
+													
+												
+													
+													
+														<option value="60"><span>60</span></option>
+													
+												
+													
+													
+														<option value="61"><span>61</span></option>
+													
+												
+													
+													
+														<option value="62"><span>62</span></option>
+													
+												
+													
+													
+														<option value="63"><span>63</span></option>
+													
+												
+													
+													
+														<option value="64"><span>64</span></option>
+													
+												
+													
+													
+														<option value="65"><span>65</span></option>
+													
+												
+													
+													
+														<option value="66"><span>66</span></option>
+													
+												
+													
+													
+														<option value="67"><span>67</span></option>
+													
+												
+													
+													
+														<option value="68"><span>68</span></option>
+													
+												
+													
+													
+														<option value="69"><span>69</span></option>
+													
+												
+													
+													
+														<option value="70"><span>70</span></option>
+													
+												
+													
+													
+														<option value="71"><span>71</span></option>
+													
+												
+													
+													
+														<option value="72"><span>72</span></option>
+													
+												
+													
+													
+														<option value="73"><span>73</span></option>
+													
+												
+													
+													
+														<option value="74"><span>74</span></option>
+													
+												
+													
+													
+														<option value="75"><span>75</span></option>
+													
+												
+													
+													
+														<option value="76"><span>76</span></option>
+													
+												
+													
+													
+														<option value="77"><span>77</span></option>
+													
+												
+													
+													
+														<option value="78"><span>78</span></option>
+													
+												
+													
+													
+														<option value="79"><span>79</span></option>
+													
+												
+													
+													
+														<option value="80"><span>80</span></option>
+													
+												
+													
+													
+														<option value="81"><span>81</span></option>
+													
+												
+													
+													
+														<option value="82"><span>82</span></option>
+													
+												
+													
+													
+														<option value="83"><span>83</span></option>
+													
+												
+													
+													
+														<option value="84"><span>84</span></option>
+													
+												
+													
+													
+														<option value="85"><span>85</span></option>
+													
+												
+													
+													
+														<option value="86"><span>86</span></option>
+													
+												
+													
+													
+														<option value="87"><span>87</span></option>
+													
+												
+													
+													
+														<option value="88"><span>88</span></option>
+													
+												
+													
+													
+														<option value="89"><span>89</span></option>
+													
+												
+													
+													
+														<option value="90"><span>90</span></option>
+													
+												
+													
+													
+														<option value="91"><span>91</span></option>
+													
+												
+													
+													
+														<option value="92"><span>92</span></option>
+													
+												
+													
+													
+														<option value="93"><span>93</span></option>
+													
+												
+													
+													
+														<option value="94"><span>94</span></option>
+													
+												
+													
+													
+														<option value="95"><span>95</span></option>
+													
+												
+													
+													
+														<option value="96"><span>96</span></option>
+													
+												
+													
+													
+														<option value="97"><span>97</span></option>
+													
+												
+													
+													
+														<option value="98"><span>98</span></option>
+													
+												
+													
+													
+														<option value="99"><span>99</span></option>
+													
+												
+													
+													
+														<option value="100"><span>100</span></option>
+													
+												
+													
+													
+														<option value="101"><span>101</span></option>
+													
+												
+													
+													
+														<option value="102"><span>102</span></option>
+													
+												
+													
+													
+														<option value="103"><span>103</span></option>
+													
+												
+													
+													
+														<option value="104"><span>104</span></option>
+													
+												
+													
+													
+														<option value="105"><span>105</span></option>
+													
+												
+													
+													
+														<option value="106"><span>106</span></option>
+													
+												
+													
+													
+														<option value="107"><span>107</span></option>
+													
+												
+													
+													
+														<option value="108"><span>108</span></option>
+													
+												
+													
+													
+														<option value="109"><span>109</span></option>
+													
+												
+													
+													
+														<option value="110"><span>110</span></option>
+													
+												
+													
+													
+														<option value="111"><span>111</span></option>
+													
+												
+													
+													
+														<option value="112"><span>112</span></option>
+													
+												
+													
+													
+														<option value="113"><span>113</span></option>
+													
+												
+													
+													
+														<option value="114"><span>114</span></option>
+													
+												
+													
+													
+														<option value="115"><span>115</span></option>
+													
+												
+													
+													
+														<option value="116"><span>116</span></option>
+													
+												
+													
+													
+														<option value="117"><span>117</span></option>
+													
+												
+													
+													
+														<option value="118"><span>118</span></option>
+													
+												
+													
+													
+														<option value="119"><span>119</span></option>
+													
+												
+													
+													
+														<option value="120"><span>120</span></option>
+													
+												
+													
+													
+														<option value="121"><span>121</span></option>
+													
+												
+													
+													
+														<option value="122"><span>122</span></option>
+													
+												
+													
+													
+														<option value="123"><span>123</span></option>
+													
+												
+													
+													
+														<option value="124"><span>124</span></option>
+													
+												
+													
+													
+														<option value="125"><span>125</span></option>
+													
+												
+													
+													
+														<option value="126"><span>126</span></option>
+													
+												
+													
+													
+														<option value="127"><span>127</span></option>
+													
+												
+													
+													
+														<option value="128"><span>128</span></option>
+													
+												
+													
+													
+														<option value="129"><span>129</span></option>
+													
+												
+													
+													
+														<option value="130"><span>130</span></option>
+													
+												
+													
+													
+														<option value="131"><span>131</span></option>
+													
+												
+													
+													
+														<option value="132"><span>132</span></option>
+													
+												
+													
+													
+														<option value="133"><span>133</span></option>
+													
+												
+													
+													
+														<option value="134"><span>134</span></option>
+													
+												
+													
+													
+														<option value="135"><span>135</span></option>
+													
+												
+													
+													
+														<option value="136"><span>136</span></option>
+													
+												
+													
+													
+														<option value="137"><span>137</span></option>
+													
+												
+													
+													
+														<option value="138"><span>138</span></option>
+													
+												
+													
+													
+														<option value="139"><span>139</span></option>
+													
+												
+													
+													
+														<option value="140"><span>140</span></option>
+													
+												
+													
+													
+														<option value="141"><span>141</span></option>
+													
+												
+													
+													
+														<option value="142"><span>142</span></option>
+													
+												
+													
+													
+														<option value="143"><span>143</span></option>
+													
+												
+													
+													
+														<option value="144"><span>144</span></option>
+													
+												
+													
+													
+														<option value="145"><span>145</span></option>
+													
+												
+													
+													
+														<option value="146"><span>146</span></option>
+													
+												
+													
+													
+														<option value="147"><span>147</span></option>
+													
+												
+													
+													
+														<option value="148"><span>148</span></option>
+													
+												
+													
+													
+														<option value="149"><span>149</span></option>
+													
+												
+													
+													
+														<option value="150"><span>150</span></option>
+													
+												
+											</select>
+										</div>
+									</dd>
+								</dl>
+							</div>
+
+							<!--=============================submit===========================-->
+							<div id="submit">
+								<div class="_patrs_form_seachBtn"><input type="submit" value="送信する" class="submit"/></div>
+							</div>
+						</form>
+					</div>
+
+
+					<h3 class="purpose">【 草 】検索結果 全32件</h3>
+
+
+					<div class="informationBody">
+						<div class="seachResult">
+
+							<div class="seachResult_body">
+
+								<div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/c405896a311b4a9426fb4d19413eaa8c">
+										<ul>
+											<li class="item_icon" id="material__c405896a311b4a9426fb4d19413eaa8c">
+												<img src="/common/img/item/bg/23.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>コバルトヘリオトロープ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：145
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__c405896a311b4a9426fb4d19413eaa8c').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/77ab2f341d7838e8509b4a7844b71817">
+										<ul>
+											<li class="item_icon" id="material__77ab2f341d7838e8509b4a7844b71817">
+												<img src="/common/img/item/bg/23.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>神殿薬園の竜綿花</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：145
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__77ab2f341d7838e8509b4a7844b71817').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/c16d5e8e55b54d3e033a2910319080fc">
+										<ul>
+											<li class="item_icon" id="material__c16d5e8e55b54d3e033a2910319080fc">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ベラドンナ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：110
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__c16d5e8e55b54d3e033a2910319080fc').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/69bc571bd8e9ab1fdec8d36e498b665b">
+										<ul>
+											<li class="item_icon" id="material__69bc571bd8e9ab1fdec8d36e498b665b">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ローズ・メガドシス</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：100
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__69bc571bd8e9ab1fdec8d36e498b665b').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/d0760335655fbe13963f499318be5b21">
+										<ul>
+											<li class="item_icon" id="material__d0760335655fbe13963f499318be5b21">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ウォーターウィード</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：100
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__d0760335655fbe13963f499318be5b21').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/10337491a0ef9abc9025866ccf9148bb">
+										<ul>
+											<li class="item_icon" id="material__10337491a0ef9abc9025866ccf9148bb">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>呪力を帯びた枯草</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：95
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__10337491a0ef9abc9025866ccf9148bb').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/294d60fe3181f243f7e6a4e6cfe9d1a7">
+										<ul>
+											<li class="item_icon" id="material__294d60fe3181f243f7e6a4e6cfe9d1a7">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/a2c09ac82c90d9c2ef88060381ee8dc9.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>マンドラゴラの葉っぱ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：85
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__294d60fe3181f243f7e6a4e6cfe9d1a7').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/1d498a334d310a8a47aea634db36fa6e">
+										<ul>
+											<li class="item_icon" id="material__1d498a334d310a8a47aea634db36fa6e">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>火炎草</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：85
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__1d498a334d310a8a47aea634db36fa6e').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/f7bae727d21550cd6b195a87026d35b6">
+										<ul>
+											<li class="item_icon" id="material__f7bae727d21550cd6b195a87026d35b6">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>灰かぶり草</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：80
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__f7bae727d21550cd6b195a87026d35b6').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/5fa8f601470f79cee79ed39bd244a469">
+										<ul>
+											<li class="item_icon" id="material__5fa8f601470f79cee79ed39bd244a469">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ヘンルーダ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：50
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__5fa8f601470f79cee79ed39bd244a469').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/f01ad1bd97f15aed905e5c6ece9ea04f">
+										<ul>
+											<li class="item_icon" id="material__f01ad1bd97f15aed905e5c6ece9ea04f">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>オールドゼラニウム</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：45
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__f01ad1bd97f15aed905e5c6ece9ea04f').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/cb4e5cdc3dc6c189e1680d0f67d33f0b">
+										<ul>
+											<li class="item_icon" id="material__cb4e5cdc3dc6c189e1680d0f67d33f0b">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/a2c09ac82c90d9c2ef88060381ee8dc9.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ファーラナミント</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：45
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__cb4e5cdc3dc6c189e1680d0f67d33f0b').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/48375565fab3d768ce1da5db62163183">
+										<ul>
+											<li class="item_icon" id="material__48375565fab3d768ce1da5db62163183">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ザンドラタリス</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：10
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__48375565fab3d768ce1da5db62163183').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/c15c039f781bc75eade4d6291bf0ba86">
+										<ul>
+											<li class="item_icon" id="material__c15c039f781bc75eade4d6291bf0ba86">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ゴブリンズフラワー</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：9
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__c15c039f781bc75eade4d6291bf0ba86').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/c609fd20cba7cf3160e8c0fb6125ab2d">
+										<ul>
+											<li class="item_icon" id="material__c609fd20cba7cf3160e8c0fb6125ab2d">
+												<img src="/common/img/item/bg/5.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ディナンヒソップ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：9
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__c609fd20cba7cf3160e8c0fb6125ab2d').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/0bccb9573fa2ab76f6ea3818d7f255df">
+										<ul>
+											<li class="item_icon" id="material__0bccb9573fa2ab76f6ea3818d7f255df">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ノーザンオレガノ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：8
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__0bccb9573fa2ab76f6ea3818d7f255df').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/911ae8acaa330f44906e5ede59bd1747">
+										<ul>
+											<li class="item_icon" id="material__911ae8acaa330f44906e5ede59bd1747">
+												<img src="/common/img/item/bg/104.png" width="50" height="50"/>
+												<img src="/common/img/item/item/fdbc43d56262bfef1150e3ce5a1714a3.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>エントの種子</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：8
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__911ae8acaa330f44906e5ede59bd1747').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/11927dc2ee1398eaf45b14c3c00df4ae">
+										<ul>
+											<li class="item_icon" id="material__11927dc2ee1398eaf45b14c3c00df4ae">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ブルーカラント</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：8
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__11927dc2ee1398eaf45b14c3c00df4ae').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/a9df8f15db0977950ba645dbaf0db489">
+										<ul>
+											<li class="item_icon" id="material__a9df8f15db0977950ba645dbaf0db489">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>キングローリエ</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：8
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__a9df8f15db0977950ba645dbaf0db489').isItemHover();</script>
+								</div><div class="_parts_ui_itemPanel">
+									<a href="/lestanianews/item/material/detail/efec1411473a13c8c9f378aba63fc971">
+										<ul>
+											<li class="item_icon" id="material__efec1411473a13c8c9f378aba63fc971">
+												<img src="/common/img/item/bg/4.png" width="50" height="50"/>
+												<img src="/common/img/item/item/4999aeb9beeee60d06426909f1ab4a61.png" width="50" height="50"/>
+                                                
+											</li>
+											<li class="item_name"><p>ブルーフラワー</p></li>
+											<li class="item_lv">
+                								<div class="item_lv_rank">
+													Item Rank：7
+												</div>
+											</li>
+										</ul>
+									</a>
+									<script>$('#'+'material__efec1411473a13c8c9f378aba63fc971').isItemHover();</script>
+								</div>
+
+							</div>
+							<div id="arrival"></div>
+
+							<div class="seachResult_foot">
+								<div class="_parts_ui_moreBtn top_info"><a href="#" id="moreButton_material">MORE</a></div>
+								<input type="hidden" id="hidden_category_id" value="grass"/>
+								<input type="hidden" id="item_rank_from" value="0"/>
+								<input type="hidden" id="item_rank_to" value="0"/>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+				<!--ポップアップ用-->
+				<div class="_parts_box" id="itemPop">
+					<div class="_parts_informationArticle">
+						<div class="_parts_ui_item_date item_date">
+
+							<div class="detail_itemIcon">
+								<img src="/common/img/item/bg/5.png" width="64" height="64" alt="5"/>
+								<img src="/common/img/item/item/7845e6f11b786a8aca129f35e520f5da.png" width="64" height="64" alt="" id="itemIconImage"/>
+							</div>
+
+							<div class="detail_date_area">
+								<ul>
+									<li class="region_name">胴アーマー</li>
+									<li class="item_name">ブロンズプレート</li>
+									<li class="category_name">盾</li>
+									<li class="item_param">
+
+										<!--
+											属性表示用tag<div class="_parts_icon_element element0"></div>
+
+											class element0 ～　element7 で属性表示切り替え
+
+											0:斬属性
+											1:打属性
+											2:射属性
+											3:氷属性
+											4:炎属性
+											5:聖属性
+											6:闇属性
+											7:雷属性
+
+											class名は変更可能です。データとの連携で都合悪い場合教えてください！
+
+										-->
+
+										<dl class="physical_attack">
+												<dt id="physical_attack_name">物理防御力</dt>
+												<dd id="physical_attack_num">34</dd>
+										</dl>
+
+										<dl class="magic_attack">
+												<dt id="magic_attack_name">魔法防御力</dt>
+												<dd id="magic_attack_num">30</dd>
+										</dl>
+									</li>
+								</ul>
+							</div>
+
+							<div class="item_date_detail mb10">
+								<div class="exObi">Item Rank <span>2</span></div>
+								<div class="job_name">ウォリアー<div class="job_level">Lv. 6</div></div>
+
+									<div class="ttl_gold">STATUS</div>
+
+
+									<div class="_parts_ui_statusList">
+										<ul>
+											<li><dl><dt>重量</dt><dd><span>90</span></dd></dl></li>
+											<li><dl><dt>耐久力</dt><dd><span>4</span></dd></dl></li>
+										</ul>
+									</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+				<!--//ポップアップ用-->
+
+
+
+			</div>
+			<!-- InstanceEndEditable -->
+		</div>
+	</div>
+	<!--//contents-->
+
+	<!--footer-->
+	<div id="footerContents"></div>
+	<!--//footer-->
+	</div>
+</div>
+<!-- InstanceBeginEditable name="fix" -->
+<!-- InstanceEndEditable -->
+</body>
+<!-- InstanceEnd --></html>

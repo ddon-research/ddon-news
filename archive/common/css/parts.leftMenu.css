@@ -1,0 +1,238 @@
+@charset "UTF-8";
+
+/*
+ *
+ *   parts.leftMenu.css
+ *
+ * ・_banner_beginner
+ * ・_banner_promotion
+ * ・_parts_leftMenu
+ *
+*/
+
+/*================================================================================================*/
+
+/*
+ *
+ * $_banner_beginner
+ *
+ *
+*/
+._banner_beginner{
+	width:270px;
+	height:150px;
+	margin:0 auto;
+	background:url(../img/banner/left/banner_left_beginner.png) no-repeat bottom center;
+}
+	._banner_beginner a{
+		width:270px;
+		height:150px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/banner/left/banner_left_beginner.png) no-repeat top center;
+		-webkit-transition-property: all;
+		-webkit-transition-duration: 0.2s;
+		-webkit-transition-timing-function: linear;
+		transition-property: all;
+		transition-duration: 0.2;
+		transition-timing-function: linear;
+	}
+	._banner_beginner a:hover{
+		opacity:0.1;
+		filter: alpha(opacity=10);
+		-ms-filter: "alpha(opacity=10)"; 
+	}
+	#left-banner2{
+		display:none;
+		padding:10px 0;
+		background:#161616;
+	}
+
+/* 横幅 970px以下 */
+@media screen and (max-width: 979px) {
+	#left-banner2{
+		display:block;
+	}
+	
+	#left-banner{
+		display:none;
+	}
+}
+
+._banner_double{
+	width:270px;
+	overflow:hidden;
+	margin:0 auto;
+}
+
+/*
+ *
+ * $_banner_promotion
+ *
+ *
+*/
+._banner_promotion{
+	width:135px;
+	height:95px;
+	margin-bottom:2px;
+	float:left;
+	background:url(../img/banner/left/banner_left_promotion.png) no-repeat bottom center;
+}
+	._banner_promotion a{
+		width:135px;
+		height:95px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/banner/left/banner_left_promotion.png) no-repeat top center;
+		-webkit-transition-property: all;
+		-webkit-transition-duration: 0.2s;
+		-webkit-transition-timing-function: linear;
+		transition-property: all;
+		transition-duration: 0.2;
+		transition-timing-function: linear;
+	}
+	._banner_promotion a:hover{
+		opacity:0.1;
+		filter: alpha(opacity=10);
+		-ms-filter: "alpha(opacity=10)"; 
+	}
+/*
+ *
+ * $_banner_manual
+ *
+ *
+*/
+._banner_manual{
+	width:135px;
+	height:95px;
+	margin-bottom:2px;
+	float:left;
+	background:url(../img/banner/left/banner_left_manual.png) no-repeat bottom center;
+}
+	._banner_manual a{
+		width:135px;
+		height:95px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/banner/left/banner_left_manual.png) no-repeat top center;
+		-webkit-transition-property: all;
+		-webkit-transition-duration: 0.2s;
+		-webkit-transition-timing-function: linear;
+		transition-property: all;
+		transition-duration: 0.2;
+		transition-timing-function: linear;
+	}
+	._banner_manual a:hover{
+		opacity:0.1;
+		filter: alpha(opacity=10);
+		-ms-filter: "alpha(opacity=10)"; 
+	}
+/*
+ *
+ * $_parts_leftMenu
+ *
+ *
+*/
+._parts_leftMenu{
+	
+	
+}
+	._parts_leftMenu dl{
+		padding:0 0 10px;
+		background:#161616;
+	}
+	
+	._parts_leftMenu dl.start{
+		border-radius:6px 6px 0 0;
+	}
+	._parts_leftMenu dl.end{
+		border-radius:0 0 6px 6px;
+	}
+	
+	._parts_leftMenu dt{
+		background:#191919;
+		margin:0 0 8px;
+	}
+		
+	
+	._parts_leftMenu dd{
+		background:#161616;
+	}
+		._parts_leftMenu dd a{
+			padding:5px 0 5px 30px;
+			font-size:13px;
+			color:#dad7d7;
+			display:block;
+			text-decoration:none;
+		}
+		._parts_leftMenu dd a:hover{
+			color:#a39a72;
+			background:url(../img/parts/_parts_leftMenu_over.jpg) no-repeat 10px 22px;
+		}
+		._parts_leftMenu dd a.active{
+			color:#a39a72;
+			background:url(../img/icon/icon-buddha.png) no-repeat 10px center #323028;
+		}
+		
+	._parts_leftMenu dd.sns{
+		overflow: hidden;
+		position: relative;
+		padding:10px 0 15px;
+		border-radius:0 0 6px 6px;
+	}
+	
+		._parts_leftMenu dd.sns ul{
+			position: relative;
+			left: 50%;
+			float: left;
+		}
+		._parts_leftMenu dd.sns li{
+			width:30px;
+			height:30px;
+			padding:0 2px;
+			position: relative;
+			left: -50%;
+			float: left;
+		}
+			._parts_leftMenu dd.sns li a{
+				width:30px;
+				height:30px;
+				display:block;
+				padding:0;
+				text-indent:-9999px;
+			}
+			._parts_leftMenu dd.sns li.rss a{
+				background:url(../img/icon/icon-sns@2x.png) no-repeat 0px 0px;
+				background-position:0 0px;
+				background-size:90px 30px;
+			}
+			._parts_leftMenu dd.sns li.twitter a{
+				background:url(../img/icon/icon-sns@2x.png) no-repeat 0px 0px;
+				background-position:-30px 0;
+				background-size:90px 30px;
+			}
+			._parts_leftMenu dd.sns li.facebook a{
+				background:url(../img/icon/icon-sns@2x.png) no-repeat 0px 0px;
+				background-position:-60px 0;
+				background-size:90px 30px;
+			}
+			
+			/*レトロ対応*/
+			.isRetroBrowser ._parts_leftMenu dd.sns li.rss a{
+				background:url(../img/icon/icon-sns.png) no-repeat 0px 0px;
+				background-position:0 0px;
+			}
+			.isRetroBrowser ._parts_leftMenu dd.sns li.twitter a{
+				background:url(../img/icon/icon-sns.png) no-repeat 0px 0px;
+				background-position:-30px 0;
+			}
+			.isRetroBrowser ._parts_leftMenu dd.sns li.facebook a{
+				background:url(../img/icon/icon-sns.png) no-repeat 0px 0px;
+				background-position:-60px 0;
+			}
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px) {
+._parts_leftMenu dd.sns{
+	border-radius:0;
+}
+}

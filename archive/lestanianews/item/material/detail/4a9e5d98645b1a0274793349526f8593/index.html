@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8"><![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--><html class="no-js" lang="ja"><!-- InstanceBegin template="/Templates/tpl_lestanianews.dwt" codeOutsideHTMLIsLocked="false" --><!--<![endif]-->
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<!-- InstanceBeginEditable name="doctitle" -->
+	<title>闇加護のクレスト・改｜ドラゴンズドグマ オンライン(DDON) Web版レスタニアニュース</title>
+	<meta name="description" content="【プレイヤー専用サイト】Web版レスタニアニュースでは、『ドラゴンズドグマ オンライン』の様々な情報を提供しています。"/>
+	<meta name="keywords" content="ドラゴンズドグマ,オンライン,DDON,Dragon's Dogma,online,アクション,オープンワールド,ハイファンタジー,ファンタジー,冒険"/>
+	<meta property="og:site_name" content="ドラゴンズドグマ オンライン(DDON) Web版レスタニアニュース"/>
+	<meta property="og:title" content="闇加護のクレスト・改"/>
+	<meta property="og:description" content="Web版レスタニアニュースでは、『ドラゴンズドグマ オンライン』の様々な情報を提供しています。"/>
+
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="css_script" -->
+	<meta property="og:image" content="https://members.dd-on.jp/img/thumb.jpg"/>
+	<meta property="og:type" content="game"/>
+	<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://members.dd-on.jp/favicon.ico"/>
+	<link rel="apple-touch-icon" href="https://members.dd-on.jp/img/apple-touch-icon.png"/>
+	<link rel="stylesheet" href="/common/css/common.css"/>
+	<link rel="stylesheet" href="/common/css/parts.css"/>
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="/common/js/jquery/jquery-1.6.min.js"></script>
+	<script type="text/javascript" src="/common/js/lib/sp-slidemenu.js"></script>
+	<script type="text/javascript" src="/common/js/lib/jquery.snslink.js"></script>
+	<script type="text/javascript" src="/common/js/init.js"></script>
+	<script type="text/javascript" src="/common/js/common.js"></script>
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="localfile" -->
+	<!-- InstanceEndEditable -->
+	<!-- InstanceBeginEditable name="head" -->
+	<link rel="stylesheet" href="/lestanianews/css/lestanianews.layout.css"/>
+	<script type="text/javascript" src="/common/js/customForm.js"></script>
+	<script type="text/javascript" src="/lestanianews/js/lestanianews.js"></script>
+	<script type="text/javascript">
+		addOnload(function(){
+			/*
+			 *
+			 * グローバルメニューのアクティブ
+			 *
+			**/
+			tool.setGlobalActive('lestanianews');
+			/*
+			 *
+			 * サブメニューのアクティブ
+			 *
+			**/
+			var pageData={};
+			var url = __href.split(__host)[1].split('lestanianews/item/')[1].split('/');
+
+			pageData['category'] = url[0];
+			pageData['id']       = url[1];
+
+			if(pageData['category']=='weapon'){pageData['category_name']='武器'}
+			else if(pageData['category']=='armor'){pageData['category_name']='防具'}
+			else if(pageData['category']=='material'){pageData['category_name']='素材'}
+			else if(pageData['category']=='useitem'){pageData['category_name']='使用アイテム'}
+
+			pageData['type']     = 'クレスト：防具';
+			if(pageData['type']==''){pageData['type'] = '';}
+			if(pageData['type']==''){pageData['type'] = pageData['category_name'];}
+
+			tool.setActive('item_' + url[0]);
+			/*
+			 *
+			 * カテゴリーのアクティブ
+			 *
+			**/
+			 $('#leftClm a').each(function(index, element) {
+				if($(element).html() == pageData['type']){
+					$(element).addClass('select');
+					pageData['link'] = $(element).attr('href');
+					//$(element).parent().parent().parent().show();
+					return false;
+				}
+			});
+
+			 $('#spMenuLeft a').each(function(index, element) {
+				if($(element).html() == pageData['type']){
+					$(element).addClass('select');
+					$(element).parent().parent().parent().show();
+					return false;
+				}
+			});
+
+			$('#searchBackBtn').attr('href', pageData['link']);
+
+
+			/*
+			 *
+			 * パンクズ作成
+			 *
+			**/
+			//tool.setPankuzu(new Array(['/lestanianews','レスタニアニュース'],['','アイテム'],['',''],['','クレスト：防具'],['','闇加護のクレスト・改']));
+			if(pageData['name'] != null){tool.setPankuzu(new Array(['/lestanianews/top','レスタニアニュース'],['','アイテム'],['',pageData['category_name']],['',pageData['name']]));}
+			else{tool.setPankuzu(new Array(['/lestanianews/top','レスタニアニュース'],['','アイテム'],['',pageData['category_name']],['','クレスト：防具'],['','闇加護のクレスト・改']));}
+			/*
+			 *
+			 * シェア文言作成
+			 *
+			**/
+			var url  = location.href;
+			var txt = '闇加護のクレスト・改';
+			$('a#js-tw').twlink({msg:txt + ' ' + url + ' #DDON #PS3 #PS4'});
+			$('a#js-fb').fblink({url:url});
+			$('a#js-ln').lnlink({msg:txt+' '+url});
+
+		});
+	</script>
+	<!-- InstanceEndEditable -->
+</head>
+<body>
+<noscript><div id="noscriptMessage"><div class="_parts_ui_noteIcon_s"></div><p>このWEBサイトはJavaScriptが必要です。ブラウザの設定を有効にする必要があります。</p></div></noscript>
+<div class="ie8"><div class="_parts_ui_noteIcon_s"></div><p>このブラウザではコンテンツが正しく表示されない場合がございます。最新のブラウザでご覧下さい。</p></div>
+	
+<div id="wrap">
+	<div class="wrap_inr">
+
+	<div id="headerContents"></div>
+	
+	<!--headerVisual-->
+	<div id="headerVisual">
+		<!-- InstanceBeginEditable name="headerVisual" -->
+	<!-- InstanceEndEditable -->
+	</div>
+	<!--//headerVisual-->
+
+
+	<!--contents-->
+	<div id="contents">
+		<!-- =====================================================
+		左カラム
+		 ===================================================== -->
+		<div id="leftClm">
+		<div class="leftWrap">
+				<div class="_parts_box" id="left-nav">
+					<div class="_parts_leftMenu">
+						<nav>
+							<dl class="start">
+								<dt>
+									<div class="_parts_ui_title001 radius">
+										<img src="/lestanianews/img/parts/_parts_leftClm_head.jpg" width="255" height="66" class="leftClm_head" alt="../../../lestanianews/img/parts/_parts_leftClm_head.jpg"/>
+
+										<div class="cat_head_border"><div class="inr"></div></div>
+
+										<p class="cat_read">Web版レスタニアニュースでは、<br/>『ドラゴンズドグマ オンライン』の様々な情報を提供しています。</p>
+									</div>
+								</dt>
+								<dd class="index"><a href="/lestanianews/top">トップ</a></dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_ss">スクリーンショット</div>
+									</div>
+								</dt>
+								<dd class="ss"><a href="/lestanianews/ss/gallery">ギャラリー</a></dd>
+								<dd><a href="/my/ss/public">SS管理 - マイページ</a></dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_item">アイテム</div>
+									</div>
+								</dt>
+								<dd class="item_weapon itemSeach">
+									<a href="javascript:void(0)">武器</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/weapon/handsword">片手剣</a></li><li class=""><a href="/lestanianews/item/weapon/shield">盾</a></li><li class=""><a href="/lestanianews/item/weapon/largesword">大剣</a></li><li class=""><a href="/lestanianews/item/weapon/largeshield">大盾</a></li><li class=""><a href="/lestanianews/item/weapon/rod">ロッド</a></li><li class=""><a href="/lestanianews/item/weapon/dagger">ダガー</a></li><li class=""><a href="/lestanianews/item/weapon/bow">弓</a></li><li class=""><a href="/lestanianews/item/weapon/gauntlet">魔道篭手</a></li><li class=""><a href="/lestanianews/item/weapon/magicbow">魔道弓</a></li><li class=""><a href="/lestanianews/item/weapon/staff">杖</a></li><li class=""><a href="/lestanianews/item/weapon/largestaff">大杖</a></li><li class=""><a href="/lestanianews/item/weapon/spear">精霊槍</a></li><li class=""><a href="/lestanianews/item/weapon/magicsword">魔道剣</a></li>
+										</ul>
+									</div>
+								</dd>
+								<dd class="item_armor itemSeach">
+									<a href="javascript:void(0)">防具</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/armor/head">頭防具</a></li><li class=""><a href="/lestanianews/item/armor/bodyarmor">胴アーマー</a></li><li class=""><a href="/lestanianews/item/armor/bodyware">胴ウェア</a></li><li class=""><a href="/lestanianews/item/armor/arm">腕防具</a></li><li class=""><a href="/lestanianews/item/armor/legsarmor">脚アーマー</a></li><li class=""><a href="/lestanianews/item/armor/legsware">脚ウェア</a></li><li class=""><a href="/lestanianews/item/armor/overware">オーバーウェア</a></li><li class=""><a href="/lestanianews/item/armor/jewelry">ジュエリー</a></li><li class=""><a href="/lestanianews/item/armor/lantern">ランタン</a></li><li class=""><a href="/lestanianews/item/armor/allparts">一式装備</a></li>
+										</ul>
+									</div>
+								</dd>
+								<dd class="item_material itemSeach">
+									<a href="javascript:void(0)">素材</a>
+
+									<div class="_parts_left_submenu">
+										<ul>
+											<li class=""><a href="/lestanianews/item/material/metal">金属</a></li><li class=""><a href="/lestanianews/item/material/ore">鉱石</a></li><li class=""><a href="/lestanianews/item/material/sandmaterial">砂材</a></li><li class=""><a href="/lestanianews/item/material/cloth">布</a></li><li class=""><a href="/lestanianews/item/material/thread">糸</a></li><li class=""><a href="/lestanianews/item/material/hair">毛</a></li><li class=""><a href="/lestanianews/item/material/skin">皮</a></li><li class=""><a href="/lestanianews/item/material/bone">骨</a></li><li class=""><a href="/lestanianews/item/material/fang">牙</a></li><li class=""><a href="/lestanianews/item/material/corner">角</a></li><li class=""><a href="/lestanianews/item/material/feather">羽</a></li><li class=""><a href="/lestanianews/item/material/gem">宝石</a></li><li class=""><a href="/lestanianews/item/material/grass">草</a></li><li class=""><a href="/lestanianews/item/material/mushroom">キノコ</a></li><li class=""><a href="/lestanianews/item/material/wood">木材</a></li><li class=""><a href="/lestanianews/item/material/liquid">液体</a></li><li class=""><a href="/lestanianews/item/material/scroll">巻物</a></li><li class=""><a href="/lestanianews/item/material/meat">肉</a></li><li class=""><a href="/lestanianews/item/material/etc">その他</a></li><li class=""><a href="/lestanianews/item/material/crestweapon">クレスト：武器</a></li><li class=""><a href="/lestanianews/item/material/crestarmor">クレスト：防具</a></li><li class=""><a href="/lestanianews/item/material/refineweapon">精錬材：武器</a></li><li class=""><a href="/lestanianews/item/material/refinewarmor">精錬材：防具</a></li><li class=""><a href="/lestanianews/item/material/dyes">染料</a></li><li class=""><a href="/lestanianews/item/material/jewel">鑑定ジュエリー</a></li><li class=""><a href="/lestanianews/item/material/local">地域素材</a></li><li class=""><a href="/lestanianews/item/material/specialmaterial">特質材</a></li><li class=""><a href="/lestanianews/item/material/flair">ポーンの閃き</a></li>
+										</ul>
+									</div>
+								</dd>
+
+								<dd class="item_useitem useitemSeach">
+									<a href="/lestanianews/item/useitem">使用アイテム</a>
+								</dd>
+							</dl>
+
+							<dl>
+								<dt>
+									<div class="_parts_ui_title001 radius">
+										<div class="read title_worldQuest">ワールドクエスト</div>
+									</div>
+								</dt>
+								<dd class="list"><a href="/lestanianews/quest/list">一覧で探す</a></dd>
+								<dd class="reword"><a href="/lestanianews/quest/reward">報酬から探す</a></dd>
+							</dl>
+
+							<dl class="end">
+								<dt>
+									<div class="_parts_ui_title001">
+										<div class="read title_sns">SNSでも運営情報を配信しています</div>
+									</div>
+								</dt>
+								<dd class="sns">
+									<ul>
+										<li class="twitter"><a href="https://twitter.com/DDO_official_JP" target="_blank"></a></li>
+										<li class="facebook"><a href="https://www.facebook.com/ddo.capcom" target="_blank"></a></li>
+										<!--li class="youtube"><a href="https://www.youtube.com/playlist?list=PLYHfJOVzksMgHbWvybtqH5oknbd1fgvWO" target="_blank">Youtbe COGチャンネル</a></li-->
+									</ul>
+								</dd>
+							</dl>
+						</nav>
+					</div>
+				</div>
+				<div id="left-banner2"></div>
+			</div>
+		</div>
+		
+		<!-- =====================================================
+		メインカラム
+		 ===================================================== -->
+		<div id="MainClm">
+			<!-- InstanceBeginEditable name="MainClm" -->
+			<div class="_parts_box minHeight" id="item_detail">
+
+				<div class="_parts_ui_title001 radius" id="js-supportTitle">
+					<div class="read title_item">アイテム</div>
+				</div>
+
+				<div class="_parts_informationArticle">
+					<div class="informationBody">
+
+						<div class="_parts_ui_item_date item_date">
+
+							<div class="informationSNS">
+								<ul>
+									<li class="line"><a href="#" target="_blank" id="js-ln"><img src="/common/img/icon/icon-line.png" width="82px"/></a></li>
+									<li class="facebook"><a href="#" target="_blank" id="js-fb"><img src="/common/img/icon/icon-share.png" width="69px"/></a></li>
+									<li class="twitter"><a href="#" target="_blank" id="js-tw"><img src="/common/img/icon/icon-tweet.png" width="65px"/></a></li>
+								</ul>
+							</div>
+
+							<div class="detail_itemIcon">
+								<img src="/common/img/item/bg/106.png" width="64" height="64" alt="106"/>
+								<img src="/common/img/item/item/0fe2ef020f16cdbef8a5fed68495c9d1.png" width="64" height="64" alt="icon_item500003_ID"/>
+                                
+							</div>
+
+							<div class="detail_date_area">
+								<ul>
+									<li class="region_name"></li>
+									<li class="item_name">闇加護のクレスト・改</li>
+									<li class="category_name">クレスト：防具</li>
+									<li class="item_param">
+
+										<dl class="physical_attack">
+											
+											
+										</dl>
+
+										<dl class="magic_attack">
+											
+											
+										</dl>
+									</li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="item_date_detail mb10">
+
+							<div class="exObi">Item Rank <span>30</span></div>
+							
+
+							
+							
+						</div>
+
+						
+
+						
+							
+								
+								<div class="ttl_gold">DETAILS</div>
+								<div class="_parts_ui_detailsList mb15">
+									<ul>
+										<li><span>装着した防具の性能を強化するクレスト</span></li>
+									</ul>
+								</div>
+							
+						
+					
+					
+						
+							
+								<div class="ttl_gold">STATUS</div>
+									<div class="_parts_ui_detailsList mb15">
+									<ul>
+										<li><span>闇耐性 20<br />
+闇霧耐性 30<br />
+闇防低下耐性 40</span></li>
+									</ul>
+								</div>
+							
+						
+					
+					
+						
+					
+					
+
+						<div class="bazaarObi">
+							<div class="bazaarArea">バザー
+								<span class="darkgreen">NG</span>
+								
+							</div>
+							<div class="salesArea">売却額 <span>100</span><span class="gold">Ｇ</span></div>
+						</div>
+					</div>
+			
+				
+
+
+					<div class="_parts_ui_btn backBtn">
+						<a href="" id="searchBackBtn">
+							<div class="ui_btn_inr"><div class="ui_btn_center">一覧に戻る</div></div>
+							<div class="ui_btn_right"></div><div class="ui_btn_left"></div>
+						</a>
+					</div>
+
+				</div>
+			</div>
+			<!-- InstanceEndEditable -->
+		</div>
+	</div>
+	<!--//contents-->
+
+	<!--footer-->
+	<div id="footerContents"></div>
+	<!--//footer-->
+	</div>
+</div>
+<!-- InstanceBeginEditable name="fix" -->
+<!-- InstanceEndEditable -->
+</body>
+<!-- InstanceEnd --></html>

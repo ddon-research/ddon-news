@@ -1,0 +1,486 @@
+@charset "UTF-8";
+
+/*
+ *
+ *   parts.ui.css
+ *
+ * ■装飾
+ * ・_deco_lightingHead    ……上部に光る装飾を設置
+ * 
+ * ■ボタン
+ * ・_parts_ui_moreBtn        ……ノーマルMOREボタン
+ * ・_parts_ui_prevBtn        ……ノーマルPREVボタン
+ * ・_parts_ui_nextBtn        ……ノーマルNEXTボタン
+ * ・_parts_ui_prevBtnVlong   ……縦長PREVボタン
+ * ・_partsnextBtnVlong    ……縦長NEXTボタン
+ *
+ * ■ボーダー
+ *　・_parts_border    　　……ノーマルボーダー線
+ * 
+ * ■アイコン
+ * ・infoIcon              ……お知らせ用アイコン
+ *
+ * ■タイトル
+ * ・_parts_windowTitle   ……ノーマルタイトル
+ * 
+*/
+/*================================================================================================*/
+
+/*
+ *
+ * $_parts_ui_breadcrumb
+ *
+ *
+*/
+._parts_ui_breadcrumb{
+	position:absolute;
+	right:0;
+	top:0;
+}
+	._parts_ui_breadcrumb ul{
+		overflow:hidden;
+		padding:7px 15px 0 0;
+	}
+	._parts_ui_breadcrumb li{
+		color:#a9a8a6;
+		font-size:11px;
+		float:left;
+		padding:0 18px 0 10px;
+		background:url(../img/parts/_parts_ui_breadcrumb_next.png) no-repeat right center;
+	}
+	._parts_ui_breadcrumb li.end{
+		padding:0 0 0 7px;
+		background:none;
+	}
+	._parts_ui_breadcrumb li a{
+		color:#a39a72;
+		border:1px dotted #a39a72;
+		border-width:0 0 1px;
+	}
+	._parts_ui_breadcrumb li a:hover{
+		color:#fff;
+		border:1px dotted #fff;
+		border-width:0 0 1px;
+	}
+	
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {
+._parts_ui_breadcrumb{
+	display:none;
+}
+}
+
+/*
+ *
+ * $_deco_lightingHead
+ *
+ *
+*/
+._deco_lightingHead{
+	background:url(../img/parts/_deco_lightingHead.jpg) no-repeat center 0px;
+}
+
+/*
+ *
+ * $_parts_ui_pageTop
+ *
+ *
+*/
+._parts_ui_pageTop{
+	width:113px;
+	height:22px;
+}
+	._parts_ui_pageTop a{
+		width:114px;
+		height:22px;
+		display:block;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_pageTop@2x.png) no-repeat top left;
+		background-size:113px 44px;
+	}
+	._parts_ui_pageTop a:hover{
+		background-position:bottom left;
+	}
+	
+	.isRetroBrowser ._parts_ui_pageTop a{
+		background:url(../img/parts/_parts_ui_pageTop.png) no-repeat top left;
+	}
+	.isRetroBrowser ._parts_ui_pageTop a:hover{
+		background-position:bottom left;
+	}
+/*
+ *
+ * $_parts_ui_xlBtn
+ *
+ *
+*/
+._parts_ui_xlBtn{
+	width:100%;
+	
+}
+	._parts_ui_xlBtn a{
+		display:block;
+		position:relative;
+		background:url(../img/parts/_parts_ui_xlBtn_top_ybg.jpg) repeat-x top left #181818;
+	}
+	._parts_ui_xlBtn a:hover{
+		background:url(../img/parts/_parts_ui_xlBtn_top_ybg_over.jpg) repeat-x top left #181818;
+	}
+		._parts_ui_xlBtn a .xlBtn-body-headLeft{
+			width:100%;
+			background:url(../img/parts/_parts_ui_xlBtn_left_xbg.jpg) repeat-y top left;
+		}
+		._parts_ui_xlBtn a:hover .xlBtn-body-headLeft{
+			background:url(../img/parts/_parts_ui_xlBtn_left_xbg_over.jpg) repeat-y top left;
+		}
+			._parts_ui_xlBtn a .xlBtn-body-headLeft .xlBtn-body-headLeft-top{
+				width:15px;
+				height:70px;
+				position:absolute;
+				left:0;
+				top:0;
+				background:url(../img/parts/_parts_ui_xlBtn.jpg) no-repeat top left;
+			}
+			._parts_ui_xlBtn a:hover .xlBtn-body-headLeft .xlBtn-body-headLeft-top{
+				background:url(../img/parts/_parts_ui_xlBtn_over.jpg) no-repeat top left;
+			}
+		
+		._parts_ui_xlBtn a .xlBtn-body-headRight{
+			width:100%;
+			position:relative;
+			background:url(../img/parts/_parts_ui_xlBtn_right_xbg.jpg) repeat-y top right;
+		}
+		._parts_ui_xlBtn a:hover .xlBtn-body-headRight{
+			background:url(../img/parts/_parts_ui_xlBtn_right_xbg_over.jpg) repeat-y top right;
+		}
+			._parts_ui_xlBtn a .xlBtn-body-headRight .xlBtn-body-headRight-top{
+				width:15px;
+				height:70px;
+				position:absolute;
+				right:0;
+				top:0;
+				background:url(../img/parts/_parts_ui_xlBtn.jpg) no-repeat top right;
+			}
+			._parts_ui_xlBtn a:hover .xlBtn-body-headRight .xlBtn-body-headRight-top{
+				background:url(../img/parts/_parts_ui_xlBtn_over.jpg) no-repeat top right;
+			}
+		
+		._parts_ui_xlBtn a .xlBtn-body-headCenter{
+			min-height:50px;
+			padding:15px 15px 0;
+		}
+		._parts_ui_xlBtn a .xlBtn-body-headCenter img{
+			margin:0;
+		}
+		
+		._parts_ui_xlBtn a .xlBtn-ft{
+			width:100%;
+			height:15px;
+			position:relative;
+			background:url(../img/parts/_parts_ui_xlBtn_bottom_ybg.jpg) repeat-x top left;
+		}
+		._parts_ui_xlBtn a:hover .xlBtn-ft{
+			background:url(../img/parts/_parts_ui_xlBtn_bottom_ybg_over.jpg) repeat-x top left;
+		}
+			._parts_ui_xlBtn a .xlBtn-body-headLeft-bottom{
+				width:15px;
+				height:15px;
+				position:absolute;
+				left:0;
+				bottom:0;
+				background:url(../img/parts/_parts_ui_xlBtn.jpg) no-repeat bottom left;
+			}
+			._parts_ui_xlBtn a:hover .xlBtn-body-headLeft-bottom{
+				background:url(../img/parts/_parts_ui_xlBtn_over.jpg) no-repeat bottom left;
+			}
+			
+			._parts_ui_xlBtn a .xlBtn-body-headRight-bottom{
+				width:15px;
+				height:15px;
+				position:absolute;
+				right:0;
+				bottom:0;
+				background:url(../img/parts/_parts_ui_xlBtn.jpg) no-repeat bottom right;
+			}
+			._parts_ui_xlBtn a:hover .xlBtn-body-headRight-bottom{
+				background:url(../img/parts/_parts_ui_xlBtn_over.jpg) no-repeat bottom right;
+			}
+
+/*
+ *
+ * $_parts_ui_defultBtn
+ *
+ *
+*/
+._parts_ui_defultBtn{
+	width:190px;
+	height:33px;
+}
+	._parts_ui_defultBtn a{
+		width:190px;
+		height:25px;
+		padding:8px 0 0;
+		font-size:100%;
+		font-weight:bold;
+		text-align:center;
+		color:#dedddd;
+		display:block;
+		background:url(../img/parts/_parts_ui_defultBtn.png) no-repeat top left;
+	}
+	._parts_ui_defultBtn a:hover{background-position:bottom left;}
+
+/*
+ *
+ * $_parts_ui_s_Btn
+ *
+ *
+*/
+._parts_ui_s_Btn{
+	width:160px;
+	height:33px;
+}
+	._parts_ui_s_Btn a{
+		width:160px;
+		height:25px;
+		padding:8px 0 0;
+		font-size:95%;
+		font-weight:bold;
+		text-align:center;
+		color:#dedddd;
+		display:block;
+		background:url(../img/parts/_parts_ui_s_Btn.png) no-repeat top left;
+	}
+	._parts_ui_s_Btn a:hover{background-position:bottom left;}
+
+/*
+ *
+ * $_parts_ui_moreBtn
+ *
+ *
+*/
+._parts_ui_moreBtn{
+	width:154px;
+	height:32px;
+	margin:10px auto 0;
+}
+	._parts_ui_moreBtn a{
+		width:154px;
+		height:32px;
+		text-indent:-9999px;
+		background:url(../img/parts/_parts_ui_moreBtn.jpg) no-repeat top left;
+		display:block;
+	}
+	._parts_ui_moreBtn a:hover{
+		background-position:-154px 0;
+	}
+/*
+ *
+ * $_parts_ui_prevBtn
+ *
+ *
+*/
+._parts_ui_prevBtn{
+	width:95px;
+	height:24px;
+}
+	._parts_ui_prevBtn a{
+		width:95px;
+		height:24px;
+		text-indent:-9999px;
+		display:block;
+		background:url(../img/parts/_parts_ui_prevBtn.jpg) no-repeat top left;
+	}
+	._parts_ui_prevBtn a:hover{background-position:-95px 0;}
+/*
+ *
+ * $_parts_ui_nextBtn
+ *
+ *
+*/
+._parts_ui_nextBtn{
+	width:95px;
+	height:24px;
+}
+	._parts_ui_nextBtn a{
+		width:95px;
+		height:24px;
+		text-indent:-9999px;
+		display:block;
+		background:url(../img/parts/_parts_ui_nextBtn.jpg) no-repeat top left;
+	}
+	._parts_ui_nextBtn a:hover{background-position:-95px 0;}
+/*
+ *
+ * $_parts_border
+ *
+ *
+*/
+._parts_border{
+	width:100%;
+	height:2px;
+	background:url(../img/parts/_parts_border.gif) repeat-x;
+}
+/*
+ *
+ * $infoIcon
+ *
+ *
+*/
+.infoIcon{
+	width:44px;
+	height:14px;
+	display:block;
+	float:left;
+	background:url(../img/icon/icon-information.png) no-repeat top left;
+}
+.notice     {background-position:0 0;}
+.demand     {background-position:-44px 0;}
+.renovation {background-position:-88px 0;}
+.update     {background-position:-132px 0;}
+.maintenance{background-position:-176px 0;}
+.campaign   {background-position:-220px 0;}
+.event      {background-position:-264px 0;}
+.etc        {background-position:-308px 0;}
+/*
+ *
+ * $importantIcon
+ *
+ *
+*/
+.importantIcon{
+	width:100px;
+	height:17px;
+	background:url(../img/icon/icon-important_txt@2x.png) no-repeat top left;
+	background-size:100px 17px;
+	text-indent:-9999px;
+	position:absolute;
+	top:-4px;
+	left:12px;
+}
+/*
+ *
+ * $imp
+ *
+ *
+*/
+.imp{
+	color:#fc0467;
+	width:33px;
+	height:13px;
+	display:inline-block;
+	text-indent:-9999px;
+	background:url(../img/icon/icon-important.gif) no-repeat top left;
+}
+
+/*
+ *
+ * $new
+ *
+ *
+*/
+.new{
+	width:22px;
+	height:14px;
+	display:inline-block;
+	text-indent:-9999px;
+	background:url(../img/icon/icon-new.png) no-repeat center right;
+}
+
+/*
+ *
+ * $_parts_windowTitle
+ *
+ *
+*/
+._parts_windowTitle{
+	width:100%;
+	padding:0 0 20px;
+	position:relative;
+	background:url(../img/parts/_parts_windowTitle-shadow.jpg) repeat-x bottom left;
+	
+}
+	._parts_windowTitle .windowTitle-body{
+		padding:18px 0 10px;
+	}
+/*
+ *
+ * $_parts_ui_title001
+ *
+ *
+*/
+._parts_ui_title001{
+	width:100%;
+	padding:10px 0 5px;
+	position:relative;
+	/*background:url(../img/parts/_deco_lightingHead.jpg) no-repeat center top #191919;*/
+	background:url(../img/parts/_parts_border.gif) repeat-x bottom left #212021;
+	border:1px solid #343334;
+	border-width:1px 0 0;
+}
+._parts_ui_title001.radius{
+	border-radius:6px 6px 0 0;
+}
+._parts_ui_title001 .read{
+	width:100%;
+	height:20px;
+	text-indent:-9999px;
+}
+
+.title_infomation{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px 0;
+	background-size:250px 100px;
+}
+.title_playmanner{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -20px;
+	background-size:250px 100px;
+}
+.title_help{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -40px;
+	background-size:250px 100px;
+}
+.title_sns{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -60px;
+	background-size:250px 100px;
+}
+.title_topics{
+	background:url(../img/parts/_parts_ui_title@2x.png) no-repeat;
+	background-position:15px -80px;
+	background-size:250px 100px;
+}
+/*レトロ対応*/
+.isRetroBrowser .title_infomation{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px 0;
+}
+.isRetroBrowser .title_playmanner{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -20px;
+}
+.isRetroBrowser .title_help{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -40px;
+}
+.isRetroBrowser .title_sns{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -60px;
+}
+.isRetroBrowser .title_topics{
+	background:url(../img/parts/_parts_ui_title.png) no-repeat;
+	background-position:15px -80px;
+}
+
+/*
+ *
+ * $_parts_spMenu_overlay
+ *
+ *
+*/
+._parts_spMenu_overlay{
+	width:100%;
+}
+
+

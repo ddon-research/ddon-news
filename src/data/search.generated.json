@@ -1,0 +1,5117 @@
+[
+  {
+    "id": "item/armor/allparts",
+    "label": "一式装備",
+    "sub": "アイテム / 防具 / 一式装備"
+  },
+  {
+    "id": "item/armor/arm",
+    "label": "腕防具",
+    "sub": "アイテム / 防具 / 腕防具"
+  },
+  {
+    "id": "item/armor/bodyarmor",
+    "label": "胴アーマー",
+    "sub": "アイテム / 防具 / 胴アーマー"
+  },
+  {
+    "id": "item/armor/bodyware",
+    "label": "胴ウェア",
+    "sub": "アイテム / 防具 / 胴ウェア"
+  },
+  {
+    "id": "item/armor/detail/002244e7e075383643520568ba5083cb",
+    "label": "デプスオパールリング",
+    "sub": "アイテム / 防具 / ジュエリー / デプスオパールリング"
+  },
+  {
+    "id": "item/armor/detail/004880940df1a85ad09a02ffea841109",
+    "label": "ドラッヘンシュッペ",
+    "sub": "アイテム / 防具 / 胴アーマー / ドラッヘンシュッペ"
+  },
+  {
+    "id": "item/armor/detail/053daf7ac90a6e707b88b1875fd232b0",
+    "label": "黒砕の魔道着",
+    "sub": "アイテム / 防具 / 胴アーマー / 黒砕の魔道着"
+  },
+  {
+    "id": "item/armor/detail/0657dfc44befb89bd2c753552d50b3b6",
+    "label": "王家のソヴァールマント",
+    "sub": "アイテム / 防具 / オーバーウェア / 王家のソヴァールマント"
+  },
+  {
+    "id": "item/armor/detail/0680156b1df61d5d74ef5650d14bc329",
+    "label": "炎王のアンダーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 炎王のアンダーウェア"
+  },
+  {
+    "id": "item/armor/detail/0795234bb77bbfaec34c366c1af7b001",
+    "label": "白翼覚者隊の甲冑・鉄鋼",
+    "sub": "アイテム / 防具 / 一式装備 / 白翼覚者隊の甲冑・鉄鋼"
+  },
+  {
+    "id": "item/armor/detail/07f32224e4a6da03ccb953db958af16b",
+    "label": "炎魔の指輪",
+    "sub": "アイテム / 防具 / ジュエリー / 炎魔の指輪"
+  },
+  {
+    "id": "item/armor/detail/08e8fe0c73524e98edb8e704df322b39",
+    "label": "蛮勇のアサルトポレイン",
+    "sub": "アイテム / 防具 / 脚アーマー / 蛮勇のアサルトポレイン"
+  },
+  {
+    "id": "item/armor/detail/091621d017f894e313715cc2ef9bc651",
+    "label": "ブレッシングピアス",
+    "sub": "アイテム / 防具 / ジュエリー / ブレッシングピアス"
+  },
+  {
+    "id": "item/armor/detail/09646fa62987b03c7eab338c0ec42501",
+    "label": "町娘のドレス・情熱",
+    "sub": "アイテム / 防具 / 一式装備 / 町娘のドレス・情熱"
+  },
+  {
+    "id": "item/armor/detail/09b95c6314a2f7823da10f7a103f1a92",
+    "label": "蛮勇のアサルトクーター",
+    "sub": "アイテム / 防具 / 腕防具 / 蛮勇のアサルトクーター"
+  },
+  {
+    "id": "item/armor/detail/0a0e3b7e983387e4b7caa0bc3dda9d21",
+    "label": "トレートルマント",
+    "sub": "アイテム / 防具 / オーバーウェア / トレートルマント"
+  },
+  {
+    "id": "item/armor/detail/0cf87d83259325326d85a26a69454f66",
+    "label": "アスケルタイツ",
+    "sub": "アイテム / 防具 / 脚ウェア / アスケルタイツ"
+  },
+  {
+    "id": "item/armor/detail/0e02601233c1b493dbeff5b2d48ced02",
+    "label": "英傑のマジッククロー",
+    "sub": "アイテム / 防具 / 腕防具 / 英傑のマジッククロー"
+  },
+  {
+    "id": "item/armor/detail/0fb628a8386b43aeafb0bdbe504680af",
+    "label": "精霊のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 精霊のクローク"
+  },
+  {
+    "id": "item/armor/detail/1028009da159f25456907bc78887b211",
+    "label": "蛮勇のマジックハイブーツ",
+    "sub": "アイテム / 防具 / 脚アーマー / 蛮勇のマジックハイブーツ"
+  },
+  {
+    "id": "item/armor/detail/133b891877e448999d02cb42abc80c17",
+    "label": "レヴェヨンパンツ",
+    "sub": "アイテム / 防具 / 脚ウェア / レヴェヨンパンツ"
+  },
+  {
+    "id": "item/armor/detail/167ed63e5d31b7ca288621f945f418fc",
+    "label": "ドラッヘンアーテム",
+    "sub": "アイテム / 防具 / 頭防具 / ドラッヘンアーテム"
+  },
+  {
+    "id": "item/armor/detail/17481605c7c0f834f0cbfda9a82b02d5",
+    "label": "孤高のアサルトヘルム",
+    "sub": "アイテム / 防具 / 頭防具 / 孤高のアサルトヘルム"
+  },
+  {
+    "id": "item/armor/detail/19e9a8ca61e60957a57dcbba80e9bfb7",
+    "label": "黒砕のアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 黒砕のアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/1a5cc26f6bd758d38b584080b3d83229",
+    "label": "精霊の魔戦腕",
+    "sub": "アイテム / 防具 / 腕防具 / 精霊の魔戦腕"
+  },
+  {
+    "id": "item/armor/detail/1b558ce9e609d0712321826ab67acc09",
+    "label": "孤高のレンジャーヘッド",
+    "sub": "アイテム / 防具 / 頭防具 / 孤高のレンジャーヘッド"
+  },
+  {
+    "id": "item/armor/detail/1c3c84d4180743e98018fd961d3bd4ab",
+    "label": "英傑のアサルトヘッド",
+    "sub": "アイテム / 防具 / 頭防具 / 英傑のアサルトヘッド"
+  },
+  {
+    "id": "item/armor/detail/1e29aaa098d373b41220249666ccdda5",
+    "label": "クラールバンデッド",
+    "sub": "アイテム / 防具 / 脚ウェア / クラールバンデッド"
+  },
+  {
+    "id": "item/armor/detail/1e4564029894a7ebacc39b1c40f3eb39",
+    "label": "町娘のドレス・そよ風",
+    "sub": "アイテム / 防具 / 一式装備 / 町娘のドレス・そよ風"
+  },
+  {
+    "id": "item/armor/detail/1ec89078578ee70a0ef1a572babb6cd0",
+    "label": "ゴールデンアイランタン",
+    "sub": "アイテム / 防具 / ランタン / ゴールデンアイランタン"
+  },
+  {
+    "id": "item/armor/detail/1ecac83c40ddd0003d878a6580504a76",
+    "label": "蛮勇のレンジャーアーム",
+    "sub": "アイテム / 防具 / 腕防具 / 蛮勇のレンジャーアーム"
+  },
+  {
+    "id": "item/armor/detail/211d0730852974885b50c6939faa6c3e",
+    "label": "黒砕の魔戦腕",
+    "sub": "アイテム / 防具 / 腕防具 / 黒砕の魔戦腕"
+  },
+  {
+    "id": "item/armor/detail/26399ec742ba7631e4fec3ee5617d0b5",
+    "label": "黄金の魔戦足",
+    "sub": "アイテム / 防具 / 脚アーマー / 黄金の魔戦足"
+  },
+  {
+    "id": "item/armor/detail/286841a3652e295b22b1456df89f7c7a",
+    "label": "ビヤーバーンメイル",
+    "sub": "アイテム / 防具 / 胴ウェア / ビヤーバーンメイル"
+  },
+  {
+    "id": "item/armor/detail/29b125a7dd756e4d8048639008bf43b9",
+    "label": "孤高のスナイプベスト",
+    "sub": "アイテム / 防具 / 胴アーマー / 孤高のスナイプベスト"
+  },
+  {
+    "id": "item/armor/detail/2af8f230eb42626a9a44b42ea0f1f02a",
+    "label": "カザナンスチュニック",
+    "sub": "アイテム / 防具 / 胴ウェア / カザナンスチュニック"
+  },
+  {
+    "id": "item/armor/detail/2cba58ae95d850b34ea938c5f2660130",
+    "label": "ヘリオドールピアス",
+    "sub": "アイテム / 防具 / ジュエリー / ヘリオドールピアス"
+  },
+  {
+    "id": "item/armor/detail/2e422caffb46e4e6e1c7f1de5740f458",
+    "label": "邪眼の指輪",
+    "sub": "アイテム / 防具 / ジュエリー / 邪眼の指輪"
+  },
+  {
+    "id": "item/armor/detail/2f9e0cc35b754ebd45ca7d1b4f4d128c",
+    "label": "ラハールの翼",
+    "sub": "アイテム / 防具 / オーバーウェア / ラハールの翼"
+  },
+  {
+    "id": "item/armor/detail/2fc4dfe33e89d7ac78e9c3f0f4182f7f",
+    "label": "英傑のレンジャーマスク",
+    "sub": "アイテム / 防具 / 頭防具 / 英傑のレンジャーマスク"
+  },
+  {
+    "id": "item/armor/detail/309ca0de6ae0d20391d8626b5e7a728c",
+    "label": "英傑のレンジャーバングル",
+    "sub": "アイテム / 防具 / 腕防具 / 英傑のレンジャーバングル"
+  },
+  {
+    "id": "item/armor/detail/331dacd68de2e513aaa41687c2975c1a",
+    "label": "匠のランタン",
+    "sub": "アイテム / 防具 / ランタン / 匠のランタン"
+  },
+  {
+    "id": "item/armor/detail/33fb9aa13b1570102a37df38da130584",
+    "label": "レヴェヨンマント",
+    "sub": "アイテム / 防具 / オーバーウェア / レヴェヨンマント"
+  },
+  {
+    "id": "item/armor/detail/3450d463fbdb3de36868d8577c24e777",
+    "label": "スイェーレマント",
+    "sub": "アイテム / 防具 / オーバーウェア / スイェーレマント"
+  },
+  {
+    "id": "item/armor/detail/346ba123c58020b56ebbdecdf4101090",
+    "label": "曲者のライブリーパンツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 曲者のライブリーパンツ"
+  },
+  {
+    "id": "item/armor/detail/34de0f013bba6d7176eaad0d8cd3f54d",
+    "label": "英雄のライブリーアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 英雄のライブリーアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/377fe82287a323621cf3178c4b5aed68",
+    "label": "トレートルギャンベソン",
+    "sub": "アイテム / 防具 / 胴ウェア / トレートルギャンベソン"
+  },
+  {
+    "id": "item/armor/detail/39a4c8fcbc79430ea40f72afcc1c430f",
+    "label": "曲者のライブリーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 曲者のライブリーウェア"
+  },
+  {
+    "id": "item/armor/detail/3a6f7977d82b5e66fd1777ae2849c6f0",
+    "label": "黒砕の軽装腕",
+    "sub": "アイテム / 防具 / 腕防具 / 黒砕の軽装腕"
+  },
+  {
+    "id": "item/armor/detail/3b1e1ba0c9d022ac487d26fd2388cece",
+    "label": "アッカリアチュニック",
+    "sub": "アイテム / 防具 / 胴ウェア / アッカリアチュニック"
+  },
+  {
+    "id": "item/armor/detail/3c2d55a411c1df1cfbc4893febbae718",
+    "label": "英雄のライブリークローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 英雄のライブリークローク"
+  },
+  {
+    "id": "item/armor/detail/3c5c3ea08a46bb931445b305871c208f",
+    "label": "英傑のスナイプフード",
+    "sub": "アイテム / 防具 / 頭防具 / 英傑のスナイプフード"
+  },
+  {
+    "id": "item/armor/detail/3d0f23bc2506bf210e696cd1d916add4",
+    "label": "曲者のライブリークローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 曲者のライブリークローク"
+  },
+  {
+    "id": "item/armor/detail/40e2771e80ed6aebb4df0eb1ed770027",
+    "label": "炎王のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 炎王のクローク"
+  },
+  {
+    "id": "item/armor/detail/41bd86fdd54fbfaf9f09a5d528f16f46",
+    "label": "貴族紳士の衣装・深緑",
+    "sub": "アイテム / 防具 / 一式装備 / 貴族紳士の衣装・深緑"
+  },
+  {
+    "id": "item/armor/detail/41fa6343dbd57b8443650e71b5a75dc1",
+    "label": "黄金の魔戦兜",
+    "sub": "アイテム / 防具 / 頭防具 / 黄金の魔戦兜"
+  },
+  {
+    "id": "item/armor/detail/425cd133acb69d450b703723e4a4ceaf",
+    "label": "黒砕の重装兜",
+    "sub": "アイテム / 防具 / 頭防具 / 黒砕の重装兜"
+  },
+  {
+    "id": "item/armor/detail/438a6836ec8630003fc5fa2c7c3fe7b1",
+    "label": "黒砕の軽装兜",
+    "sub": "アイテム / 防具 / 頭防具 / 黒砕の軽装兜"
+  },
+  {
+    "id": "item/armor/detail/43e9fbd97e94a9400eabbf9f67de62e9",
+    "label": "アニマクローズ",
+    "sub": "アイテム / 防具 / 一式装備 / アニマクローズ"
+  },
+  {
+    "id": "item/armor/detail/472628d755c614f938fb86626866a1e3",
+    "label": "英傑のスナイプボトム",
+    "sub": "アイテム / 防具 / 脚アーマー / 英傑のスナイプボトム"
+  },
+  {
+    "id": "item/armor/detail/4996ddd5dfb20d6be7718e3594a41e5b",
+    "label": "黒砕の魔戦着",
+    "sub": "アイテム / 防具 / 胴アーマー / 黒砕の魔戦着"
+  },
+  {
+    "id": "item/armor/detail/4a838c459a7105179dce152b044bf594",
+    "label": "英傑のアサルトガントレット",
+    "sub": "アイテム / 防具 / 腕防具 / 英傑のアサルトガントレット"
+  },
+  {
+    "id": "item/armor/detail/4c62fc9d0005903ffd25cb7cf5df7d18",
+    "label": "スタールビーリング",
+    "sub": "アイテム / 防具 / ジュエリー / スタールビーリング"
+  },
+  {
+    "id": "item/armor/detail/4c6ef2c3fc24907581e2119192d07546",
+    "label": "白翼の魔戦着",
+    "sub": "アイテム / 防具 / 胴アーマー / 白翼の魔戦着"
+  },
+  {
+    "id": "item/armor/detail/4cedee78b471614fceba282154f53ca5",
+    "label": "英傑のレンジャーコート",
+    "sub": "アイテム / 防具 / 胴アーマー / 英傑のレンジャーコート"
+  },
+  {
+    "id": "item/armor/detail/4d274f0945924f37d2cef7488bbd9583",
+    "label": "黒砕の魔道腕",
+    "sub": "アイテム / 防具 / 腕防具 / 黒砕の魔道腕"
+  },
+  {
+    "id": "item/armor/detail/4d7d30cb355e3552ffcd51d24851550f",
+    "label": "オラクルズピアス",
+    "sub": "アイテム / 防具 / ジュエリー / オラクルズピアス"
+  },
+  {
+    "id": "item/armor/detail/4f7f3bdab8e4712febbecd6755f16b91",
+    "label": "精霊の魔戦着",
+    "sub": "アイテム / 防具 / 胴アーマー / 精霊の魔戦着"
+  },
+  {
+    "id": "item/armor/detail/50983e4e37e4aeb346eac1498c448c05",
+    "label": "賢竜の指輪",
+    "sub": "アイテム / 防具 / ジュエリー / 賢竜の指輪"
+  },
+  {
+    "id": "item/armor/detail/515537dbf7248624a4d6b98f3d89c1f4",
+    "label": "黒砕の軽装鎧",
+    "sub": "アイテム / 防具 / 胴アーマー / 黒砕の軽装鎧"
+  },
+  {
+    "id": "item/armor/detail/52c99dff9c12b988d3944e3191b88f84",
+    "label": "カザナンスホーズ",
+    "sub": "アイテム / 防具 / 脚ウェア / カザナンスホーズ"
+  },
+  {
+    "id": "item/armor/detail/52e393dada17e867e5f517bcf938f62b",
+    "label": "理の指輪",
+    "sub": "アイテム / 防具 / ジュエリー / 理の指輪"
+  },
+  {
+    "id": "item/armor/detail/53afb02516fbe0e625a77e8a3a526f1d",
+    "label": "フィンダムブレスレット",
+    "sub": "アイテム / 防具 / ジュエリー / フィンダムブレスレット"
+  },
+  {
+    "id": "item/armor/detail/55c13130eccd8ee965e3015920a9c0fd",
+    "label": "孤高のマジックジャケット",
+    "sub": "アイテム / 防具 / 胴アーマー / 孤高のマジックジャケット"
+  },
+  {
+    "id": "item/armor/detail/55e9f11a0c6a57050c78822cc0f02d56",
+    "label": "アラベスクウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / アラベスクウェア"
+  },
+  {
+    "id": "item/armor/detail/5c687c41c53ed2deccd83199b031925f",
+    "label": "蛮勇のマジックグラブ",
+    "sub": "アイテム / 防具 / 腕防具 / 蛮勇のマジックグラブ"
+  },
+  {
+    "id": "item/armor/detail/5c9289c1a55081aaf7bd31c8af9f3d16",
+    "label": "黄金のアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 黄金のアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/5f1903f16c60e8d926739e89371d3ab1",
+    "label": "アニムスクローズ",
+    "sub": "アイテム / 防具 / 一式装備 / アニムスクローズ"
+  },
+  {
+    "id": "item/armor/detail/603cec46213db136be727ac5b55318af",
+    "label": "白翼のアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 白翼のアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/6115c66f0f5cfd783abfcdb091706ec5",
+    "label": "黒呪の腕輪",
+    "sub": "アイテム / 防具 / ジュエリー / 黒呪の腕輪"
+  },
+  {
+    "id": "item/armor/detail/626184947210e7d2e10a618539635fe2",
+    "label": "ラハールの煌めく翼",
+    "sub": "アイテム / 防具 / オーバーウェア / ラハールの煌めく翼"
+  },
+  {
+    "id": "item/armor/detail/63efae728c8aa3f36ca1f6d5d874db1d",
+    "label": "白翼のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 白翼のクローク"
+  },
+  {
+    "id": "item/armor/detail/650054dfd766009af3cb614908039484",
+    "label": "レヴェヨンスーツ",
+    "sub": "アイテム / 防具 / 胴ウェア / レヴェヨンスーツ"
+  },
+  {
+    "id": "item/armor/detail/65e9645f96d43e2c84fe62105cd288e8",
+    "label": "英傑のマジックグリーブ",
+    "sub": "アイテム / 防具 / 脚アーマー / 英傑のマジックグリーブ"
+  },
+  {
+    "id": "item/armor/detail/6622b91720de951c2053241091441327",
+    "label": "マンドラゴランタン【金】",
+    "sub": "アイテム / 防具 / ランタン / マンドラゴランタン【金】"
+  },
+  {
+    "id": "item/armor/detail/66a53c6e3724622ce35a097f7f34e052",
+    "label": "黄金のアンダーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 黄金のアンダーウェア"
+  },
+  {
+    "id": "item/armor/detail/66fade3068d432843f5386e31a717915",
+    "label": "黒砕の魔道兜",
+    "sub": "アイテム / 防具 / 頭防具 / 黒砕の魔道兜"
+  },
+  {
+    "id": "item/armor/detail/66fd0b7818c6e6cf7efe567fcf5130ec",
+    "label": "サイクロランタン",
+    "sub": "アイテム / 防具 / ランタン / サイクロランタン"
+  },
+  {
+    "id": "item/armor/detail/67a79f3ee3f036e8c851962ab9d7ce47",
+    "label": "黒砕の軽装脚",
+    "sub": "アイテム / 防具 / 脚アーマー / 黒砕の軽装脚"
+  },
+  {
+    "id": "item/armor/detail/68184d993091e5fc97ff857248012b16",
+    "label": "英傑のスナイプグラブ",
+    "sub": "アイテム / 防具 / 腕防具 / 英傑のスナイプグラブ"
+  },
+  {
+    "id": "item/armor/detail/69736ab0bd1b401516e4c08f04270f12",
+    "label": "ルヴァンシュウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / ルヴァンシュウェア"
+  },
+  {
+    "id": "item/armor/detail/6a28aab04fcf3c5e9823d3371d5c7c7f",
+    "label": "アラベスクバックス",
+    "sub": "アイテム / 防具 / 脚ウェア / アラベスクバックス"
+  },
+  {
+    "id": "item/armor/detail/6ab17ec06350adf51a625ed97efcff27",
+    "label": "炎王の魔戦兜",
+    "sub": "アイテム / 防具 / 頭防具 / 炎王の魔戦兜"
+  },
+  {
+    "id": "item/armor/detail/6d59eb030f0d7b227f5ffaa5ceb9c152",
+    "label": "孤高のスナイプハット",
+    "sub": "アイテム / 防具 / 頭防具 / 孤高のスナイプハット"
+  },
+  {
+    "id": "item/armor/detail/6ffb669278e31fd23f91f5dd6db523b3",
+    "label": "クラールブレスト",
+    "sub": "アイテム / 防具 / 胴ウェア / クラールブレスト"
+  },
+  {
+    "id": "item/armor/detail/70882c01801368d1f8225c3b2188172f",
+    "label": "孤高のレンジャーボトム",
+    "sub": "アイテム / 防具 / 脚アーマー / 孤高のレンジャーボトム"
+  },
+  {
+    "id": "item/armor/detail/7090b2ce9d408c3572d685c06746a226",
+    "label": "聖者の腕輪",
+    "sub": "アイテム / 防具 / ジュエリー / 聖者の腕輪"
+  },
+  {
+    "id": "item/armor/detail/70c9de409d651839f824b059d13ae7bb",
+    "label": "孤高のレンジャーローブ",
+    "sub": "アイテム / 防具 / 胴アーマー / 孤高のレンジャーローブ"
+  },
+  {
+    "id": "item/armor/detail/70edcf9a96da0f4ad5bd05dbd0fc1f0b",
+    "label": "孤高のマジックヘッド",
+    "sub": "アイテム / 防具 / 頭防具 / 孤高のマジックヘッド"
+  },
+  {
+    "id": "item/armor/detail/72984f88d7eb51c4663450cef82d814c",
+    "label": "黒砕の重装脚",
+    "sub": "アイテム / 防具 / 脚アーマー / 黒砕の重装脚"
+  },
+  {
+    "id": "item/armor/detail/74cbd58a2e806cba561421aa266b337e",
+    "label": "英雄のライブリーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 英雄のライブリーウェア"
+  },
+  {
+    "id": "item/armor/detail/751ac46425c11732ac2a7c823769efbc",
+    "label": "慟哭のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 慟哭のクローク"
+  },
+  {
+    "id": "item/armor/detail/78033b4290bdadb54c2eed6bd200aa4c",
+    "label": "初代王の腕輪",
+    "sub": "アイテム / 防具 / ジュエリー / 初代王の腕輪"
+  },
+  {
+    "id": "item/armor/detail/79ca3b420a6b5d42c2742f43d5a139f9",
+    "label": "孤高のレンジャーアーム",
+    "sub": "アイテム / 防具 / 腕防具 / 孤高のレンジャーアーム"
+  },
+  {
+    "id": "item/armor/detail/7b91e4cf651781d138fb6333c1f4f29f",
+    "label": "炎王の魔戦腕",
+    "sub": "アイテム / 防具 / 腕防具 / 炎王の魔戦腕"
+  },
+  {
+    "id": "item/armor/detail/7be453f0a603efa0076cac7b9f9810ee",
+    "label": "蛮勇のレンジャーアーマー",
+    "sub": "アイテム / 防具 / 胴アーマー / 蛮勇のレンジャーアーマー"
+  },
+  {
+    "id": "item/armor/detail/7f1c273656112fb48eae02f9c134cef4",
+    "label": "聖印のライブリークローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 聖印のライブリークローク"
+  },
+  {
+    "id": "item/armor/detail/7f4a20c194691427c4b75ecdcb76a5af",
+    "label": "精霊の魔戦兜",
+    "sub": "アイテム / 防具 / 頭防具 / 精霊の魔戦兜"
+  },
+  {
+    "id": "item/armor/detail/80b8daa52dda5644f11ab7d3f05b6e03",
+    "label": "炎王のアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 炎王のアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/8486fe97eb7d4609415caa852dd2efa4",
+    "label": "孤高のマジックブーツ",
+    "sub": "アイテム / 防具 / 脚アーマー / 孤高のマジックブーツ"
+  },
+  {
+    "id": "item/armor/detail/8637576ad33235849da99bcdfcac466c",
+    "label": "ルヴァンシュマント",
+    "sub": "アイテム / 防具 / オーバーウェア / ルヴァンシュマント"
+  },
+  {
+    "id": "item/armor/detail/86d5ff24807d45dcbc4812faf4f3a93d",
+    "label": "黒砕のアンダーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 黒砕のアンダーウェア"
+  },
+  {
+    "id": "item/armor/detail/8d9f2e774fbb4c744e68a4f238f5723e",
+    "label": "サイクロランタン【銀】",
+    "sub": "アイテム / 防具 / ランタン / サイクロランタン【銀】"
+  },
+  {
+    "id": "item/armor/detail/917086c01338f4cf2b31ab22b941bd1c",
+    "label": "老甲晶のリング",
+    "sub": "アイテム / 防具 / ジュエリー / 老甲晶のリング"
+  },
+  {
+    "id": "item/armor/detail/91e1f9d6d27be3285cf5c1ab4d5b35ca",
+    "label": "蛮勇のマジックマスク",
+    "sub": "アイテム / 防具 / 頭防具 / 蛮勇のマジックマスク"
+  },
+  {
+    "id": "item/armor/detail/9382b40ba6db562255c462e7ba54e6aa",
+    "label": "黒砕の重装腕",
+    "sub": "アイテム / 防具 / 腕防具 / 黒砕の重装腕"
+  },
+  {
+    "id": "item/armor/detail/94663fdd8179da906f8be69944d2482e",
+    "label": "炎王の魔戦着",
+    "sub": "アイテム / 防具 / 胴アーマー / 炎王の魔戦着"
+  },
+  {
+    "id": "item/armor/detail/96a16a1c3eadbf6e4ff6e35ea905822f",
+    "label": "英傑のレンジャーキュイス",
+    "sub": "アイテム / 防具 / 脚アーマー / 英傑のレンジャーキュイス"
+  },
+  {
+    "id": "item/armor/detail/9a1dfd8db7aeaca333d7c12cf6590589",
+    "label": "ケネビーシュパンツ",
+    "sub": "アイテム / 防具 / 脚ウェア / ケネビーシュパンツ"
+  },
+  {
+    "id": "item/armor/detail/9a2e3284f1351b7ae8b0c6f9654be989",
+    "label": "シャイニングバングル",
+    "sub": "アイテム / 防具 / ジュエリー / シャイニングバングル"
+  },
+  {
+    "id": "item/armor/detail/9c05e9ff1fbaa2524ee254bb658539bc",
+    "label": "孤高のアサルトグリーブ",
+    "sub": "アイテム / 防具 / 脚アーマー / 孤高のアサルトグリーブ"
+  },
+  {
+    "id": "item/armor/detail/9e2d260086023041bf59abd437f6844a",
+    "label": "白翼の魔戦兜",
+    "sub": "アイテム / 防具 / 頭防具 / 白翼の魔戦兜"
+  },
+  {
+    "id": "item/armor/detail/a0aa2e07abd31c4910c0b1da4f88b1af",
+    "label": "女覚者の戦闘衣・聖闘女",
+    "sub": "アイテム / 防具 / 一式装備 / 女覚者の戦闘衣・聖闘女"
+  },
+  {
+    "id": "item/armor/detail/a1cd0297754bae7cbb9622973d5e31ab",
+    "label": "ラハッツサーコート",
+    "sub": "アイテム / 防具 / 胴ウェア / ラハッツサーコート"
+  },
+  {
+    "id": "item/armor/detail/a2c18ea77889540a51ef3c83e29159eb",
+    "label": "精霊のアンダーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 精霊のアンダーウェア"
+  },
+  {
+    "id": "item/armor/detail/a2c401b4bd5793cc8bda46b7d1b7c74a",
+    "label": "ケネビーシュウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / ケネビーシュウェア"
+  },
+  {
+    "id": "item/armor/detail/a3c385d6b5fed6b5ec4186a7dfe299ba",
+    "label": "マージェラーメッシュ",
+    "sub": "アイテム / 防具 / 胴ウェア / マージェラーメッシュ"
+  },
+  {
+    "id": "item/armor/detail/a3ef8e06593525064fd486ba7edebb55",
+    "label": "黄金の魔戦腕",
+    "sub": "アイテム / 防具 / 腕防具 / 黄金の魔戦腕"
+  },
+  {
+    "id": "item/armor/detail/a5d9117c29ba7b249714d910b9813f42",
+    "label": "アッカリアマント",
+    "sub": "アイテム / 防具 / オーバーウェア / アッカリアマント"
+  },
+  {
+    "id": "item/armor/detail/a6f093b4655b7c54af9054b80f70e244",
+    "label": "孤高のアサルトガントレット",
+    "sub": "アイテム / 防具 / 腕防具 / 孤高のアサルトガントレット"
+  },
+  {
+    "id": "item/armor/detail/acece02ec66f7a508cd3a15debf1f4f2",
+    "label": "黒砕のランタン",
+    "sub": "アイテム / 防具 / ランタン / 黒砕のランタン"
+  },
+  {
+    "id": "item/armor/detail/adaabceb7f95b7399cb35d919a9bb048",
+    "label": "アッカリアホーズ",
+    "sub": "アイテム / 防具 / 脚ウェア / アッカリアホーズ"
+  },
+  {
+    "id": "item/armor/detail/b01f6ec84c2bf1ed469b15ee32712db2",
+    "label": "スカピュラーマント",
+    "sub": "アイテム / 防具 / オーバーウェア / スカピュラーマント"
+  },
+  {
+    "id": "item/armor/detail/b3782c9b18c134a7cb1ce47d722c1743",
+    "label": "貴族紳士の衣装・臙脂",
+    "sub": "アイテム / 防具 / 一式装備 / 貴族紳士の衣装・臙脂"
+  },
+  {
+    "id": "item/armor/detail/b5ae5c4614c0bd9621b0477e68c4bc26",
+    "label": "英傑のマジックフェイス",
+    "sub": "アイテム / 防具 / 頭防具 / 英傑のマジックフェイス"
+  },
+  {
+    "id": "item/armor/detail/b67985e694548434d9735614b3788957",
+    "label": "英傑のマジックブレスト",
+    "sub": "アイテム / 防具 / 胴アーマー / 英傑のマジックブレスト"
+  },
+  {
+    "id": "item/armor/detail/b6c45fc4366e2ee489ea368442808aa5",
+    "label": "孤高のスナイプグラブ",
+    "sub": "アイテム / 防具 / 腕防具 / 孤高のスナイプグラブ"
+  },
+  {
+    "id": "item/armor/detail/b775e1698415fec5c4806fef45e739a8",
+    "label": "聖印のライブリーホーズ",
+    "sub": "アイテム / 防具 / 脚ウェア / 聖印のライブリーホーズ"
+  },
+  {
+    "id": "item/armor/detail/b7b5e7ec0c0e52ddd07e2c84e2f8c58d",
+    "label": "ブリリアントジェムブレス",
+    "sub": "アイテム / 防具 / ジュエリー / ブリリアントジェムブレス"
+  },
+  {
+    "id": "item/armor/detail/b969162c80d0a5dd3b8c30e355f9e90d",
+    "label": "蛮勇のアサルトメイル",
+    "sub": "アイテム / 防具 / 胴アーマー / 蛮勇のアサルトメイル"
+  },
+  {
+    "id": "item/armor/detail/bbb064e7a5af467961f5c04c8796deef",
+    "label": "英傑のスナイプジャケット",
+    "sub": "アイテム / 防具 / 胴アーマー / 英傑のスナイプジャケット"
+  },
+  {
+    "id": "item/armor/detail/bfe6107f4a8556b671dd2523e882b623",
+    "label": "アスケルスーツ",
+    "sub": "アイテム / 防具 / 胴ウェア / アスケルスーツ"
+  },
+  {
+    "id": "item/armor/detail/c1057840293e98d0fa1ea06cc0076451",
+    "label": "黒砕の魔道足",
+    "sub": "アイテム / 防具 / 脚アーマー / 黒砕の魔道足"
+  },
+  {
+    "id": "item/armor/detail/c1adf2cc112acda8244fab2fddfeb36b",
+    "label": "蛮勇のスナイプアーム",
+    "sub": "アイテム / 防具 / 腕防具 / 蛮勇のスナイプアーム"
+  },
+  {
+    "id": "item/armor/detail/c31a54e2ab06db287fe9b2c9c7fecda9",
+    "label": "ビヤーバーンタイツ",
+    "sub": "アイテム / 防具 / 脚ウェア / ビヤーバーンタイツ"
+  },
+  {
+    "id": "item/armor/detail/c33780cea60001ce71313c11384ee58c",
+    "label": "聖印のライブリーギャンベソン",
+    "sub": "アイテム / 防具 / 胴ウェア / 聖印のライブリーギャンベソン"
+  },
+  {
+    "id": "item/armor/detail/c3c930c34ebfa8a0c62a4566bb40d2ff",
+    "label": "蛮勇のスナイプレッグス",
+    "sub": "アイテム / 防具 / 脚アーマー / 蛮勇のスナイプレッグス"
+  },
+  {
+    "id": "item/armor/detail/c71f7e3a26765e90259d66e4a7b79654",
+    "label": "孤高のマジックブレイサー",
+    "sub": "アイテム / 防具 / 腕防具 / 孤高のマジックブレイサー"
+  },
+  {
+    "id": "item/armor/detail/cf88ea9a302b019bd8479b1dfa38fbd4",
+    "label": "トレートルホーズ",
+    "sub": "アイテム / 防具 / 脚ウェア / トレートルホーズ"
+  },
+  {
+    "id": "item/armor/detail/d0e7d55379c378f8e02106be3d38ef0c",
+    "label": "英傑のアサルトアーマー",
+    "sub": "アイテム / 防具 / 胴アーマー / 英傑のアサルトアーマー"
+  },
+  {
+    "id": "item/armor/detail/d284c85826164cb7e50b8580f17041a0",
+    "label": "蛮勇のアサルトスカル",
+    "sub": "アイテム / 防具 / 頭防具 / 蛮勇のアサルトスカル"
+  },
+  {
+    "id": "item/armor/detail/d28b3c4467e3c9918f927e686d790a7a",
+    "label": "黒呪の耳飾り",
+    "sub": "アイテム / 防具 / ジュエリー / 黒呪の耳飾り"
+  },
+  {
+    "id": "item/armor/detail/d4317325aae6af851ee13557795c3a14",
+    "label": "黄金のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 黄金のクローク"
+  },
+  {
+    "id": "item/armor/detail/d4c1a26aaefa37e1b89979d55323b004",
+    "label": "黒砕の魔戦兜",
+    "sub": "アイテム / 防具 / 頭防具 / 黒砕の魔戦兜"
+  },
+  {
+    "id": "item/armor/detail/d625d76a1833fd2cd831247d7f8625bf",
+    "label": "精霊のアンダーショーツ",
+    "sub": "アイテム / 防具 / 脚ウェア / 精霊のアンダーショーツ"
+  },
+  {
+    "id": "item/armor/detail/db0ca6a758d6f7df76b6c04f50175179",
+    "label": "白翼の魔戦足",
+    "sub": "アイテム / 防具 / 脚アーマー / 白翼の魔戦足"
+  },
+  {
+    "id": "item/armor/detail/dd84d7dee4b37e5c23e691513c511478",
+    "label": "白翼の魔戦腕",
+    "sub": "アイテム / 防具 / 腕防具 / 白翼の魔戦腕"
+  },
+  {
+    "id": "item/armor/detail/ddc7433d4c7888b81e50f12431e616fd",
+    "label": "炎王の魔戦足",
+    "sub": "アイテム / 防具 / 脚アーマー / 炎王の魔戦足"
+  },
+  {
+    "id": "item/armor/detail/de20bb0a01b4828bd62ff47d7e6881e3",
+    "label": "英傑のアサルトキュイス",
+    "sub": "アイテム / 防具 / 脚アーマー / 英傑のアサルトキュイス"
+  },
+  {
+    "id": "item/armor/detail/e0d7634f85bb608a5cf4db96ebdc2587",
+    "label": "黒砕の魔戦足",
+    "sub": "アイテム / 防具 / 脚アーマー / 黒砕の魔戦足"
+  },
+  {
+    "id": "item/armor/detail/e0ef2960094fd624904d51a6110b6097",
+    "label": "バシュロールマント",
+    "sub": "アイテム / 防具 / オーバーウェア / バシュロールマント"
+  },
+  {
+    "id": "item/armor/detail/e307f1f5110eabda33d19806eec4295f",
+    "label": "蛮勇のスナイプマスク",
+    "sub": "アイテム / 防具 / 頭防具 / 蛮勇のスナイプマスク"
+  },
+  {
+    "id": "item/armor/detail/e34c650652bf7636573c13a122856b24",
+    "label": "死狩人のコープスマント",
+    "sub": "アイテム / 防具 / オーバーウェア / 死狩人のコープスマント"
+  },
+  {
+    "id": "item/armor/detail/e46ac5a4eeb5c2ca943b078183ac07c8",
+    "label": "コープスマント",
+    "sub": "アイテム / 防具 / オーバーウェア / コープスマント"
+  },
+  {
+    "id": "item/armor/detail/e4cad864100b614a24b1b07df65fd679",
+    "label": "精霊の魔戦足",
+    "sub": "アイテム / 防具 / 脚アーマー / 精霊の魔戦足"
+  },
+  {
+    "id": "item/armor/detail/e525901f58bb02c6b485d818500cb10f",
+    "label": "ルヴァンシュパンツ",
+    "sub": "アイテム / 防具 / 脚ウェア / ルヴァンシュパンツ"
+  },
+  {
+    "id": "item/armor/detail/e56d7538ed1cb8ff1944d2fe278bd782",
+    "label": "孤高のスナイプキュイス",
+    "sub": "アイテム / 防具 / 脚アーマー / 孤高のスナイプキュイス"
+  },
+  {
+    "id": "item/armor/detail/e59b0ff17d3c64adff522b19359cb3ca",
+    "label": "マンドラゴランタン【銅】",
+    "sub": "アイテム / 防具 / ランタン / マンドラゴランタン【銅】"
+  },
+  {
+    "id": "item/armor/detail/e69460e3a561082d72f3d6b3caa29391",
+    "label": "蛮勇のスナイプベスト",
+    "sub": "アイテム / 防具 / 胴アーマー / 蛮勇のスナイプベスト"
+  },
+  {
+    "id": "item/armor/detail/e710ba9565f138e44750b93b87bc536a",
+    "label": "ラハッツタイド",
+    "sub": "アイテム / 防具 / 脚ウェア / ラハッツタイド"
+  },
+  {
+    "id": "item/armor/detail/e7f66347d2f32d20ae1043479cec9407",
+    "label": "マージェラーホーズ",
+    "sub": "アイテム / 防具 / 脚ウェア / マージェラーホーズ"
+  },
+  {
+    "id": "item/armor/detail/e7fb4834dc8fe9d8faa19051a9ef420a",
+    "label": "ヴァルキリーリング",
+    "sub": "アイテム / 防具 / ジュエリー / ヴァルキリーリング"
+  },
+  {
+    "id": "item/armor/detail/e9af43504785ba794c5c6c99d842d324",
+    "label": "黄金の魔戦着",
+    "sub": "アイテム / 防具 / 胴アーマー / 黄金の魔戦着"
+  },
+  {
+    "id": "item/armor/detail/ea256b068456142c8819b21c30fafeb1",
+    "label": "孤高のアサルトアーマー",
+    "sub": "アイテム / 防具 / 胴アーマー / 孤高のアサルトアーマー"
+  },
+  {
+    "id": "item/armor/detail/ed841084eba47c3a85c124f43f9aa350",
+    "label": "黒砕の重装鎧",
+    "sub": "アイテム / 防具 / 胴アーマー / 黒砕の重装鎧"
+  },
+  {
+    "id": "item/armor/detail/f027a7711894c289303dd7de8717975a",
+    "label": "ユグドラブレス",
+    "sub": "アイテム / 防具 / ジュエリー / ユグドラブレス"
+  },
+  {
+    "id": "item/armor/detail/f0f81adcab63413c93e88cd89e66f90a",
+    "label": "白翼覚者隊の甲冑・金剛",
+    "sub": "アイテム / 防具 / 一式装備 / 白翼覚者隊の甲冑・金剛"
+  },
+  {
+    "id": "item/armor/detail/f5e88f565c7e00199ca3da0d0b85bf55",
+    "label": "白竜神殿・巫女",
+    "sub": "アイテム / 防具 / 一式装備 / 白竜神殿・巫女"
+  },
+  {
+    "id": "item/armor/detail/f682b4c5c93f5be5bc8fcff230c8d086",
+    "label": "女覚者の戦闘衣・金闘女",
+    "sub": "アイテム / 防具 / 一式装備 / 女覚者の戦闘衣・金闘女"
+  },
+  {
+    "id": "item/armor/detail/f6e2f5ffac8b0b11ee9069f1d94825df",
+    "label": "ランタン",
+    "sub": "アイテム / 防具 / ランタン / ランタン"
+  },
+  {
+    "id": "item/armor/detail/f77ee3bc5928fda22a308c76b0206d06",
+    "label": "黒砕のクローク",
+    "sub": "アイテム / 防具 / オーバーウェア / 黒砕のクローク"
+  },
+  {
+    "id": "item/armor/detail/f7f96006bc3dca0fbed6f5daaaaa9ac6",
+    "label": "蛮勇のレンジャーレッグス",
+    "sub": "アイテム / 防具 / 脚アーマー / 蛮勇のレンジャーレッグス"
+  },
+  {
+    "id": "item/armor/detail/f80879e3a689bf31cad6171783e5e4ab",
+    "label": "白翼のアンダーウェア",
+    "sub": "アイテム / 防具 / 胴ウェア / 白翼のアンダーウェア"
+  },
+  {
+    "id": "item/armor/detail/f94b0179c95307ac7767c4dbb9941860",
+    "label": "高級ランタン",
+    "sub": "アイテム / 防具 / ランタン / 高級ランタン"
+  },
+  {
+    "id": "item/armor/detail/f9548e5d85fd00e6ae7500c611cbeef1",
+    "label": "マンドラゴランタン【銀】",
+    "sub": "アイテム / 防具 / ランタン / マンドラゴランタン【銀】"
+  },
+  {
+    "id": "item/armor/detail/f9c64c1dee32a429142d105cc9e761d9",
+    "label": "蛮勇のマジックローブ",
+    "sub": "アイテム / 防具 / 胴アーマー / 蛮勇のマジックローブ"
+  },
+  {
+    "id": "item/armor/detail/fcac8eb87c99ad06eda9a7e8359a710a",
+    "label": "蛮勇のレンジャーターバン",
+    "sub": "アイテム / 防具 / 頭防具 / 蛮勇のレンジャーターバン"
+  },
+  {
+    "id": "item/armor/detail/fce5c1b88a9a064a30facb2b16960fc0",
+    "label": "白竜神殿・神官",
+    "sub": "アイテム / 防具 / 一式装備 / 白竜神殿・神官"
+  },
+  {
+    "id": "item/armor/detail/fe2c55b2ce32b45910ba4c9691384992",
+    "label": "初代王の指輪",
+    "sub": "アイテム / 防具 / ジュエリー / 初代王の指輪"
+  },
+  {
+    "id": "item/armor/head",
+    "label": "頭防具",
+    "sub": "アイテム / 防具 / 頭防具"
+  },
+  {
+    "id": "item/armor/jewelry",
+    "label": "ジュエリー",
+    "sub": "アイテム / 防具 / ジュエリー"
+  },
+  {
+    "id": "item/armor/lantern",
+    "label": "ランタン",
+    "sub": "アイテム / 防具 / ランタン"
+  },
+  {
+    "id": "item/armor/legsarmor",
+    "label": "脚アーマー",
+    "sub": "アイテム / 防具 / 脚アーマー"
+  },
+  {
+    "id": "item/armor/legsware",
+    "label": "脚ウェア",
+    "sub": "アイテム / 防具 / 脚ウェア"
+  },
+  {
+    "id": "item/armor/overware",
+    "label": "オーバーウェア",
+    "sub": "アイテム / 防具 / オーバーウェア"
+  },
+  {
+    "id": "item/material/bone",
+    "label": "骨",
+    "sub": "アイテム / 素材 / 骨"
+  },
+  {
+    "id": "item/material/cloth",
+    "label": "布",
+    "sub": "アイテム / 素材 / 布"
+  },
+  {
+    "id": "item/material/corner",
+    "label": "角",
+    "sub": "アイテム / 素材 / 角"
+  },
+  {
+    "id": "item/material/crestarmor",
+    "label": "クレスト：防具",
+    "sub": "アイテム / 素材 / クレスト：防具"
+  },
+  {
+    "id": "item/material/crestweapon",
+    "label": "クレスト：武器",
+    "sub": "アイテム / 素材 / クレスト：武器"
+  },
+  {
+    "id": "item/material/detail/00406d09cb3b441a01fbe4fd66ce61d7",
+    "label": "王室歌のグリモア",
+    "sub": "アイテム / 素材 / 王室歌のグリモア"
+  },
+  {
+    "id": "item/material/detail/01c8156dcbd78c35383aca9fad79d6b6",
+    "label": "黒水晶",
+    "sub": "アイテム / 素材 / 黒水晶"
+  },
+  {
+    "id": "item/material/detail/032bbac511bedc11fa39f3c44716422d",
+    "label": "竜角",
+    "sub": "アイテム / 素材 / 竜角"
+  },
+  {
+    "id": "item/material/detail/035fd6454012f8f66dd1556134697fbc",
+    "label": "高粘度スライムリキッド",
+    "sub": "アイテム / 素材 / 高粘度スライムリキッド"
+  },
+  {
+    "id": "item/material/detail/03a2ff3edc10574dc5bb6e645e150ffe",
+    "label": "絶呪のクレスト・改",
+    "sub": "アイテム / 素材 / 絶呪のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/03ad9030d7a7b328747e7cbf9c45d378",
+    "label": "レリックスティール＜ウルテカ地方＞",
+    "sub": "アイテム / 素材 / レリックスティール＜ウルテカ地方＞"
+  },
+  {
+    "id": "item/material/detail/041a2d07e562e543fce3c1b3231fc5a8",
+    "label": "上質護錬石",
+    "sub": "アイテム / 素材 / 上質護錬石"
+  },
+  {
+    "id": "item/material/detail/04ffe5c19c3906b4959e70a728cfef12",
+    "label": "謎の臓器",
+    "sub": "アイテム / 素材 / 謎の臓器"
+  },
+  {
+    "id": "item/material/detail/06f4bc501c8c3f6d0dd7ea056def5035",
+    "label": "魔犬の毛皮",
+    "sub": "アイテム / 素材 / 魔犬の毛皮"
+  },
+  {
+    "id": "item/material/detail/075d47a795c05075dc18fbd842330faf",
+    "label": "破滅鳴る漆黒の竜鱗",
+    "sub": "アイテム / 素材 / 破滅鳴る漆黒の竜鱗"
+  },
+  {
+    "id": "item/material/detail/0773def3117d003e27df636b22181c47",
+    "label": "魔護のスクロール",
+    "sub": "アイテム / 素材 / 魔護のスクロール"
+  },
+  {
+    "id": "item/material/detail/07ac07ea4a8bf9cda86279a06d0632b5",
+    "label": "黒呪のディードボックス",
+    "sub": "アイテム / 素材 / 黒呪のディードボックス"
+  },
+  {
+    "id": "item/material/detail/0899262ee4e5277845d5e972729e0492",
+    "label": "強酸袋",
+    "sub": "アイテム / 素材 / 強酸袋"
+  },
+  {
+    "id": "item/material/detail/08f2f890e3c9c9e17fa9ca02c90577c9",
+    "label": "ヴォルカニックサンド",
+    "sub": "アイテム / 素材 / ヴォルカニックサンド"
+  },
+  {
+    "id": "item/material/detail/09eebeef15f29644264d6fcf18b905cb",
+    "label": "ハーピーの風切り羽根",
+    "sub": "アイテム / 素材 / ハーピーの風切り羽根"
+  },
+  {
+    "id": "item/material/detail/09f203fe4a87c09e9853732d6dae4161",
+    "label": "紡ぎ糸",
+    "sub": "アイテム / 素材 / 紡ぎ糸"
+  },
+  {
+    "id": "item/material/detail/0a05c5b4d530f9b7f88ff6c561d47fc4",
+    "label": "燃え滾るマグマ塊",
+    "sub": "アイテム / 素材 / 燃え滾るマグマ塊"
+  },
+  {
+    "id": "item/material/detail/0a59146f91c4adb8bbd8c7e8743cb6be",
+    "label": "耐撃強化布",
+    "sub": "アイテム / 素材 / 耐撃強化布"
+  },
+  {
+    "id": "item/material/detail/0ab6f11d9203b883cbe11395119523b3",
+    "label": "プランクトン液",
+    "sub": "アイテム / 素材 / プランクトン液"
+  },
+  {
+    "id": "item/material/detail/0b3392acee6a658737f4605d36f5568b",
+    "label": "超防闇霧のクレスト・改",
+    "sub": "アイテム / 素材 / 超防闇霧のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/0bbb64948ba34b509da2905ee7369fbc",
+    "label": "祝福された聖布",
+    "sub": "アイテム / 素材 / 祝福された聖布"
+  },
+  {
+    "id": "item/material/detail/0bccb9573fa2ab76f6ea3818d7f255df",
+    "label": "ノーザンオレガノ",
+    "sub": "アイテム / 素材 / ノーザンオレガノ"
+  },
+  {
+    "id": "item/material/detail/0befe7a14c382acbd29d340646e01164",
+    "label": "一級品シャイニーシルク",
+    "sub": "アイテム / 素材 / 一級品シャイニーシルク"
+  },
+  {
+    "id": "item/material/detail/0bff542d3c4fe2c6ad363ab236a1019f",
+    "label": "黄染めの色液",
+    "sub": "アイテム / 素材 / 黄染めの色液"
+  },
+  {
+    "id": "item/material/detail/0c8a726d4f9f8d8634b2f3c773c46b74",
+    "label": "亡者の削れた爪",
+    "sub": "アイテム / 素材 / 亡者の削れた爪"
+  },
+  {
+    "id": "item/material/detail/0c9a7c8e77a5475881a308366bc31b3e",
+    "label": "エイプの毛",
+    "sub": "アイテム / 素材 / エイプの毛"
+  },
+  {
+    "id": "item/material/detail/0cda53d1ad22019f1365bcaa62b99882",
+    "label": "水彫りの未鑑定装具【将】",
+    "sub": "アイテム / 素材 / 水彫りの未鑑定装具【将】"
+  },
+  {
+    "id": "item/material/detail/0d25e88f84ce49b2b0475c69fc616dc1",
+    "label": "アルケマイト",
+    "sub": "アイテム / 素材 / アルケマイト"
+  },
+  {
+    "id": "item/material/detail/0d9c29921259d24c7dce34ccee4c9b96",
+    "label": "あたたかい泥湯",
+    "sub": "アイテム / 素材 / あたたかい泥湯"
+  },
+  {
+    "id": "item/material/detail/0da2b8ee371a4a9a4d8a3176d797e36d",
+    "label": "魔狼のすじ肉",
+    "sub": "アイテム / 素材 / 魔狼のすじ肉"
+  },
+  {
+    "id": "item/material/detail/0dc7156d9138ea1a32adfd9f916bd0ad",
+    "label": "ガーネット",
+    "sub": "アイテム / 素材 / ガーネット"
+  },
+  {
+    "id": "item/material/detail/0e6378efc41d698e039a5064483eb1cb",
+    "label": "侵食封じの特質錬石",
+    "sub": "アイテム / 素材 / 侵食封じの特質錬石"
+  },
+  {
+    "id": "item/material/detail/10337491a0ef9abc9025866ccf9148bb",
+    "label": "呪力を帯びた枯草",
+    "sub": "アイテム / 素材 / 呪力を帯びた枯草"
+  },
+  {
+    "id": "item/material/detail/104af76b5ecccd0938c8f99da570bbaf",
+    "label": "粗砂",
+    "sub": "アイテム / 素材 / 粗砂"
+  },
+  {
+    "id": "item/material/detail/10c30abcc98c32fb2df4fbc081a27afe",
+    "label": "白輝砂",
+    "sub": "アイテム / 素材 / 白輝砂"
+  },
+  {
+    "id": "item/material/detail/11655c806cd62622f0c13689d574a6f1",
+    "label": "ゴアマンティコアの白髭",
+    "sub": "アイテム / 素材 / ゴアマンティコアの白髭"
+  },
+  {
+    "id": "item/material/detail/11927dc2ee1398eaf45b14c3c00df4ae",
+    "label": "ブルーカラント",
+    "sub": "アイテム / 素材 / ブルーカラント"
+  },
+  {
+    "id": "item/material/detail/11f19c2f537c1b5f33d3ed50469bdecb",
+    "label": "呪刻の骨片",
+    "sub": "アイテム / 素材 / 呪刻の骨片"
+  },
+  {
+    "id": "item/material/detail/1210d4e9ae8d6ccc9eb25357f97b251f",
+    "label": "コカトリスの烏羽根",
+    "sub": "アイテム / 素材 / コカトリスの烏羽根"
+  },
+  {
+    "id": "item/material/detail/12a28f580850b530f68f42eadc85d7ad",
+    "label": "王家紋章のメダル＜メガドシス地方＞",
+    "sub": "アイテム / 素材 / 王家紋章のメダル＜メガドシス地方＞"
+  },
+  {
+    "id": "item/material/detail/14e890349ed1eb87d5e169b53d4b3b39",
+    "label": "勝機の特質錬石",
+    "sub": "アイテム / 素材 / 勝機の特質錬石"
+  },
+  {
+    "id": "item/material/detail/15511946bab4e7585291cdc2086d88b3",
+    "label": "クリスタルガラス",
+    "sub": "アイテム / 素材 / クリスタルガラス"
+  },
+  {
+    "id": "item/material/detail/1574c5c84dbd504d2f177ca0b35b2b46",
+    "label": "フェルヤナカンミタケ",
+    "sub": "アイテム / 素材 / フェルヤナカンミタケ"
+  },
+  {
+    "id": "item/material/detail/15a04ef6027702467dc76e302b0d821b",
+    "label": "魔晶石",
+    "sub": "アイテム / 素材 / 魔晶石"
+  },
+  {
+    "id": "item/material/detail/163d83da72bdbb8eeb153464a1c1ad5d",
+    "label": "スフィンクスの瑠璃羽根",
+    "sub": "アイテム / 素材 / スフィンクスの瑠璃羽根"
+  },
+  {
+    "id": "item/material/detail/1642474d7cf2c7601f7b6fb241ec3fe4",
+    "label": "巨大な眼球",
+    "sub": "アイテム / 素材 / 巨大な眼球"
+  },
+  {
+    "id": "item/material/detail/1663a1fb88f2f0d88186331da15b39ac",
+    "label": "巨人の臼歯",
+    "sub": "アイテム / 素材 / 巨人の臼歯"
+  },
+  {
+    "id": "item/material/detail/174fc18530bf14952b0a51a32108953e",
+    "label": "トパーズ",
+    "sub": "アイテム / 素材 / トパーズ"
+  },
+  {
+    "id": "item/material/detail/1797ada7ef171dd3832ec071f26e0409",
+    "label": "錬金封じの特質錬石",
+    "sub": "アイテム / 素材 / 錬金封じの特質錬石"
+  },
+  {
+    "id": "item/material/detail/17e004f600c05110f08a253960810c7c",
+    "label": "幻惑のスクロール",
+    "sub": "アイテム / 素材 / 幻惑のスクロール"
+  },
+  {
+    "id": "item/material/detail/18a3900385fcf149e9e08a6f8789b35e",
+    "label": "石呪の大粒涙",
+    "sub": "アイテム / 素材 / 石呪の大粒涙"
+  },
+  {
+    "id": "item/material/detail/1948a19dfb7d0d49ff19c6bd019381b5",
+    "label": "濁った竜牙",
+    "sub": "アイテム / 素材 / 濁った竜牙"
+  },
+  {
+    "id": "item/material/detail/19eaad43c76e010367b5c1dbad491af7",
+    "label": "大型獣の頭骨",
+    "sub": "アイテム / 素材 / 大型獣の頭骨"
+  },
+  {
+    "id": "item/material/detail/1a52fd1ca8bef584b43771d2244eb76a",
+    "label": "ほむら石",
+    "sub": "アイテム / 素材 / ほむら石"
+  },
+  {
+    "id": "item/material/detail/1b0966568eacde5d947b343a75ffc6af",
+    "label": "聖加護のクレスト・改",
+    "sub": "アイテム / 素材 / 聖加護のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/1b65ed2370b9d620bd210c296831c82c",
+    "label": "複合器官",
+    "sub": "アイテム / 素材 / 複合器官"
+  },
+  {
+    "id": "item/material/detail/1c4dee358158fb9bf717b6c912dfd173",
+    "label": "赤鉄砂",
+    "sub": "アイテム / 素材 / 赤鉄砂"
+  },
+  {
+    "id": "item/material/detail/1d498a334d310a8a47aea634db36fa6e",
+    "label": "火炎草",
+    "sub": "アイテム / 素材 / 火炎草"
+  },
+  {
+    "id": "item/material/detail/1da3de0af433c147b898763f4e592e8d",
+    "label": "ナイトメアの声帯",
+    "sub": "アイテム / 素材 / ナイトメアの声帯"
+  },
+  {
+    "id": "item/material/detail/1decf2103acc9bff40b806a349e1bf78",
+    "label": "獣寄せの肉塊",
+    "sub": "アイテム / 素材 / 獣寄せの肉塊"
+  },
+  {
+    "id": "item/material/detail/1df5f4556193b3013c172c3aa5cbc42e",
+    "label": "ハードレザークロス",
+    "sub": "アイテム / 素材 / ハードレザークロス"
+  },
+  {
+    "id": "item/material/detail/1e301ce718d8a23fd5b925f72388612e",
+    "label": "ドラゴンレザー",
+    "sub": "アイテム / 素材 / ドラゴンレザー"
+  },
+  {
+    "id": "item/material/detail/1eb615b3fd817e30601b7547273f0ff8",
+    "label": "万物融解液",
+    "sub": "アイテム / 素材 / 万物融解液"
+  },
+  {
+    "id": "item/material/detail/1ee3e17a7898911a3e43d099c302eee0",
+    "label": "異質な金羽根",
+    "sub": "アイテム / 素材 / 異質な金羽根"
+  },
+  {
+    "id": "item/material/detail/1f04ebf30133fe23140e1c0448b31442",
+    "label": "霊竜の牙",
+    "sub": "アイテム / 素材 / 霊竜の牙"
+  },
+  {
+    "id": "item/material/detail/1fe04795b3e1e4146ff97c97a8583b7f",
+    "label": "閃きの果実【集中】",
+    "sub": "アイテム / 素材 / 閃きの果実【集中】"
+  },
+  {
+    "id": "item/material/detail/200efc33ae3835d71b33ed1defb69807",
+    "label": "火結晶",
+    "sub": "アイテム / 素材 / 火結晶"
+  },
+  {
+    "id": "item/material/detail/20165a7b3c795ae08efa2ba0dbaac0d4",
+    "label": "異界の雫",
+    "sub": "アイテム / 素材 / 異界の雫"
+  },
+  {
+    "id": "item/material/detail/2053b52d1f737ca916166491e5469852",
+    "label": "ヤミイロタケ",
+    "sub": "アイテム / 素材 / ヤミイロタケ"
+  },
+  {
+    "id": "item/material/detail/22564b658398da9b2a22f29f9d8ef638",
+    "label": "エメラルド",
+    "sub": "アイテム / 素材 / エメラルド"
+  },
+  {
+    "id": "item/material/detail/2289eccc81b935d8634021f8f8c56379",
+    "label": "魔女のグリモア",
+    "sub": "アイテム / 素材 / 魔女のグリモア"
+  },
+  {
+    "id": "item/material/detail/22ae7142087129f5e277d23345932977",
+    "label": "堕落の禁角",
+    "sub": "アイテム / 素材 / 堕落の禁角"
+  },
+  {
+    "id": "item/material/detail/22fe05dd4179a2b67f6e32e0384c2cbc",
+    "label": "海妖鳥の鳴管",
+    "sub": "アイテム / 素材 / 海妖鳥の鳴管"
+  },
+  {
+    "id": "item/material/detail/232aacfe8dccd6794811338439f670cb",
+    "label": "氷加護のクレスト・改",
+    "sub": "アイテム / 素材 / 氷加護のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/23a4a738300d11cf4526af5c5214a93c",
+    "label": "高純度魔鉱メダル",
+    "sub": "アイテム / 素材 / 高純度魔鉱メダル"
+  },
+  {
+    "id": "item/material/detail/256d252314e71391a42f70a44f2ac786",
+    "label": "巨大な硬骨",
+    "sub": "アイテム / 素材 / 巨大な硬骨"
+  },
+  {
+    "id": "item/material/detail/261f116a4896e83df15fdb6819a5f6fa",
+    "label": "翔彫りの未鑑定装具【将】",
+    "sub": "アイテム / 素材 / 翔彫りの未鑑定装具【将】"
+  },
+  {
+    "id": "item/material/detail/26899a1d0649a241d958c6e951c29f64",
+    "label": "災厄を招く黒爪",
+    "sub": "アイテム / 素材 / 災厄を招く黒爪"
+  },
+  {
+    "id": "item/material/detail/26980cc181de7edab4cfea9f1649b019",
+    "label": "凝灰石",
+    "sub": "アイテム / 素材 / 凝灰石"
+  },
+  {
+    "id": "item/material/detail/26fb63ab7346ea67095033994dbaa6ba",
+    "label": "守護のスクロール",
+    "sub": "アイテム / 素材 / 守護のスクロール"
+  },
+  {
+    "id": "item/material/detail/2738ac4a28eebc521ec89c14210ffb6e",
+    "label": "屍食鬼の角",
+    "sub": "アイテム / 素材 / 屍食鬼の角"
+  },
+  {
+    "id": "item/material/detail/275aeece399cb8b38f7f4641cc427128",
+    "label": "霊竜の爪",
+    "sub": "アイテム / 素材 / 霊竜の爪"
+  },
+  {
+    "id": "item/material/detail/294419de26c5f4bfc5047ffabf3ed0d2",
+    "label": "魔道力のスクロール",
+    "sub": "アイテム / 素材 / 魔道力のスクロール"
+  },
+  {
+    "id": "item/material/detail/294d60fe3181f243f7e6a4e6cfe9d1a7",
+    "label": "マンドラゴラの葉っぱ",
+    "sub": "アイテム / 素材 / マンドラゴラの葉っぱ"
+  },
+  {
+    "id": "item/material/detail/2962a1d41f498755ef7b8316a98dfe54",
+    "label": "雪彫りの未鑑定装具【皇】",
+    "sub": "アイテム / 素材 / 雪彫りの未鑑定装具【皇】"
+  },
+  {
+    "id": "item/material/detail/29c82440acaaf76f45263536f8135383",
+    "label": "魔獣の爪",
+    "sub": "アイテム / 素材 / 魔獣の爪"
+  },
+  {
+    "id": "item/material/detail/2a56d7462baed4e3d547ebd03e03698a",
+    "label": "奈落の印",
+    "sub": "アイテム / 素材 / 奈落の印"
+  },
+  {
+    "id": "item/material/detail/2b748bcf379a054215496b628b0e96f8",
+    "label": "亡者エキス",
+    "sub": "アイテム / 素材 / 亡者エキス"
+  },
+  {
+    "id": "item/material/detail/2bd4a8a2885fdb6faef8b252e29ffe53",
+    "label": "古戦士の骨",
+    "sub": "アイテム / 素材 / 古戦士の骨"
+  },
+  {
+    "id": "item/material/detail/2d94667c89cfe74b86bf2380b11421e1",
+    "label": "狂巨人の尺骨",
+    "sub": "アイテム / 素材 / 狂巨人の尺骨"
+  },
+  {
+    "id": "item/material/detail/2df653765dfb484afc853499b35a4024",
+    "label": "粗紐",
+    "sub": "アイテム / 素材 / 粗紐"
+  },
+  {
+    "id": "item/material/detail/2df65e8a9abe67082ce05300f6aa86aa",
+    "label": "結界布",
+    "sub": "アイテム / 素材 / 結界布"
+  },
+  {
+    "id": "item/material/detail/2ea162a36843e89cfc3591be250ef5ab",
+    "label": "コカトリスの魔石",
+    "sub": "アイテム / 素材 / コカトリスの魔石"
+  },
+  {
+    "id": "item/material/detail/30bd516403a186ac6f59fec1636bae5a",
+    "label": "高地の赤玉土",
+    "sub": "アイテム / 素材 / 高地の赤玉土"
+  },
+  {
+    "id": "item/material/detail/30dafde9c2c9a579db5661bb34404e4b",
+    "label": "ヴォルカニックガラス",
+    "sub": "アイテム / 素材 / ヴォルカニックガラス"
+  },
+  {
+    "id": "item/material/detail/318b00e80a8ea4a83bfaa1e3a390bb2e",
+    "label": "侵食された巨大眼球",
+    "sub": "アイテム / 素材 / 侵食された巨大眼球"
+  },
+  {
+    "id": "item/material/detail/32878c10c97a361f77dc63e41716707b",
+    "label": "レスタニアマーブル",
+    "sub": "アイテム / 素材 / レスタニアマーブル"
+  },
+  {
+    "id": "item/material/detail/32cd49bee1d6885e3bf66573567f592e",
+    "label": "メルガンクロス",
+    "sub": "アイテム / 素材 / メルガンクロス"
+  },
+  {
+    "id": "item/material/detail/334b2c514b29886e042a7db2d348e043",
+    "label": "巨人のイボ角",
+    "sub": "アイテム / 素材 / 巨人のイボ角"
+  },
+  {
+    "id": "item/material/detail/33f56900165d18e323d092a4d3a07513",
+    "label": "瑠璃色の竜鱗",
+    "sub": "アイテム / 素材 / 瑠璃色の竜鱗"
+  },
+  {
+    "id": "item/material/detail/33fbbc4adf64a9cd1a09e314e09febf2",
+    "label": "目玉石",
+    "sub": "アイテム / 素材 / 目玉石"
+  },
+  {
+    "id": "item/material/detail/34d645f23960622b8f5cd45a0888e8a8",
+    "label": "水彫りの未鑑定装具【兵】",
+    "sub": "アイテム / 素材 / 水彫りの未鑑定装具【兵】"
+  },
+  {
+    "id": "item/material/detail/350c88f1146eab1fc25ed03f9cad0719",
+    "label": "呻き囁くドクロ",
+    "sub": "アイテム / 素材 / 呻き囁くドクロ"
+  },
+  {
+    "id": "item/material/detail/351a29d37f591dd85c2eca3392d0e66e",
+    "label": "自然木炭",
+    "sub": "アイテム / 素材 / 自然木炭"
+  },
+  {
+    "id": "item/material/detail/3582a3e245eab7ae606fdfa2cd83412c",
+    "label": "不吉の黒布",
+    "sub": "アイテム / 素材 / 不吉の黒布"
+  },
+  {
+    "id": "item/material/detail/36019cda1837433bc394b52801b3a783",
+    "label": "キンガライト",
+    "sub": "アイテム / 素材 / キンガライト"
+  },
+  {
+    "id": "item/material/detail/36061297362de49d530023d00f796af1",
+    "label": "咆える炎塊",
+    "sub": "アイテム / 素材 / 咆える炎塊"
+  },
+  {
+    "id": "item/material/detail/361c60ff057616fa92ba6fe794b869f3",
+    "label": "スピリットクリスタル",
+    "sub": "アイテム / 素材 / スピリットクリスタル"
+  },
+  {
+    "id": "item/material/detail/371214601191cb0ae0be08e23d3c1502",
+    "label": "影まといの爪",
+    "sub": "アイテム / 素材 / 影まといの爪"
+  },
+  {
+    "id": "item/material/detail/37386f40826b5657c7c01e4f266d709c",
+    "label": "王家紋章のメダル＜ウルテカ地方＞",
+    "sub": "アイテム / 素材 / 王家紋章のメダル＜ウルテカ地方＞"
+  },
+  {
+    "id": "item/material/detail/37b0be8a514fda316e5d3b9c4dbed11d",
+    "label": "賢臣の魂",
+    "sub": "アイテム / 素材 / 賢臣の魂"
+  },
+  {
+    "id": "item/material/detail/38d1b60458e3a4c991776a6016521101",
+    "label": "パールマッシュルーム",
+    "sub": "アイテム / 素材 / パールマッシュルーム"
+  },
+  {
+    "id": "item/material/detail/39385d5273ec31918eea82133ac58ec6",
+    "label": "桃染めの色液",
+    "sub": "アイテム / 素材 / 桃染めの色液"
+  },
+  {
+    "id": "item/material/detail/3951e021d9992829ea5a7d699875f153",
+    "label": "樹人の炭枝",
+    "sub": "アイテム / 素材 / 樹人の炭枝"
+  },
+  {
+    "id": "item/material/detail/3ae1f3cd7177e4d27045d4387c756329",
+    "label": "拝竜院の聖布",
+    "sub": "アイテム / 素材 / 拝竜院の聖布"
+  },
+  {
+    "id": "item/material/detail/3bd5d85689ff88853a0ee711bee6f470",
+    "label": "護獣の緑毛",
+    "sub": "アイテム / 素材 / 護獣の緑毛"
+  },
+  {
+    "id": "item/material/detail/3cf60023aa3c4468184116c087b7ec52",
+    "label": "プラチナムブラッド",
+    "sub": "アイテム / 素材 / プラチナムブラッド"
+  },
+  {
+    "id": "item/material/detail/3d53b357d45540cea1e6eb135d8690d3",
+    "label": "竜牙",
+    "sub": "アイテム / 素材 / 竜牙"
+  },
+  {
+    "id": "item/material/detail/3ea0f14bde2f0cfeeda5d4ae136cd31e",
+    "label": "マモノノコシカケ",
+    "sub": "アイテム / 素材 / マモノノコシカケ"
+  },
+  {
+    "id": "item/material/detail/3feb28d2d649c8ba16a3fad4fadcb696",
+    "label": "煌めく黄金羽根",
+    "sub": "アイテム / 素材 / 煌めく黄金羽根"
+  },
+  {
+    "id": "item/material/detail/4042a71bc0b17f1d404bfb608da532b6",
+    "label": "雪彫りの未鑑定装具【王】",
+    "sub": "アイテム / 素材 / 雪彫りの未鑑定装具【王】"
+  },
+  {
+    "id": "item/material/detail/40752a592f80a4ffae612048b5f31c84",
+    "label": "軟体消しの特質錬石",
+    "sub": "アイテム / 素材 / 軟体消しの特質錬石"
+  },
+  {
+    "id": "item/material/detail/4176d8a36d991c11e345bbc1f43dc1c0",
+    "label": "不吉な死肉",
+    "sub": "アイテム / 素材 / 不吉な死肉"
+  },
+  {
+    "id": "item/material/detail/4190f5d07b27cdfed0be6df64b671d56",
+    "label": "メメントファイバー＜ウルテカ地方＞",
+    "sub": "アイテム / 素材 / メメントファイバー＜ウルテカ地方＞"
+  },
+  {
+    "id": "item/material/detail/4219bcf5af44dfbbdb862ebdf8c4487d",
+    "label": "閃きの果実【蘇生】",
+    "sub": "アイテム / 素材 / 閃きの果実【蘇生】"
+  },
+  {
+    "id": "item/material/detail/42d4ea086ac19b873d728c8759ba788f",
+    "label": "ミスリル鉱",
+    "sub": "アイテム / 素材 / ミスリル鉱"
+  },
+  {
+    "id": "item/material/detail/45727c098c6129217a98a052f01f3917",
+    "label": "灰花岩",
+    "sub": "アイテム / 素材 / 灰花岩"
+  },
+  {
+    "id": "item/material/detail/45984935c93841dd630bbd74e594bf17",
+    "label": "銀色の剛毛",
+    "sub": "アイテム / 素材 / 銀色の剛毛"
+  },
+  {
+    "id": "item/material/detail/45d4716a821ffd93b04b0760f97f0a14",
+    "label": "絶金のクレスト・改",
+    "sub": "アイテム / 素材 / 絶金のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/46635848869d8a09a7eabfc365a57aee",
+    "label": "魔力を帯びた骨",
+    "sub": "アイテム / 素材 / 魔力を帯びた骨"
+  },
+  {
+    "id": "item/material/detail/46826901939cd93f6d16d62cf78148ca",
+    "label": "讃美のスクロール",
+    "sub": "アイテム / 素材 / 讃美のスクロール"
+  },
+  {
+    "id": "item/material/detail/470c74d299bda96ec4884faff33cbd96",
+    "label": "雪彫りの未鑑定装具【将】",
+    "sub": "アイテム / 素材 / 雪彫りの未鑑定装具【将】"
+  },
+  {
+    "id": "item/material/detail/47b4c142b195ea2934cbb226eee218eb",
+    "label": "癒しの雫",
+    "sub": "アイテム / 素材 / 癒しの雫"
+  },
+  {
+    "id": "item/material/detail/47c674f49bf9e63b6e14a61b131bf92c",
+    "label": "珪化木",
+    "sub": "アイテム / 素材 / 珪化木"
+  },
+  {
+    "id": "item/material/detail/47e398f8bcbe67e2a363180f365b09c9",
+    "label": "雷感電のクレスト【雷防低下】・改",
+    "sub": "アイテム / 素材 / 雷感電のクレスト【雷防低下】・改"
+  },
+  {
+    "id": "item/material/detail/48375565fab3d768ce1da5db62163183",
+    "label": "ザンドラタリス",
+    "sub": "アイテム / 素材 / ザンドラタリス"
+  },
+  {
+    "id": "item/material/detail/483eaaa6c1cc29bfe165c47d3bca675a",
+    "label": "石晶化のクレスト・改",
+    "sub": "アイテム / 素材 / 石晶化のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/4877f7b251e7a64bc11be37f0c5eb873",
+    "label": "超魔防激減のクレスト・改",
+    "sub": "アイテム / 素材 / 超魔防激減のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/48b9b0be4e78ae66e9cbb80023404f6d",
+    "label": "良質攻錬石",
+    "sub": "アイテム / 素材 / 良質攻錬石"
+  },
+  {
+    "id": "item/material/detail/491ea34b8ff8ea30cdbc1e8e155f3e22",
+    "label": "マンドラゴラの小枝",
+    "sub": "アイテム / 素材 / マンドラゴラの小枝"
+  },
+  {
+    "id": "item/material/detail/49df5790e92e35d0b2d4dc2fd0a278a9",
+    "label": "大鬼の生縞皮",
+    "sub": "アイテム / 素材 / 大鬼の生縞皮"
+  },
+  {
+    "id": "item/material/detail/4a9e5d98645b1a0274793349526f8593",
+    "label": "闇加護のクレスト・改",
+    "sub": "アイテム / 素材 / 闇加護のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/4c06884a4375aa21117269bbcb6bbfde",
+    "label": "特級香木",
+    "sub": "アイテム / 素材 / 特級香木"
+  },
+  {
+    "id": "item/material/detail/4c4982551ea8401c944fd884fd4164ad",
+    "label": "双耐のクレスト【魔攻・魔防】・改",
+    "sub": "アイテム / 素材 / 双耐のクレスト【魔攻・魔防】・改"
+  },
+  {
+    "id": "item/material/detail/4cc683ed21fba172092718f58a73dc02",
+    "label": "ふかふかの土",
+    "sub": "アイテム / 素材 / ふかふかの土"
+  },
+  {
+    "id": "item/material/detail/4cd9cc9724406d68eb65cbb7e895d884",
+    "label": "鬼の秘蔵酒",
+    "sub": "アイテム / 素材 / 鬼の秘蔵酒"
+  },
+  {
+    "id": "item/material/detail/4d64dff7284a1af9b4a38ecd0728acb8",
+    "label": "トロールの毒苔",
+    "sub": "アイテム / 素材 / トロールの毒苔"
+  },
+  {
+    "id": "item/material/detail/4d8d1c71a2f2979893915ed73767b26d",
+    "label": "絶気のクレスト・改",
+    "sub": "アイテム / 素材 / 絶気のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/4dcca8e0e84a730e9d74d7703f6f8241",
+    "label": "コロッサスの角",
+    "sub": "アイテム / 素材 / コロッサスの角"
+  },
+  {
+    "id": "item/material/detail/4e207246757ab89c0fdb983bd40fe0fb",
+    "label": "赤染めの色液",
+    "sub": "アイテム / 素材 / 赤染めの色液"
+  },
+  {
+    "id": "item/material/detail/4e5b643cb25e81ab5fde39b62006e9be",
+    "label": "風縒り糸",
+    "sub": "アイテム / 素材 / 風縒り糸"
+  },
+  {
+    "id": "item/material/detail/4f904cf731d80e1dd9d7625ee16200bb",
+    "label": "亜人斬りの特質錬石",
+    "sub": "アイテム / 素材 / 亜人斬りの特質錬石"
+  },
+  {
+    "id": "item/material/detail/5017771f52391aaf54c159738c2d0d31",
+    "label": "聖印のスクロール",
+    "sub": "アイテム / 素材 / 聖印のスクロール"
+  },
+  {
+    "id": "item/material/detail/516aa2ce7c2dbdfbc899c288dc6eb852",
+    "label": "発泡水",
+    "sub": "アイテム / 素材 / 発泡水"
+  },
+  {
+    "id": "item/material/detail/540341fd21a3e12c0b89aef425309999",
+    "label": "虹染めの曲爪",
+    "sub": "アイテム / 素材 / 虹染めの曲爪"
+  },
+  {
+    "id": "item/material/detail/54125d0a2e79119b9a5d38831bdbea25",
+    "label": "古びたレンガ材",
+    "sub": "アイテム / 素材 / 古びたレンガ材"
+  },
+  {
+    "id": "item/material/detail/541e3dd0638f5d8150c2ad633a3241a8",
+    "label": "迷わせ小枝",
+    "sub": "アイテム / 素材 / 迷わせ小枝"
+  },
+  {
+    "id": "item/material/detail/54dc806d0b5aff84ad905494ddd2b1cd",
+    "label": "絶倒のクレスト・改",
+    "sub": "アイテム / 素材 / 絶倒のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/55c9178cba4ab1773ca297161ae8505b",
+    "label": "コカトリスの毒腺",
+    "sub": "アイテム / 素材 / コカトリスの毒腺"
+  },
+  {
+    "id": "item/material/detail/55e3ef6bc95f775a7d58ec29d1d11cf4",
+    "label": "グリフィンスピネル",
+    "sub": "アイテム / 素材 / グリフィンスピネル"
+  },
+  {
+    "id": "item/material/detail/55f05298f506ebbbd6191c0514cea756",
+    "label": "絹砂",
+    "sub": "アイテム / 素材 / 絹砂"
+  },
+  {
+    "id": "item/material/detail/57637fe235d65ddfa4bff1466f425a6d",
+    "label": "超物防激減のクレスト・改",
+    "sub": "アイテム / 素材 / 超物防激減のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/58501680c4ccfb6f4310202ba22a4e7b",
+    "label": "霊鉄石の破片",
+    "sub": "アイテム / 素材 / 霊鉄石の破片"
+  },
+  {
+    "id": "item/material/detail/5893b517bde5989f2f6c0123e15da99c",
+    "label": "魔加護のスクロール",
+    "sub": "アイテム / 素材 / 魔加護のスクロール"
+  },
+  {
+    "id": "item/material/detail/58b3a17af997eadae16d26a51ecc0dd1",
+    "label": "狂乱の呪符",
+    "sub": "アイテム / 素材 / 狂乱の呪符"
+  },
+  {
+    "id": "item/material/detail/599e0146c44a0db68d72a4869de5024f",
+    "label": "ラスニテ産ハードウッド",
+    "sub": "アイテム / 素材 / ラスニテ産ハードウッド"
+  },
+  {
+    "id": "item/material/detail/5a8a1fb2bd1a7ec741f13ae8ec2d7412",
+    "label": "ブラックウッド",
+    "sub": "アイテム / 素材 / ブラックウッド"
+  },
+  {
+    "id": "item/material/detail/5b2f223dd1027eb39adc546d98ad85b9",
+    "label": "胞子まみれの変色羽",
+    "sub": "アイテム / 素材 / 胞子まみれの変色羽"
+  },
+  {
+    "id": "item/material/detail/5b89d24331f9b2a1fad7675d37d0c013",
+    "label": "閃きの果実【癒活】",
+    "sub": "アイテム / 素材 / 閃きの果実【癒活】"
+  },
+  {
+    "id": "item/material/detail/5c104759ab3840b62afe3acb5ce714b4",
+    "label": "クモ糸",
+    "sub": "アイテム / 素材 / クモ糸"
+  },
+  {
+    "id": "item/material/detail/5cbc6c4df827855ec3ecbcf4d8828b33",
+    "label": "賢者の史書片",
+    "sub": "アイテム / 素材 / 賢者の史書片"
+  },
+  {
+    "id": "item/material/detail/5cef00faf21833b119fa493723221e52",
+    "label": "古代種麦穂",
+    "sub": "アイテム / 素材 / 古代種麦穂"
+  },
+  {
+    "id": "item/material/detail/5d57796e73f6cc6e50ec01f05e76e4b8",
+    "label": "ガラキノコ",
+    "sub": "アイテム / 素材 / ガラキノコ"
+  },
+  {
+    "id": "item/material/detail/5e47e53047ea6737e4fe0dab42144d03",
+    "label": "ヒノコタケ",
+    "sub": "アイテム / 素材 / ヒノコタケ"
+  },
+  {
+    "id": "item/material/detail/5ef1c08bd7398ced2ad79cd70903012f",
+    "label": "魔泥砂",
+    "sub": "アイテム / 素材 / 魔泥砂"
+  },
+  {
+    "id": "item/material/detail/5fa8f601470f79cee79ed39bd244a469",
+    "label": "ヘンルーダ",
+    "sub": "アイテム / 素材 / ヘンルーダ"
+  },
+  {
+    "id": "item/material/detail/60f3e832a59dd8adac4233b0d4fa171a",
+    "label": "炎熱のトカゲ皮",
+    "sub": "アイテム / 素材 / 炎熱のトカゲ皮"
+  },
+  {
+    "id": "item/material/detail/622ffe6f19fdbce4aa8cefb736c85a5c",
+    "label": "腐朽木",
+    "sub": "アイテム / 素材 / 腐朽木"
+  },
+  {
+    "id": "item/material/detail/626953b25ca857ce242f31a29ac51c4f",
+    "label": "古びたグリモア",
+    "sub": "アイテム / 素材 / 古びたグリモア"
+  },
+  {
+    "id": "item/material/detail/62a652a9684ca0f7bb3ea0954c7d5038",
+    "label": "スフィンクスの髪",
+    "sub": "アイテム / 素材 / スフィンクスの髪"
+  },
+  {
+    "id": "item/material/detail/62badf3d61621e9f8ae6b97f80cbfdfb",
+    "label": "ケイブシュリンプの卵",
+    "sub": "アイテム / 素材 / ケイブシュリンプの卵"
+  },
+  {
+    "id": "item/material/detail/6367a21bd86e61e0b6ffafb22d7937ba",
+    "label": "鳥の羽根",
+    "sub": "アイテム / 素材 / 鳥の羽根"
+  },
+  {
+    "id": "item/material/detail/65e9f148cad99b9aea3de65a8c9334ce",
+    "label": "閃きの果実【守護】",
+    "sub": "アイテム / 素材 / 閃きの果実【守護】"
+  },
+  {
+    "id": "item/material/detail/6603659b3226c69a9381d823511dc5d6",
+    "label": "振鳴石",
+    "sub": "アイテム / 素材 / 振鳴石"
+  },
+  {
+    "id": "item/material/detail/66192327012375690f37032a928e5d90",
+    "label": "しなやかな獣毛",
+    "sub": "アイテム / 素材 / しなやかな獣毛"
+  },
+  {
+    "id": "item/material/detail/66bc091d4f1348a83df3391508d7a138",
+    "label": "特上ガラキノコ",
+    "sub": "アイテム / 素材 / 特上ガラキノコ"
+  },
+  {
+    "id": "item/material/detail/67a50d9d7f218c52d00ff0461efe44cb",
+    "label": "油海のクレスト・改",
+    "sub": "アイテム / 素材 / 油海のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/67b1ae3b91860f2fca61c6623ee4591b",
+    "label": "封結印のクレスト・改",
+    "sub": "アイテム / 素材 / 封結印のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/694005a26c0a5ad5f85c30c5315c7803",
+    "label": "閃きの果実【重化】",
+    "sub": "アイテム / 素材 / 閃きの果実【重化】"
+  },
+  {
+    "id": "item/material/detail/6944378df58a6a5c07a11487b2b3d750",
+    "label": "ピジョンブラッド",
+    "sub": "アイテム / 素材 / ピジョンブラッド"
+  },
+  {
+    "id": "item/material/detail/69bc571bd8e9ab1fdec8d36e498b665b",
+    "label": "ローズ・メガドシス",
+    "sub": "アイテム / 素材 / ローズ・メガドシス"
+  },
+  {
+    "id": "item/material/detail/6a8cf050a2c5fdd869f588858d3c54e1",
+    "label": "猛毒のクレスト・改",
+    "sub": "アイテム / 素材 / 猛毒のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/6b4aee90f7841295a5465604a38edf19",
+    "label": "分厚い竜鱗",
+    "sub": "アイテム / 素材 / 分厚い竜鱗"
+  },
+  {
+    "id": "item/material/detail/6bcd1df69bc50bf7becd62f6bc0f4699",
+    "label": "卒倒の特質錬石",
+    "sub": "アイテム / 素材 / 卒倒の特質錬石"
+  },
+  {
+    "id": "item/material/detail/6c702edfd5c26b621952b0aca32382aa",
+    "label": "純白のタテガミ",
+    "sub": "アイテム / 素材 / 純白のタテガミ"
+  },
+  {
+    "id": "item/material/detail/6d2f3f23e80b0a6d6fd91773d1871666",
+    "label": "炎加護のクレスト・改",
+    "sub": "アイテム / 素材 / 炎加護のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/6e9b7123b27d692149f4d19c8431692c",
+    "label": "夢現のスクロール",
+    "sub": "アイテム / 素材 / 夢現のスクロール"
+  },
+  {
+    "id": "item/material/detail/6ee4edfe7f0f6cec602d72cbe80dc5be",
+    "label": "獣の骨",
+    "sub": "アイテム / 素材 / 獣の骨"
+  },
+  {
+    "id": "item/material/detail/6f0038c783a589d4855018f02914b688",
+    "label": "雷印のスクロール",
+    "sub": "アイテム / 素材 / 雷印のスクロール"
+  },
+  {
+    "id": "item/material/detail/70107faa93ff6acf6db25435811e49d9",
+    "label": "黒染めの色液",
+    "sub": "アイテム / 素材 / 黒染めの色液"
+  },
+  {
+    "id": "item/material/detail/70b9358b03ba110a658cb75d6cafd569",
+    "label": "白聖吸のクレスト【聖防低下】・改",
+    "sub": "アイテム / 素材 / 白聖吸のクレスト【聖防低下】・改"
+  },
+  {
+    "id": "item/material/detail/71c9b1df17996aee6502d66aa6cfc65c",
+    "label": "ホワイトウッド",
+    "sub": "アイテム / 素材 / ホワイトウッド"
+  },
+  {
+    "id": "item/material/detail/71c9b382f7fba2046e373c3674d1370b",
+    "label": "使者の魔角",
+    "sub": "アイテム / 素材 / 使者の魔角"
+  },
+  {
+    "id": "item/material/detail/73838e7c604f8de1068c0bf5def6cd42",
+    "label": "鋼鉄の羽根細工",
+    "sub": "アイテム / 素材 / 鋼鉄の羽根細工"
+  },
+  {
+    "id": "item/material/detail/73bbbf83e6eafccf87ec6bb377a0ceea",
+    "label": "巨人殺しの特質錬石",
+    "sub": "アイテム / 素材 / 巨人殺しの特質錬石"
+  },
+  {
+    "id": "item/material/detail/73e95924d408d3355c60cef3d6518560",
+    "label": "ボーンパール",
+    "sub": "アイテム / 素材 / ボーンパール"
+  },
+  {
+    "id": "item/material/detail/74549a7a024f119cda72314b532f7777",
+    "label": "滅びへ向かう鍵石",
+    "sub": "アイテム / 素材 / 滅びへ向かう鍵石"
+  },
+  {
+    "id": "item/material/detail/7458f869b8954cab98231cbc6b9cc419",
+    "label": "火山噴出岩",
+    "sub": "アイテム / 素材 / 火山噴出岩"
+  },
+  {
+    "id": "item/material/detail/75fff80dc48c871a4c2f66e8007a72b0",
+    "label": "巨人の一枚皮",
+    "sub": "アイテム / 素材 / 巨人の一枚皮"
+  },
+  {
+    "id": "item/material/detail/76fbfb76ae1750bda17091e6821a7b03",
+    "label": "簡易浄化結晶",
+    "sub": "アイテム / 素材 / 簡易浄化結晶"
+  },
+  {
+    "id": "item/material/detail/77722d4f40336d7f07f80d1dbbe7bcc5",
+    "label": "細糸",
+    "sub": "アイテム / 素材 / 細糸"
+  },
+  {
+    "id": "item/material/detail/77ab2f341d7838e8509b4a7844b71817",
+    "label": "神殿薬園の竜綿花",
+    "sub": "アイテム / 素材 / 神殿薬園の竜綿花"
+  },
+  {
+    "id": "item/material/detail/77bdba53fd8dbd5dfbef15ad2b9ac7fb",
+    "label": "光煌の火翼",
+    "sub": "アイテム / 素材 / 光煌の火翼"
+  },
+  {
+    "id": "item/material/detail/77d454d8d1a5ecc6d54076cee6304797",
+    "label": "鉄合糸",
+    "sub": "アイテム / 素材 / 鉄合糸"
+  },
+  {
+    "id": "item/material/detail/77de0c6d66556162cde9ccd8ae18e9ba",
+    "label": "リンドブルムフィン",
+    "sub": "アイテム / 素材 / リンドブルムフィン"
+  },
+  {
+    "id": "item/material/detail/77f41a80998962fa0642b2033966c435",
+    "label": "追憶の砂",
+    "sub": "アイテム / 素材 / 追憶の砂"
+  },
+  {
+    "id": "item/material/detail/788f0a2aacc29fd39d832ef15b4dc7de",
+    "label": "火印のスクロール",
+    "sub": "アイテム / 素材 / 火印のスクロール"
+  },
+  {
+    "id": "item/material/detail/7891776d4c3cf843f611a1165ef1bd57",
+    "label": "か細い大腿骨",
+    "sub": "アイテム / 素材 / か細い大腿骨"
+  },
+  {
+    "id": "item/material/detail/78a96a78623a35d9e53b697db4a0b347",
+    "label": "熾れる冠角",
+    "sub": "アイテム / 素材 / 熾れる冠角"
+  },
+  {
+    "id": "item/material/detail/7a6dae33e60b0a28f58c9ce9383ee6ca",
+    "label": "メメントファイバー＜メガドシス地方＞",
+    "sub": "アイテム / 素材 / メメントファイバー＜メガドシス地方＞"
+  },
+  {
+    "id": "item/material/detail/7bb6385ef06205748cd2e7cc5be08b19",
+    "label": "スタースフェーン",
+    "sub": "アイテム / 素材 / スタースフェーン"
+  },
+  {
+    "id": "item/material/detail/7c0bb4f2ad3a271b42ba569aa15ffda1",
+    "label": "雲彫りの未鑑定装具【兵】",
+    "sub": "アイテム / 素材 / 雲彫りの未鑑定装具【兵】"
+  },
+  {
+    "id": "item/material/detail/7c31dc0b57de158476584b55cdd68e5f",
+    "label": "古傷が刻まれたウロコ皮",
+    "sub": "アイテム / 素材 / 古傷が刻まれたウロコ皮"
+  },
+  {
+    "id": "item/material/detail/7c3440dde5c25fbfdd18ea3356c71c04",
+    "label": "小妖精の擬翼",
+    "sub": "アイテム / 素材 / 小妖精の擬翼"
+  },
+  {
+    "id": "item/material/detail/7d11ea0e6a50c7d0ad111ca9d50dfe7e",
+    "label": "丙種強化型戦甲",
+    "sub": "アイテム / 素材 / 丙種強化型戦甲"
+  },
+  {
+    "id": "item/material/detail/7d1244e6e200e9d8aec03c4bc4d1950e",
+    "label": "滑らかな白泥",
+    "sub": "アイテム / 素材 / 滑らかな白泥"
+  },
+  {
+    "id": "item/material/detail/7d70ac3feab239bef90950833326dea8",
+    "label": "巨人の毛髪",
+    "sub": "アイテム / 素材 / 巨人の毛髪"
+  },
+  {
+    "id": "item/material/detail/7de05b94fb9a153c742cc5fe660b47a1",
+    "label": "琥珀色の竜鱗",
+    "sub": "アイテム / 素材 / 琥珀色の竜鱗"
+  },
+  {
+    "id": "item/material/detail/80cbf136e8391adfd75de409e5853694",
+    "label": "使者の忌み尾",
+    "sub": "アイテム / 素材 / 使者の忌み尾"
+  },
+  {
+    "id": "item/material/detail/80f187e3ae387024090dd5a6f4fde5a9",
+    "label": "グリフィンの羽根",
+    "sub": "アイテム / 素材 / グリフィンの羽根"
+  },
+  {
+    "id": "item/material/detail/81800ef62ff029a0826c53f7dad821f0",
+    "label": "閃きの果実【柔化】",
+    "sub": "アイテム / 素材 / 閃きの果実【柔化】"
+  },
+  {
+    "id": "item/material/detail/8238a4df3b1c57d320ff6c9881078ed8",
+    "label": "トロールの青毒苔",
+    "sub": "アイテム / 素材 / トロールの青毒苔"
+  },
+  {
+    "id": "item/material/detail/825221028c42192ecc9540a784e34225",
+    "label": "ひび割れた黒い角",
+    "sub": "アイテム / 素材 / ひび割れた黒い角"
+  },
+  {
+    "id": "item/material/detail/853319011d7a13e2b4f2456e9ba47da3",
+    "label": "ゴブリンの角",
+    "sub": "アイテム / 素材 / ゴブリンの角"
+  },
+  {
+    "id": "item/material/detail/85c8856af0716a0cb5c531e65362d53f",
+    "label": "大きな魚眼石",
+    "sub": "アイテム / 素材 / 大きな魚眼石"
+  },
+  {
+    "id": "item/material/detail/85f167fa77b4f10e2720c86a42230f98",
+    "label": "フリッカージェム",
+    "sub": "アイテム / 素材 / フリッカージェム"
+  },
+  {
+    "id": "item/material/detail/862b63a2ec1f34e786cfe7f92ee58eca",
+    "label": "リワードメダル",
+    "sub": "アイテム / 素材 / リワードメダル"
+  },
+  {
+    "id": "item/material/detail/873c5477ecd90e3bf3759f3a250bb969",
+    "label": "双耐のクレスト【物攻・物防】・改",
+    "sub": "アイテム / 素材 / 双耐のクレスト【物攻・物防】・改"
+  },
+  {
+    "id": "item/material/detail/87942d97d5f55d8cc119d32f3f9f7eb2",
+    "label": "革紐",
+    "sub": "アイテム / 素材 / 革紐"
+  },
+  {
+    "id": "item/material/detail/8875f5819b05b43acc540a22b385d634",
+    "label": "高級マホガニー材",
+    "sub": "アイテム / 素材 / 高級マホガニー材"
+  },
+  {
+    "id": "item/material/detail/88f089d18efaf6c9ead6b00faa68a5ce",
+    "label": "雲彫りの未鑑定装具【皇】",
+    "sub": "アイテム / 素材 / 雲彫りの未鑑定装具【皇】"
+  },
+  {
+    "id": "item/material/detail/89501ebfcefa2d5461d68e78101d7823",
+    "label": "魔の水薬",
+    "sub": "アイテム / 素材 / 魔の水薬"
+  },
+  {
+    "id": "item/material/detail/8a1f5c47dc62a377ca19adba86b9bc72",
+    "label": "閃きの果実【無恐】",
+    "sub": "アイテム / 素材 / 閃きの果実【無恐】"
+  },
+  {
+    "id": "item/material/detail/8a718045109c6d7746b41ca175f92044",
+    "label": "白骨岩",
+    "sub": "アイテム / 素材 / 白骨岩"
+  },
+  {
+    "id": "item/material/detail/8ae4acf76ae251096b7c659072ac2c5b",
+    "label": "濡れ黒羽根",
+    "sub": "アイテム / 素材 / 濡れ黒羽根"
+  },
+  {
+    "id": "item/material/detail/8b4abbf4730d67f4a7feed87927d7b00",
+    "label": "滅びの鷲爪",
+    "sub": "アイテム / 素材 / 滅びの鷲爪"
+  },
+  {
+    "id": "item/material/detail/8b8f7e3d2714b1e3d2487ccf4fb814c0",
+    "label": "魔族還しの特質錬石",
+    "sub": "アイテム / 素材 / 魔族還しの特質錬石"
+  },
+  {
+    "id": "item/material/detail/8b9e1bdd4eebc4f735dd2727d0553a93",
+    "label": "紫檀材",
+    "sub": "アイテム / 素材 / 紫檀材"
+  },
+  {
+    "id": "item/material/detail/8bcdbcbe542ba04f89efca7ed1a254ed",
+    "label": "吸魂布",
+    "sub": "アイテム / 素材 / 吸魂布"
+  },
+  {
+    "id": "item/material/detail/8d8f996988ebd9eed7b3e5741eeac466",
+    "label": "暗雲秘める黒水晶",
+    "sub": "アイテム / 素材 / 暗雲秘める黒水晶"
+  },
+  {
+    "id": "item/material/detail/8e271b77076acdf9244327fd814f3230",
+    "label": "覇魔のクレスト【凍結】・改",
+    "sub": "アイテム / 素材 / 覇魔のクレスト【凍結】・改"
+  },
+  {
+    "id": "item/material/detail/8e9913421a8393eb74f58c4699c1631a",
+    "label": "絶油のクレスト・改",
+    "sub": "アイテム / 素材 / 絶油のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/8eb8065f17c36c25272251358ff38c0f",
+    "label": "レリックスティール＜メガドシス地方＞",
+    "sub": "アイテム / 素材 / レリックスティール＜メガドシス地方＞"
+  },
+  {
+    "id": "item/material/detail/9050e3c90ea8ed391061a16d62552207",
+    "label": "オーククロス",
+    "sub": "アイテム / 素材 / オーククロス"
+  },
+  {
+    "id": "item/material/detail/905c0b1afe4db20c0f6404b4b433c998",
+    "label": "魔女のベルベット",
+    "sub": "アイテム / 素材 / 魔女のベルベット"
+  },
+  {
+    "id": "item/material/detail/910bc0bff9a2d91d03122237776cbd1e",
+    "label": "千年苔",
+    "sub": "アイテム / 素材 / 千年苔"
+  },
+  {
+    "id": "item/material/detail/911ae8acaa330f44906e5ede59bd1747",
+    "label": "エントの種子",
+    "sub": "アイテム / 素材 / エントの種子"
+  },
+  {
+    "id": "item/material/detail/91e7dabb3de1910dbff349a592c40a14",
+    "label": "絶毒のクレスト・改",
+    "sub": "アイテム / 素材 / 絶毒のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/92b15ea3028b15b6d983e6157c694a6d",
+    "label": "青灰色の竜鱗",
+    "sub": "アイテム / 素材 / 青灰色の竜鱗"
+  },
+  {
+    "id": "item/material/detail/92cb6556b1aebd75b689856586642d97",
+    "label": "グレイプニル",
+    "sub": "アイテム / 素材 / グレイプニル"
+  },
+  {
+    "id": "item/material/detail/93c808774e3ec3b56da1c491d4df813e",
+    "label": "執行者の魂",
+    "sub": "アイテム / 素材 / 執行者の魂"
+  },
+  {
+    "id": "item/material/detail/93d06e32296a04d215adf4c0ac725baf",
+    "label": "鬼のなめし液",
+    "sub": "アイテム / 素材 / 鬼のなめし液"
+  },
+  {
+    "id": "item/material/detail/94ba711aae377b2996ce1069a9c78201",
+    "label": "良質加工木材",
+    "sub": "アイテム / 素材 / 良質加工木材"
+  },
+  {
+    "id": "item/material/detail/955b35de83f811b03ce4529b3dcd6e0f",
+    "label": "ツキヨタケ",
+    "sub": "アイテム / 素材 / ツキヨタケ"
+  },
+  {
+    "id": "item/material/detail/9618879378a85a98c9b50c97335a7792",
+    "label": "ニオイタケモドキ",
+    "sub": "アイテム / 素材 / ニオイタケモドキ"
+  },
+  {
+    "id": "item/material/detail/9628a6d6294e0ce08b02fa4c083bae1d",
+    "label": "絶水のクレスト・改",
+    "sub": "アイテム / 素材 / 絶水のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/96de01662e45ed4568931735f593079a",
+    "label": "骨片砂",
+    "sub": "アイテム / 素材 / 骨片砂"
+  },
+  {
+    "id": "item/material/detail/96ee04b0647b31ad6f0f699fb0a1a4c3",
+    "label": "のたうつ生き樹皮",
+    "sub": "アイテム / 素材 / のたうつ生き樹皮"
+  },
+  {
+    "id": "item/material/detail/97005aaf91cf4d9b6a2b8ab70a1f8317",
+    "label": "血なまぐさい巨大牙",
+    "sub": "アイテム / 素材 / 血なまぐさい巨大牙"
+  },
+  {
+    "id": "item/material/detail/975a6d13a78cb5afe072f8767c8f4461",
+    "label": "霊鳴泥砂",
+    "sub": "アイテム / 素材 / 霊鳴泥砂"
+  },
+  {
+    "id": "item/material/detail/977a40356a06e4eec5e4fe0042e39222",
+    "label": "ウルテカの熱水",
+    "sub": "アイテム / 素材 / ウルテカの熱水"
+  },
+  {
+    "id": "item/material/detail/97f3e09cc3d1972b58afa7fa04345575",
+    "label": "ドローミ",
+    "sub": "アイテム / 素材 / ドローミ"
+  },
+  {
+    "id": "item/material/detail/990a0dc6f8872e3540398632089ebcca",
+    "label": "古代種小麦",
+    "sub": "アイテム / 素材 / 古代種小麦"
+  },
+  {
+    "id": "item/material/detail/99161db56430533d3d815fdb16a5215c",
+    "label": "コゲシメジ",
+    "sub": "アイテム / 素材 / コゲシメジ"
+  },
+  {
+    "id": "item/material/detail/991b83cd5b944827219c90fdc8970a9c",
+    "label": "エナジーリキッド",
+    "sub": "アイテム / 素材 / エナジーリキッド"
+  },
+  {
+    "id": "item/material/detail/99282b33baa88b0c794820d60c954546",
+    "label": "ハーピーの胸肉",
+    "sub": "アイテム / 素材 / ハーピーの胸肉"
+  },
+  {
+    "id": "item/material/detail/9943a598c33ebf708c113d7aa0864dd8",
+    "label": "脆弱のクレスト・改",
+    "sub": "アイテム / 素材 / 脆弱のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/99fa66a31eab260b0dd5cbe6bf214b76",
+    "label": "緑染めの色液",
+    "sub": "アイテム / 素材 / 緑染めの色液"
+  },
+  {
+    "id": "item/material/detail/9a3c83febeff936194eedd2a1745a7bf",
+    "label": "雪彫りの未鑑定装具【兵】",
+    "sub": "アイテム / 素材 / 雪彫りの未鑑定装具【兵】"
+  },
+  {
+    "id": "item/material/detail/9ab018f727acddd2107ff6b8467f7699",
+    "label": "サンクトサップ",
+    "sub": "アイテム / 素材 / サンクトサップ"
+  },
+  {
+    "id": "item/material/detail/9b3f9337b62cfe642f796f64e2192335",
+    "label": "まばゆい銀羽根",
+    "sub": "アイテム / 素材 / まばゆい銀羽根"
+  },
+  {
+    "id": "item/material/detail/9b51dc87ad301dad008006395c6b9f5d",
+    "label": "水竜の鋭い牙",
+    "sub": "アイテム / 素材 / 水竜の鋭い牙"
+  },
+  {
+    "id": "item/material/detail/9bac34aca9daa30344f556a4818ee489",
+    "label": "強練糸",
+    "sub": "アイテム / 素材 / 強練糸"
+  },
+  {
+    "id": "item/material/detail/9c2d88ccf519901151f8b9a29ad7edcd",
+    "label": "グリフィンの艶羽根",
+    "sub": "アイテム / 素材 / グリフィンの艶羽根"
+  },
+  {
+    "id": "item/material/detail/9c367e04fbd05c6210db73a2f8eb776b",
+    "label": "魔獣の毛",
+    "sub": "アイテム / 素材 / 魔獣の毛"
+  },
+  {
+    "id": "item/material/detail/9d18b815cc84ff58952dd0f552198b15",
+    "label": "黒闇霧のクレスト【闇防低下】・改",
+    "sub": "アイテム / 素材 / 黒闇霧のクレスト【闇防低下】・改"
+  },
+  {
+    "id": "item/material/detail/9db44c4855f1f9ed87d72e847083f3ac",
+    "label": "水彫りの未鑑定装具【王】",
+    "sub": "アイテム / 素材 / 水彫りの未鑑定装具【王】"
+  },
+  {
+    "id": "item/material/detail/9e7f6ef2eb29f96bbd61c3851d4be580",
+    "label": "鬼人の角",
+    "sub": "アイテム / 素材 / 鬼人の角"
+  },
+  {
+    "id": "item/material/detail/a10c9410b1a0959f8f57aaf626509cce",
+    "label": "豊穣のリボン",
+    "sub": "アイテム / 素材 / 豊穣のリボン"
+  },
+  {
+    "id": "item/material/detail/a35a416b5ad0621432d24a03c98b6a24",
+    "label": "帯電する大血管",
+    "sub": "アイテム / 素材 / 帯電する大血管"
+  },
+  {
+    "id": "item/material/detail/a395d0b573307b500ad8c1fc33eba913",
+    "label": "金色のミスルトウ",
+    "sub": "アイテム / 素材 / 金色のミスルトウ"
+  },
+  {
+    "id": "item/material/detail/a3cf40344fdfb218b8c03eea83add88b",
+    "label": "獣毛",
+    "sub": "アイテム / 素材 / 獣毛"
+  },
+  {
+    "id": "item/material/detail/a3ddbba0a495d7c987d6faef6998f682",
+    "label": "禁断の砂金",
+    "sub": "アイテム / 素材 / 禁断の砂金"
+  },
+  {
+    "id": "item/material/detail/a533bc2d3ad45e9d68f3134a9ab408b0",
+    "label": "魔竜の顎とげ",
+    "sub": "アイテム / 素材 / 魔竜の顎とげ"
+  },
+  {
+    "id": "item/material/detail/a5a3c2335a220044c82f76c50fc31907",
+    "label": "闇印のスクロール",
+    "sub": "アイテム / 素材 / 闇印のスクロール"
+  },
+  {
+    "id": "item/material/detail/a600ff05efe11e13c3fb7c12a9867809",
+    "label": "緩衝材",
+    "sub": "アイテム / 素材 / 緩衝材"
+  },
+  {
+    "id": "item/material/detail/a6800c9c32effe7e0e4092cb5b73b435",
+    "label": "樹芯草",
+    "sub": "アイテム / 素材 / 樹芯草"
+  },
+  {
+    "id": "item/material/detail/a72acea0da7ab2d0d275d516ae1dd5a8",
+    "label": "実影のスクロール",
+    "sub": "アイテム / 素材 / 実影のスクロール"
+  },
+  {
+    "id": "item/material/detail/a784988a634539f718c7e934ab592427",
+    "label": "アルケムウッド",
+    "sub": "アイテム / 素材 / アルケムウッド"
+  },
+  {
+    "id": "item/material/detail/a8a5ce2e587c5904f54203a2593d020f",
+    "label": "黒鉱石",
+    "sub": "アイテム / 素材 / 黒鉱石"
+  },
+  {
+    "id": "item/material/detail/a8c3f2da6341e09ca0372941a873b5a2",
+    "label": "黄泉の雫",
+    "sub": "アイテム / 素材 / 黄泉の雫"
+  },
+  {
+    "id": "item/material/detail/a8d5d695a6de42a67494bca08fefab37",
+    "label": "強酸性スライム片",
+    "sub": "アイテム / 素材 / 強酸性スライム片"
+  },
+  {
+    "id": "item/material/detail/a8f662cd5fc32a709f733c5b5582785d",
+    "label": "変質した獣毛",
+    "sub": "アイテム / 素材 / 変質した獣毛"
+  },
+  {
+    "id": "item/material/detail/a907e20b03364b777160ff694170a001",
+    "label": "ブロブの溶肉",
+    "sub": "アイテム / 素材 / ブロブの溶肉"
+  },
+  {
+    "id": "item/material/detail/a9df8f15db0977950ba645dbaf0db489",
+    "label": "キングローリエ",
+    "sub": "アイテム / 素材 / キングローリエ"
+  },
+  {
+    "id": "item/material/detail/aa0753a6a0cbe6478e2698a070f83f5c",
+    "label": "ティンクトゥラ",
+    "sub": "アイテム / 素材 / ティンクトゥラ"
+  },
+  {
+    "id": "item/material/detail/aa49645d5a2ee4630f78fe4e04530412",
+    "label": "竜族討ちの特質錬石",
+    "sub": "アイテム / 素材 / 竜族討ちの特質錬石"
+  },
+  {
+    "id": "item/material/detail/ab0c002316ead413575bf65301531725",
+    "label": "雲彫りの未鑑定装具【王】",
+    "sub": "アイテム / 素材 / 雲彫りの未鑑定装具【王】"
+  },
+  {
+    "id": "item/material/detail/ab421dc4566a4bba402cde3a23061776",
+    "label": "マンティコアの粗皮",
+    "sub": "アイテム / 素材 / マンティコアの粗皮"
+  },
+  {
+    "id": "item/material/detail/abf7623abc38eb5e0f7d70044cb9f456",
+    "label": "鬼人の毛",
+    "sub": "アイテム / 素材 / 鬼人の毛"
+  },
+  {
+    "id": "item/material/detail/addace6786bf6d650b500b76a3ace104",
+    "label": "まだらムードのガーネット",
+    "sub": "アイテム / 素材 / まだらムードのガーネット"
+  },
+  {
+    "id": "item/material/detail/ade28f73261f7b2895fd40400b3dc35e",
+    "label": "ケイブシュリンプ",
+    "sub": "アイテム / 素材 / ケイブシュリンプ"
+  },
+  {
+    "id": "item/material/detail/adeff52bbb1a7d0ff303f877b9e2e065",
+    "label": "絶眠のクレスト・改",
+    "sub": "アイテム / 素材 / 絶眠のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/ae7f03ef34db418d2b1ddd9284f90cc3",
+    "label": "魔封糸",
+    "sub": "アイテム / 素材 / 魔封糸"
+  },
+  {
+    "id": "item/material/detail/af458d59bdf7aaaee8d31b164da785d0",
+    "label": "耐火紐",
+    "sub": "アイテム / 素材 / 耐火紐"
+  },
+  {
+    "id": "item/material/detail/af4bc327d1fd2ba19c741a6e9acff533",
+    "label": "カースドクロス",
+    "sub": "アイテム / 素材 / カースドクロス"
+  },
+  {
+    "id": "item/material/detail/af5891c3f220588184b975aa8e07b285",
+    "label": "青砂金",
+    "sub": "アイテム / 素材 / 青砂金"
+  },
+  {
+    "id": "item/material/detail/af7f8f634f4543266b30890963f304b1",
+    "label": "閃きの果実【集視】",
+    "sub": "アイテム / 素材 / 閃きの果実【集視】"
+  },
+  {
+    "id": "item/material/detail/b01bff98d19d90c4104fa609907b0807",
+    "label": "セコイア材",
+    "sub": "アイテム / 素材 / セコイア材"
+  },
+  {
+    "id": "item/material/detail/b1189429d97adb50ed2f5f464b5eba97",
+    "label": "災厄の歪み角",
+    "sub": "アイテム / 素材 / 災厄の歪み角"
+  },
+  {
+    "id": "item/material/detail/b27d9badde9f999ce3ebede1ed93f49e",
+    "label": "鬼人の剛毛",
+    "sub": "アイテム / 素材 / 鬼人の剛毛"
+  },
+  {
+    "id": "item/material/detail/b3a5e325543122eee4e82eb754581d37",
+    "label": "青銅の尾羽",
+    "sub": "アイテム / 素材 / 青銅の尾羽"
+  },
+  {
+    "id": "item/material/detail/b3e99a8ded075de1c2e6f678c9580b75",
+    "label": "魔鳥の羽根",
+    "sub": "アイテム / 素材 / 魔鳥の羽根"
+  },
+  {
+    "id": "item/material/detail/b4a4b29c814bf04c137055808c5803ce",
+    "label": "変色した硬角",
+    "sub": "アイテム / 素材 / 変色した硬角"
+  },
+  {
+    "id": "item/material/detail/b4ae60c8ad881e173fbb721aa94cbce2",
+    "label": "防魔のサテン",
+    "sub": "アイテム / 素材 / 防魔のサテン"
+  },
+  {
+    "id": "item/material/detail/b4cd625e50d01b006f38bd773a2ba548",
+    "label": "大きなイモムシ",
+    "sub": "アイテム / 素材 / 大きなイモムシ"
+  },
+  {
+    "id": "item/material/detail/b56fe261441f95a680e3dc0a48d84b3e",
+    "label": "虚空の拍動",
+    "sub": "アイテム / 素材 / 虚空の拍動"
+  },
+  {
+    "id": "item/material/detail/b5efcc39aa56f2fa1da437df3436ddf0",
+    "label": "雲彫りの未鑑定装具【将】",
+    "sub": "アイテム / 素材 / 雲彫りの未鑑定装具【将】"
+  },
+  {
+    "id": "item/material/detail/b6986850bed40b68e8b40d956bfa8750",
+    "label": "絶遅のクレスト・改",
+    "sub": "アイテム / 素材 / 絶遅のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/b6af000a08aab7e21285bf0090c54542",
+    "label": "モスの硬質輝石",
+    "sub": "アイテム / 素材 / モスの硬質輝石"
+  },
+  {
+    "id": "item/material/detail/b719c18c79b78a9bfa15b008b3f358cf",
+    "label": "火垂れ山の火山灰",
+    "sub": "アイテム / 素材 / 火垂れ山の火山灰"
+  },
+  {
+    "id": "item/material/detail/b76cbe34b64df2fb9fc0178453d56669",
+    "label": "上質の白骨",
+    "sub": "アイテム / 素材 / 上質の白骨"
+  },
+  {
+    "id": "item/material/detail/b7d5e7622ba3c95d078bf1f1fe3c1b78",
+    "label": "もろい砂岩石",
+    "sub": "アイテム / 素材 / もろい砂岩石"
+  },
+  {
+    "id": "item/material/detail/b9dd1372da9818dbfc0cc56f15a62274",
+    "label": "雷加護のクレスト・改",
+    "sub": "アイテム / 素材 / 雷加護のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/b9ef467ef50edcc431a600597bfdbf9c",
+    "label": "白銀の目玉石",
+    "sub": "アイテム / 素材 / 白銀の目玉石"
+  },
+  {
+    "id": "item/material/detail/bb737ac35f0248414e33e2b77cb024e0",
+    "label": "安眠のクレスト・改",
+    "sub": "アイテム / 素材 / 安眠のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/bb8794700a73da385df869b579ac501d",
+    "label": "タソガレダケ",
+    "sub": "アイテム / 素材 / タソガレダケ"
+  },
+  {
+    "id": "item/material/detail/bc5ed6f888754a894ba0ef14a9aa74ef",
+    "label": "翔彫りの未鑑定装具【兵】",
+    "sub": "アイテム / 素材 / 翔彫りの未鑑定装具【兵】"
+  },
+  {
+    "id": "item/material/detail/bcd3698966b974448f74f0ddf13d888d",
+    "label": "マンドラゴラキノコ",
+    "sub": "アイテム / 素材 / マンドラゴラキノコ"
+  },
+  {
+    "id": "item/material/detail/be67ccd5bc24824cea5eac6eab6a6a2c",
+    "label": "攻錬石",
+    "sub": "アイテム / 素材 / 攻錬石"
+  },
+  {
+    "id": "item/material/detail/be6fc6153f6e4258a543311b7484a138",
+    "label": "拝竜院の護符",
+    "sub": "アイテム / 素材 / 拝竜院の護符"
+  },
+  {
+    "id": "item/material/detail/be94e6eaadb09390d35ccfd2055d2373",
+    "label": "虫の透明羽",
+    "sub": "アイテム / 素材 / 虫の透明羽"
+  },
+  {
+    "id": "item/material/detail/bea6f15aedcfcca8c84b1329479b7523",
+    "label": "呪刻の脊椎",
+    "sub": "アイテム / 素材 / 呪刻の脊椎"
+  },
+  {
+    "id": "item/material/detail/c068415c821b6b45d6872d9eea3396bc",
+    "label": "鈍遅のクレスト・改",
+    "sub": "アイテム / 素材 / 鈍遅のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/c1461eb097e596a93e72ddf29af7daca",
+    "label": "王者の火焔岩",
+    "sub": "アイテム / 素材 / 王者の火焔岩"
+  },
+  {
+    "id": "item/material/detail/c1564e3db904b60ccea0c1b16320f8ce",
+    "label": "モローラワン材",
+    "sub": "アイテム / 素材 / モローラワン材"
+  },
+  {
+    "id": "item/material/detail/c15c039f781bc75eade4d6291bf0ba86",
+    "label": "ゴブリンズフラワー",
+    "sub": "アイテム / 素材 / ゴブリンズフラワー"
+  },
+  {
+    "id": "item/material/detail/c1649b0b406cfc97c96031d1c55d5f76",
+    "label": "煌金化のクレスト・改",
+    "sub": "アイテム / 素材 / 煌金化のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/c16d5e8e55b54d3e033a2910319080fc",
+    "label": "ベラドンナ",
+    "sub": "アイテム / 素材 / ベラドンナ"
+  },
+  {
+    "id": "item/material/detail/c233846e35f748fb734b8a5f511bb38f",
+    "label": "浄水石粉末",
+    "sub": "アイテム / 素材 / 浄水石粉末"
+  },
+  {
+    "id": "item/material/detail/c27f3f9e0d3f614e7cb35cd53b8de993",
+    "label": "紅き造竜鱗",
+    "sub": "アイテム / 素材 / 紅き造竜鱗"
+  },
+  {
+    "id": "item/material/detail/c302b4f2591d977017f5f13108d15c7c",
+    "label": "聖炎鋼",
+    "sub": "アイテム / 素材 / 聖炎鋼"
+  },
+  {
+    "id": "item/material/detail/c3f3c0fa7c165926baaa6a2c186ec1b6",
+    "label": "カースドスカル",
+    "sub": "アイテム / 素材 / カースドスカル"
+  },
+  {
+    "id": "item/material/detail/c405896a311b4a9426fb4d19413eaa8c",
+    "label": "コバルトヘリオトロープ",
+    "sub": "アイテム / 素材 / コバルトヘリオトロープ"
+  },
+  {
+    "id": "item/material/detail/c47e68e7e5d55b0c79c55812dc69c9b7",
+    "label": "ジルコン",
+    "sub": "アイテム / 素材 / ジルコン"
+  },
+  {
+    "id": "item/material/detail/c49c5b58075c3490701e4a8ff6b01c0e",
+    "label": "白聖吸のクレスト・改",
+    "sub": "アイテム / 素材 / 白聖吸のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/c4e9ab18f6a1485a07edf3123ddff865",
+    "label": "閃きの果実【剛化】",
+    "sub": "アイテム / 素材 / 閃きの果実【剛化】"
+  },
+  {
+    "id": "item/material/detail/c5bf0df2a7a9113ae2a4308ad4ea8bf1",
+    "label": "太い硬骨",
+    "sub": "アイテム / 素材 / 太い硬骨"
+  },
+  {
+    "id": "item/material/detail/c5d0fe0c78833066bd52e6158f0f007d",
+    "label": "青染めの色液",
+    "sub": "アイテム / 素材 / 青染めの色液"
+  },
+  {
+    "id": "item/material/detail/c5f7ccf2b62968a583d63026b03a8161",
+    "label": "キメラのヤギ角",
+    "sub": "アイテム / 素材 / キメラのヤギ角"
+  },
+  {
+    "id": "item/material/detail/c5fb40111f4249a3f18d01143014b877",
+    "label": "エレメンタルレース",
+    "sub": "アイテム / 素材 / エレメンタルレース"
+  },
+  {
+    "id": "item/material/detail/c609fd20cba7cf3160e8c0fb6125ab2d",
+    "label": "ディナンヒソップ",
+    "sub": "アイテム / 素材 / ディナンヒソップ"
+  },
+  {
+    "id": "item/material/detail/c67179f051cc3d4de2c97f1d99cf179e",
+    "label": "金縞の硬木",
+    "sub": "アイテム / 素材 / 金縞の硬木"
+  },
+  {
+    "id": "item/material/detail/c7a3c2ce741a1be682e3b8cb34ae7601",
+    "label": "魔獣のタテガミ",
+    "sub": "アイテム / 素材 / 魔獣のタテガミ"
+  },
+  {
+    "id": "item/material/detail/c7c8baf787e75962dcc5f7816483dd0a",
+    "label": "金雲母",
+    "sub": "アイテム / 素材 / 金雲母"
+  },
+  {
+    "id": "item/material/detail/c7e553508088a971ee74499f14bde115",
+    "label": "贖罪の魔晶",
+    "sub": "アイテム / 素材 / 贖罪の魔晶"
+  },
+  {
+    "id": "item/material/detail/c7f6565e4eb9e1b597eda9969b7e1ecf",
+    "label": "竜の大骨塊",
+    "sub": "アイテム / 素材 / 竜の大骨塊"
+  },
+  {
+    "id": "item/material/detail/c8282181c19c0d9de56b33d2df342da5",
+    "label": "白く艶めくホネソギムシ",
+    "sub": "アイテム / 素材 / 白く艶めくホネソギムシ"
+  },
+  {
+    "id": "item/material/detail/c92ebeafac865bfaf970b4700ec2a3f9",
+    "label": "魔獣の肝",
+    "sub": "アイテム / 素材 / 魔獣の肝"
+  },
+  {
+    "id": "item/material/detail/c9eff8d80b97411b9cd16db839f40edf",
+    "label": "魔力のこもった巨骨",
+    "sub": "アイテム / 素材 / 魔力のこもった巨骨"
+  },
+  {
+    "id": "item/material/detail/cb08dfa5316672498c4e37a40be59f5c",
+    "label": "黒刃の破片",
+    "sub": "アイテム / 素材 / 黒刃の破片"
+  },
+  {
+    "id": "item/material/detail/cb4e5cdc3dc6c189e1680d0f67d33f0b",
+    "label": "ファーラナミント",
+    "sub": "アイテム / 素材 / ファーラナミント"
+  },
+  {
+    "id": "item/material/detail/cb5b35b3af41f59ac48bf5b6dc14a526",
+    "label": "絶石のクレスト・改",
+    "sub": "アイテム / 素材 / 絶石のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/cb95513cffb888a28d53da546de5dd2b",
+    "label": "ロックレザー",
+    "sub": "アイテム / 素材 / ロックレザー"
+  },
+  {
+    "id": "item/material/detail/cbacfabb87b45c9652880ed93de321c1",
+    "label": "戦鬼原種の鼻軟骨",
+    "sub": "アイテム / 素材 / 戦鬼原種の鼻軟骨"
+  },
+  {
+    "id": "item/material/detail/cd18f883d72dd3108ab7fd4f4f81fb9b",
+    "label": "コートクロス",
+    "sub": "アイテム / 素材 / コートクロス"
+  },
+  {
+    "id": "item/material/detail/cd2b0127365bf5c5ce96e8a936fcfa86",
+    "label": "グリフィンのクチバシ",
+    "sub": "アイテム / 素材 / グリフィンのクチバシ"
+  },
+  {
+    "id": "item/material/detail/cd88cfa06e7ab595d3f52fb9bff8cdc3",
+    "label": "変異した獣骨塊",
+    "sub": "アイテム / 素材 / 変異した獣骨塊"
+  },
+  {
+    "id": "item/material/detail/ce899320e61e32ae2b664cab5d9aebbe",
+    "label": "護錬石",
+    "sub": "アイテム / 素材 / 護錬石"
+  },
+  {
+    "id": "item/material/detail/ce93eb6c9d4c588aaf4fe3f5eed1a094",
+    "label": "剛力のスクロール",
+    "sub": "アイテム / 素材 / 剛力のスクロール"
+  },
+  {
+    "id": "item/material/detail/cf70cd6356a265e216808a2230b1c144",
+    "label": "マンティコアのサソリ尾",
+    "sub": "アイテム / 素材 / マンティコアのサソリ尾"
+  },
+  {
+    "id": "item/material/detail/d0139a2ad37e715599cffc8ca1c0ca04",
+    "label": "絶封のクレスト・改",
+    "sub": "アイテム / 素材 / 絶封のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/d0760335655fbe13963f499318be5b21",
+    "label": "ウォーターウィード",
+    "sub": "アイテム / 素材 / ウォーターウィード"
+  },
+  {
+    "id": "item/material/detail/d0eaae87e48d705017db357d806846af",
+    "label": "鬼人裂きの特質錬石",
+    "sub": "アイテム / 素材 / 鬼人裂きの特質錬石"
+  },
+  {
+    "id": "item/material/detail/d10ad0bdbe8b8f03676f648ddc6f86f9",
+    "label": "頑守のクレスト・改",
+    "sub": "アイテム / 素材 / 頑守のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/d1f53bb18aa72f2da6a328bc43cffe44",
+    "label": "禍々しい角",
+    "sub": "アイテム / 素材 / 禍々しい角"
+  },
+  {
+    "id": "item/material/detail/d3a3036ed00bdac5700b103e80fb854b",
+    "label": "アングルスホーン",
+    "sub": "アイテム / 素材 / アングルスホーン"
+  },
+  {
+    "id": "item/material/detail/d3b621a0b366bc99f9d0f78ef68231ab",
+    "label": "魔獣の蛇皮",
+    "sub": "アイテム / 素材 / 魔獣の蛇皮"
+  },
+  {
+    "id": "item/material/detail/d48e93c68589594f13e9841c8c3c306a",
+    "label": "虹色眼輝石",
+    "sub": "アイテム / 素材 / 虹色眼輝石"
+  },
+  {
+    "id": "item/material/detail/d4b27889b9df51562df11afd15df6c00",
+    "label": "腐死滅ぼしの特質錬石",
+    "sub": "アイテム / 素材 / 腐死滅ぼしの特質錬石"
+  },
+  {
+    "id": "item/material/detail/d4ebc52c25d71165cc2ccebd6aa09c58",
+    "label": "混沌差す闇色の竜鱗",
+    "sub": "アイテム / 素材 / 混沌差す闇色の竜鱗"
+  },
+  {
+    "id": "item/material/detail/d653437001235d94ad9c3b9daff1e5f7",
+    "label": "骸骨砕きの特質錬石",
+    "sub": "アイテム / 素材 / 骸骨砕きの特質錬石"
+  },
+  {
+    "id": "item/material/detail/d7e756863f71814a23234b68f3c902c2",
+    "label": "眼輝石",
+    "sub": "アイテム / 素材 / 眼輝石"
+  },
+  {
+    "id": "item/material/detail/d9ab1ccf72502afc91da4da813b83789",
+    "label": "衝撃のクレスト・改",
+    "sub": "アイテム / 素材 / 衝撃のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/da720754d34540b182adfa33b45a8d25",
+    "label": "ロックカッター",
+    "sub": "アイテム / 素材 / ロックカッター"
+  },
+  {
+    "id": "item/material/detail/db7895e4bbbce3b02927fe9f1cb6c402",
+    "label": "するどい背とげ",
+    "sub": "アイテム / 素材 / するどい背とげ"
+  },
+  {
+    "id": "item/material/detail/dc5702af56655bc410fc145529f485f3",
+    "label": "翔彫りの未鑑定装具【皇】",
+    "sub": "アイテム / 素材 / 翔彫りの未鑑定装具【皇】"
+  },
+  {
+    "id": "item/material/detail/dd70929707ee393f0c5aa564fff943f9",
+    "label": "小さな遺り火",
+    "sub": "アイテム / 素材 / 小さな遺り火"
+  },
+  {
+    "id": "item/material/detail/df3f2b60e4db95149e8512f57815508b",
+    "label": "竜の逆鱗",
+    "sub": "アイテム / 素材 / 竜の逆鱗"
+  },
+  {
+    "id": "item/material/detail/df88dd6f879ecdcc1b592c0179405f48",
+    "label": "丈夫な耐熱鱗",
+    "sub": "アイテム / 素材 / 丈夫な耐熱鱗"
+  },
+  {
+    "id": "item/material/detail/df932f0df484d1a293a02e5a42ce7cd0",
+    "label": "氷印のスクロール",
+    "sub": "アイテム / 素材 / 氷印のスクロール"
+  },
+  {
+    "id": "item/material/detail/e104bd2c209baef6cc19cc8daa07ff9b",
+    "label": "護のスクロール",
+    "sub": "アイテム / 素材 / 護のスクロール"
+  },
+  {
+    "id": "item/material/detail/e124c7d10691189fd87c74122306ec2e",
+    "label": "霊体清めの特質錬石",
+    "sub": "アイテム / 素材 / 霊体清めの特質錬石"
+  },
+  {
+    "id": "item/material/detail/e156c9665329e6b6b8b70cf2dd74bfe1",
+    "label": "獣狩りの特質錬石",
+    "sub": "アイテム / 素材 / 獣狩りの特質錬石"
+  },
+  {
+    "id": "item/material/detail/e158459384b5a175fd755f1550fad5b2",
+    "label": "幻のケモノ生肉",
+    "sub": "アイテム / 素材 / 幻のケモノ生肉"
+  },
+  {
+    "id": "item/material/detail/e1e428f0d4de0f62f260c0b9fdef8ccf",
+    "label": "ごわついた鰐皮",
+    "sub": "アイテム / 素材 / ごわついた鰐皮"
+  },
+  {
+    "id": "item/material/detail/e2e31897e6e202fb45835f758eb49f8e",
+    "label": "黒ドクロ",
+    "sub": "アイテム / 素材 / 黒ドクロ"
+  },
+  {
+    "id": "item/material/detail/e30c3574909176a711988626a85be038",
+    "label": "たゆたうおぼろ布",
+    "sub": "アイテム / 素材 / たゆたうおぼろ布"
+  },
+  {
+    "id": "item/material/detail/e314872659f3a91035e5f2aaed2b0c43",
+    "label": "造魔破壊の特質錬石",
+    "sub": "アイテム / 素材 / 造魔破壊の特質錬石"
+  },
+  {
+    "id": "item/material/detail/e39e36fc62c914a8050c5051883c530f",
+    "label": "竜彫りの秘装具【ハイセプター】",
+    "sub": "アイテム / 素材 / 竜彫りの秘装具【ハイセプター】"
+  },
+  {
+    "id": "item/material/detail/e4aa8ceec95834d47a8e8ae5a2555786",
+    "label": "戦鬼原種の大牙",
+    "sub": "アイテム / 素材 / 戦鬼原種の大牙"
+  },
+  {
+    "id": "item/material/detail/e4f72bab1c71c66b7aee47e73f9e2811",
+    "label": "サンドクリスタル",
+    "sub": "アイテム / 素材 / サンドクリスタル"
+  },
+  {
+    "id": "item/material/detail/e572ab7cb1aad2241b427c74d2a3919d",
+    "label": "祝福の雫",
+    "sub": "アイテム / 素材 / 祝福の雫"
+  },
+  {
+    "id": "item/material/detail/e5b8e2155e932266d4a91a844f457c24",
+    "label": "アダマス鉱",
+    "sub": "アイテム / 素材 / アダマス鉱"
+  },
+  {
+    "id": "item/material/detail/e5ffb0235f1a6d1ddfb150f8850da407",
+    "label": "乾いた骨",
+    "sub": "アイテム / 素材 / 乾いた骨"
+  },
+  {
+    "id": "item/material/detail/e61e5c06b412edaa78f8f573bd1d62bc",
+    "label": "工芸用小粒輝石",
+    "sub": "アイテム / 素材 / 工芸用小粒輝石"
+  },
+  {
+    "id": "item/material/detail/e67007bfb3e5d9e039519f2595bf71c0",
+    "label": "尖った爪",
+    "sub": "アイテム / 素材 / 尖った爪"
+  },
+  {
+    "id": "item/material/detail/e822fceb30a3278fa7fb03dc6e70b2d3",
+    "label": "エラナウォーター",
+    "sub": "アイテム / 素材 / エラナウォーター"
+  },
+  {
+    "id": "item/material/detail/e8ab62c58cef67ac2993be42704948f7",
+    "label": "異形の燃角",
+    "sub": "アイテム / 素材 / 異形の燃角"
+  },
+  {
+    "id": "item/material/detail/e92f837c777c0056fff37c5e5e1304ff",
+    "label": "有翼種の心臓",
+    "sub": "アイテム / 素材 / 有翼種の心臓"
+  },
+  {
+    "id": "item/material/detail/e968eeb665109e133d1ec18c7838f40a",
+    "label": "磨き砂",
+    "sub": "アイテム / 素材 / 磨き砂"
+  },
+  {
+    "id": "item/material/detail/ea6a1bddc82dd2afda6265e81182275e",
+    "label": "魔獅子の大タテガミ",
+    "sub": "アイテム / 素材 / 魔獅子の大タテガミ"
+  },
+  {
+    "id": "item/material/detail/eb9a99bc44897733656c1893f3775d82",
+    "label": "森の黒土",
+    "sub": "アイテム / 素材 / 森の黒土"
+  },
+  {
+    "id": "item/material/detail/ebb32a439dfc4e710832b8d4dce6e06a",
+    "label": "骸狼の牙",
+    "sub": "アイテム / 素材 / 骸狼の牙"
+  },
+  {
+    "id": "item/material/detail/ebfad453506c11d61dd43e526a869343",
+    "label": "黒呪のオーブ",
+    "sub": "アイテム / 素材 / 黒呪のオーブ"
+  },
+  {
+    "id": "item/material/detail/ecd3ca3ff25d86cb4b77795cbc7812d6",
+    "label": "呪詛祓いの特質錬石",
+    "sub": "アイテム / 素材 / 呪詛祓いの特質錬石"
+  },
+  {
+    "id": "item/material/detail/ef0eb4edbe4e27aaaec818c2f5107154",
+    "label": "戦甲砕きの特質錬石",
+    "sub": "アイテム / 素材 / 戦甲砕きの特質錬石"
+  },
+  {
+    "id": "item/material/detail/ef6d7b623ea1dd32c2ccc7fb08a9bdd8",
+    "label": "変形した黒の翼膜",
+    "sub": "アイテム / 素材 / 変形した黒の翼膜"
+  },
+  {
+    "id": "item/material/detail/efa77b594a2d144042a89dcbb0d6ca0f",
+    "label": "黒闇霧のクレスト・改",
+    "sub": "アイテム / 素材 / 黒闇霧のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/efec1411473a13c8c9f378aba63fc971",
+    "label": "ブルーフラワー",
+    "sub": "アイテム / 素材 / ブルーフラワー"
+  },
+  {
+    "id": "item/material/detail/f01ad1bd97f15aed905e5c6ece9ea04f",
+    "label": "オールドゼラニウム",
+    "sub": "アイテム / 素材 / オールドゼラニウム"
+  },
+  {
+    "id": "item/material/detail/f1959ad5302d828db402dd351ee67228",
+    "label": "絶弱のクレスト・改",
+    "sub": "アイテム / 素材 / 絶弱のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/f282f93652793d555a8ea6bf73910c31",
+    "label": "コカトリスの羊水",
+    "sub": "アイテム / 素材 / コカトリスの羊水"
+  },
+  {
+    "id": "item/material/detail/f2842d72dd5c028a7e04bd934ad4b87d",
+    "label": "突風の特質錬石",
+    "sub": "アイテム / 素材 / 突風の特質錬石"
+  },
+  {
+    "id": "item/material/detail/f383c55663a53769625dad248299a89c",
+    "label": "フワフワおばけ布",
+    "sub": "アイテム / 素材 / フワフワおばけ布"
+  },
+  {
+    "id": "item/material/detail/f453cb1d995cab1148192e46333d8c84",
+    "label": "オークの乱れ牙",
+    "sub": "アイテム / 素材 / オークの乱れ牙"
+  },
+  {
+    "id": "item/material/detail/f48b2eedf91fbda17d69c19675895e45",
+    "label": "最果てのディードボックス",
+    "sub": "アイテム / 素材 / 最果てのディードボックス"
+  },
+  {
+    "id": "item/material/detail/f4e0e80d514a9776745b8f39cad24fcb",
+    "label": "スパイダーメッシュ",
+    "sub": "アイテム / 素材 / スパイダーメッシュ"
+  },
+  {
+    "id": "item/material/detail/f5d1f18ddb9b6f48f290a5165c3bb181",
+    "label": "霊竜の鱗",
+    "sub": "アイテム / 素材 / 霊竜の鱗"
+  },
+  {
+    "id": "item/material/detail/f61144cfa3029337b3c7eaf08a6959ed",
+    "label": "ヨドミタケ",
+    "sub": "アイテム / 素材 / ヨドミタケ"
+  },
+  {
+    "id": "item/material/detail/f64616ae37e7384496643c6fff1c37cc",
+    "label": "炎極の神木",
+    "sub": "アイテム / 素材 / 炎極の神木"
+  },
+  {
+    "id": "item/material/detail/f75b8f264409a833ec705da4ae58f71e",
+    "label": "呪詛の手紙",
+    "sub": "アイテム / 素材 / 呪詛の手紙"
+  },
+  {
+    "id": "item/material/detail/f776d474235bdd72b241bc196bdeae20",
+    "label": "雷感電のクレスト・改",
+    "sub": "アイテム / 素材 / 雷感電のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/f7bae727d21550cd6b195a87026d35b6",
+    "label": "灰かぶり草",
+    "sub": "アイテム / 素材 / 灰かぶり草"
+  },
+  {
+    "id": "item/material/detail/f84046afca20946aa6cf11f3a852ed98",
+    "label": "水彫りの未鑑定装具【皇】",
+    "sub": "アイテム / 素材 / 水彫りの未鑑定装具【皇】"
+  },
+  {
+    "id": "item/material/detail/f897f3ce0cfc23202c4f500e5b2c042a",
+    "label": "戦場に舞う大羽根",
+    "sub": "アイテム / 素材 / 戦場に舞う大羽根"
+  },
+  {
+    "id": "item/material/detail/f98650e1908e4090e6346321d891851a",
+    "label": "有翼墜としの特質錬石",
+    "sub": "アイテム / 素材 / 有翼墜としの特質錬石"
+  },
+  {
+    "id": "item/material/detail/f9a2603be8cb5e4f0cec051baf7a862f",
+    "label": "脈打つ心臓",
+    "sub": "アイテム / 素材 / 脈打つ心臓"
+  },
+  {
+    "id": "item/material/detail/f9b855290b399a0d08a0917d5416f2af",
+    "label": "渓谷の湧き水",
+    "sub": "アイテム / 素材 / 渓谷の湧き水"
+  },
+  {
+    "id": "item/material/detail/fb0b815b24122de3e18f59bd4941a2fa",
+    "label": "ベヘモットファング",
+    "sub": "アイテム / 素材 / ベヘモットファング"
+  },
+  {
+    "id": "item/material/detail/fbe8017fe998299e27d19f1206dbe2e1",
+    "label": "上質ガラキノコ",
+    "sub": "アイテム / 素材 / 上質ガラキノコ"
+  },
+  {
+    "id": "item/material/detail/fc1fe624dfeabd260a20e05751e7bd2a",
+    "label": "翔彫りの未鑑定装具【王】",
+    "sub": "アイテム / 素材 / 翔彫りの未鑑定装具【王】"
+  },
+  {
+    "id": "item/material/detail/fc6c9dd193f5621baa655ffe7966b40a",
+    "label": "黒鷲の濡れ皮",
+    "sub": "アイテム / 素材 / 黒鷲の濡れ皮"
+  },
+  {
+    "id": "item/material/detail/fcbe0fb2c6e1489a7c472a261756e385",
+    "label": "星空のスクロール",
+    "sub": "アイテム / 素材 / 星空のスクロール"
+  },
+  {
+    "id": "item/material/detail/fe4f00750492f25ba92af2db994a768f",
+    "label": "混成金糸",
+    "sub": "アイテム / 素材 / 混成金糸"
+  },
+  {
+    "id": "item/material/detail/fec7c2981beb6adaee52a7c0647bc34b",
+    "label": "流水のクレスト・改",
+    "sub": "アイテム / 素材 / 流水のクレスト・改"
+  },
+  {
+    "id": "item/material/detail/fefd7c6fba357a1ccf8d503e4529041e",
+    "label": "魔力のスクロール",
+    "sub": "アイテム / 素材 / 魔力のスクロール"
+  },
+  {
+    "id": "item/material/detail/ffc4bb93df7ef8fc717fa2a291b08c72",
+    "label": "闇を秘めた黒爪",
+    "sub": "アイテム / 素材 / 闇を秘めた黒爪"
+  },
+  {
+    "id": "item/material/detail/ffda1a103a69967e2c759b5382096e46",
+    "label": "ハーピーの羽根",
+    "sub": "アイテム / 素材 / ハーピーの羽根"
+  },
+  {
+    "id": "item/material/dyes",
+    "label": "染料",
+    "sub": "アイテム / 素材 / 染料"
+  },
+  {
+    "id": "item/material/etc",
+    "label": "その他",
+    "sub": "アイテム / 素材 / その他"
+  },
+  {
+    "id": "item/material/fang",
+    "label": "牙",
+    "sub": "アイテム / 素材 / 牙"
+  },
+  {
+    "id": "item/material/feather",
+    "label": "羽",
+    "sub": "アイテム / 素材 / 羽"
+  },
+  {
+    "id": "item/material/flair",
+    "label": "ポーンの閃き",
+    "sub": "アイテム / 素材 / ポーンの閃き"
+  },
+  {
+    "id": "item/material/gem",
+    "label": "宝石",
+    "sub": "アイテム / 素材 / 宝石"
+  },
+  {
+    "id": "item/material/grass",
+    "label": "草",
+    "sub": "アイテム / 素材 / 草"
+  },
+  {
+    "id": "item/material/hair",
+    "label": "毛",
+    "sub": "アイテム / 素材 / 毛"
+  },
+  {
+    "id": "item/material/jewel",
+    "label": "鑑定ジュエリー",
+    "sub": "アイテム / 素材 / 鑑定ジュエリー"
+  },
+  {
+    "id": "item/material/liquid",
+    "label": "液体",
+    "sub": "アイテム / 素材 / 液体"
+  },
+  {
+    "id": "item/material/local",
+    "label": "地域素材",
+    "sub": "アイテム / 素材 / 地域素材"
+  },
+  {
+    "id": "item/material/meat",
+    "label": "肉",
+    "sub": "アイテム / 素材 / 肉"
+  },
+  {
+    "id": "item/material/metal",
+    "label": "金属",
+    "sub": "アイテム / 素材 / 金属"
+  },
+  {
+    "id": "item/material/mushroom",
+    "label": "キノコ",
+    "sub": "アイテム / 素材 / キノコ"
+  },
+  {
+    "id": "item/material/ore",
+    "label": "鉱石",
+    "sub": "アイテム / 素材 / 鉱石"
+  },
+  {
+    "id": "item/material/refinewarmor",
+    "label": "精錬材：防具",
+    "sub": "アイテム / 素材 / 精錬材：防具"
+  },
+  {
+    "id": "item/material/refineweapon",
+    "label": "精錬材：武器",
+    "sub": "アイテム / 素材 / 精錬材：武器"
+  },
+  {
+    "id": "item/material/sandmaterial",
+    "label": "砂材",
+    "sub": "アイテム / 素材 / 砂材"
+  },
+  {
+    "id": "item/material/scroll",
+    "label": "巻物",
+    "sub": "アイテム / 素材 / 巻物"
+  },
+  {
+    "id": "item/material/skin",
+    "label": "皮",
+    "sub": "アイテム / 素材 / 皮"
+  },
+  {
+    "id": "item/material/specialmaterial",
+    "label": "特質材",
+    "sub": "アイテム / 素材 / 特質材"
+  },
+  {
+    "id": "item/material/thread",
+    "label": "糸",
+    "sub": "アイテム / 素材 / 糸"
+  },
+  {
+    "id": "item/material/wood",
+    "label": "木材",
+    "sub": "アイテム / 素材 / 木材"
+  },
+  {
+    "id": "item/useitem/detail/0cac0f740e218824c9f4bad6bc2626e9",
+    "label": "白竜印の霊薬",
+    "sub": "アイテム / 使用アイテム / 白竜印の霊薬"
+  },
+  {
+    "id": "item/useitem/detail/0f1a635f2c0abc77ee405be2652c6747",
+    "label": "抗侵薬・上",
+    "sub": "アイテム / 使用アイテム / 抗侵薬・上"
+  },
+  {
+    "id": "item/useitem/detail/1a8b5c9c338a2d92c3dc98a95cedb937",
+    "label": "匠のピッケル",
+    "sub": "アイテム / 使用アイテム / 匠のピッケル"
+  },
+  {
+    "id": "item/useitem/detail/29a903f8e8edba716f478046d6294dab",
+    "label": "侵食治療薬",
+    "sub": "アイテム / 使用アイテム / 侵食治療薬"
+  },
+  {
+    "id": "item/useitem/detail/3653be1a3f9de58647308da29cdd7c88",
+    "label": "ボーナスダンジョンチケット【JP】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【JP】"
+  },
+  {
+    "id": "item/useitem/detail/373ab8eeda0fdb6891157b870445e2c4",
+    "label": "昌石の鍵",
+    "sub": "アイテム / 使用アイテム / 昌石の鍵"
+  },
+  {
+    "id": "item/useitem/detail/59b93448fba69be2c9663cbe15a891e0",
+    "label": "ボーナスダンジョンチケット【ゴールド】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【ゴールド】"
+  },
+  {
+    "id": "item/useitem/detail/5d9748182b9a9c52f5bfaad92dee1fc8",
+    "label": "竜闘のタリスマン",
+    "sub": "アイテム / 使用アイテム / 竜闘のタリスマン"
+  },
+  {
+    "id": "item/useitem/detail/60a8d68276d9f9423ac7df4d93c7fc23",
+    "label": "ボーナスダンジョンチケット【HO】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【HO】"
+  },
+  {
+    "id": "item/useitem/detail/8574c38e845a151fea5377a8b503d427",
+    "label": "ボーナスダンジョンチケット【SP】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【SP】"
+  },
+  {
+    "id": "item/useitem/detail/a465f985f783280d4b1476d266c64dff",
+    "label": "キャリーの特製サンドイッチ",
+    "sub": "アイテム / 使用アイテム / キャリーの特製サンドイッチ"
+  },
+  {
+    "id": "item/useitem/detail/a4d0f19a392f2d7c3ec2027eba55ad16",
+    "label": "キャリーの特製ランチボックス",
+    "sub": "アイテム / 使用アイテム / キャリーの特製ランチボックス"
+  },
+  {
+    "id": "item/useitem/detail/a7fdcf98cba049404758c07a30994bb0",
+    "label": "ボーナスダンジョンチケット【BO】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【BO】"
+  },
+  {
+    "id": "item/useitem/detail/c9e531bec58775cb68d224419f626cf1",
+    "label": "白竜印ガラエキス",
+    "sub": "アイテム / 使用アイテム / 白竜印ガラエキス"
+  },
+  {
+    "id": "item/useitem/detail/da3a59877df66a21ea3c1f35349bf156",
+    "label": "竜力の鍵",
+    "sub": "アイテム / 使用アイテム / 竜力の鍵"
+  },
+  {
+    "id": "item/useitem/detail/da7cb991f2b11db55233f7e346fdfae0",
+    "label": "ボーナスダンジョンチケット【XP】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【XP】"
+  },
+  {
+    "id": "item/useitem/detail/e110dbee0059121d4b8e4c2c3999e1f7",
+    "label": "宝飾の鍵",
+    "sub": "アイテム / 使用アイテム / 宝飾の鍵"
+  },
+  {
+    "id": "item/useitem/detail/ead8c4d1b1c5b24fc518d0fcf36a2a43",
+    "label": "財宝の鍵",
+    "sub": "アイテム / 使用アイテム / 財宝の鍵"
+  },
+  {
+    "id": "item/useitem/detail/eb5c045f20f5782b515df4d1a4ccf144",
+    "label": "ボーナスダンジョンチケット【リム】",
+    "sub": "アイテム / 使用アイテム / ボーナスダンジョンチケット【リム】"
+  },
+  {
+    "id": "item/useitem/detail/ff3fd30ac27927f4fb8b4768b4d15457",
+    "label": "竜守護のタリスマン",
+    "sub": "アイテム / 使用アイテム / 竜守護のタリスマン"
+  },
+  {
+    "id": "item/useitem",
+    "label": "使用アイテム",
+    "sub": "アイテム / 使用アイテム"
+  },
+  {
+    "id": "item/weapon/bow",
+    "label": "弓",
+    "sub": "アイテム / 武器 / 弓"
+  },
+  {
+    "id": "item/weapon/dagger",
+    "label": "ダガー",
+    "sub": "アイテム / 武器 / ダガー"
+  },
+  {
+    "id": "item/weapon/detail/013bf87367b961e9945a8aedeebd4b1e",
+    "label": "奮起のシュルフトワンズ",
+    "sub": "アイテム / 武器 / 奮起のシュルフトワンズ"
+  },
+  {
+    "id": "item/weapon/detail/02100b522d0a2c1a903f78276979d389",
+    "label": "英傑のレンジャーハンズ",
+    "sub": "アイテム / 武器 / 英傑のレンジャーハンズ"
+  },
+  {
+    "id": "item/weapon/detail/0282112be7e558ab4a8a6a52b0c483ba",
+    "label": "マギカシャープール",
+    "sub": "アイテム / 武器 / マギカシャープール"
+  },
+  {
+    "id": "item/weapon/detail/02af2a8ece82ea6bbcf4d99911cf2f8d",
+    "label": "孤高のスナイプダガー",
+    "sub": "アイテム / 武器 / 孤高のスナイプダガー"
+  },
+  {
+    "id": "item/weapon/detail/03dad2146ad351d321905da856b1742d",
+    "label": "フィエルテロッド",
+    "sub": "アイテム / 武器 / フィエルテロッド"
+  },
+  {
+    "id": "item/weapon/detail/043f6097885f52895f5489197e2abb07",
+    "label": "精霊の大杖",
+    "sub": "アイテム / 武器 / 精霊の大杖"
+  },
+  {
+    "id": "item/weapon/detail/06e22dbea062600ab7fc8395fd42a978",
+    "label": "奮起のシュルフトガード",
+    "sub": "アイテム / 武器 / 奮起のシュルフトガード"
+  },
+  {
+    "id": "item/weapon/detail/07c21548b0f58c57c03c9935eecb91f1",
+    "label": "ピュイサンスブレイド",
+    "sub": "アイテム / 武器 / ピュイサンスブレイド"
+  },
+  {
+    "id": "item/weapon/detail/08497b94f07a7f0fd90caedfbff1413f",
+    "label": "暁紅のスティールセイバー",
+    "sub": "アイテム / 武器 / 暁紅のスティールセイバー"
+  },
+  {
+    "id": "item/weapon/detail/0900ccd46fcf4f21570661c8285915a2",
+    "label": "炎王の大杖",
+    "sub": "アイテム / 武器 / 炎王の大杖"
+  },
+  {
+    "id": "item/weapon/detail/098d7159c9da74911a6cedc51f22b430",
+    "label": "エスパドンオブオラージュ",
+    "sub": "アイテム / 武器 / エスパドンオブオラージュ"
+  },
+  {
+    "id": "item/weapon/detail/099df084b6085e0b4c3119127a623305",
+    "label": "暁紅のスティールガード",
+    "sub": "アイテム / 武器 / 暁紅のスティールガード"
+  },
+  {
+    "id": "item/weapon/detail/0ad77afd573bc8d67ca355dcd1b372a5",
+    "label": "ロッドオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ロッドオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/0ae3f52264729572b4aa18097e729af3",
+    "label": "英傑のアサルトソード",
+    "sub": "アイテム / 武器 / 英傑のアサルトソード"
+  },
+  {
+    "id": "item/weapon/detail/0b863a1e2abcc1c6afe16aef4f3b17ab",
+    "label": "暁紅のスティールソード",
+    "sub": "アイテム / 武器 / 暁紅のスティールソード"
+  },
+  {
+    "id": "item/weapon/detail/0cc6bf24aa53e225ec6a9692341af9d8",
+    "label": "孤高のレンジャーロッド",
+    "sub": "アイテム / 武器 / 孤高のレンジャーロッド"
+  },
+  {
+    "id": "item/weapon/detail/0e1d920f9aeab315107b85fd19087d5b",
+    "label": "炎王の魔道弓",
+    "sub": "アイテム / 武器 / 炎王の魔道弓"
+  },
+  {
+    "id": "item/weapon/detail/0eb3679620b05823ccff22839f6842bf",
+    "label": "孤高のスナイプアロウ",
+    "sub": "アイテム / 武器 / 孤高のスナイプアロウ"
+  },
+  {
+    "id": "item/weapon/detail/0fbaef22b571423ac50ba355b8c1c2d3",
+    "label": "孤高のマジックワンズ",
+    "sub": "アイテム / 武器 / 孤高のマジックワンズ"
+  },
+  {
+    "id": "item/weapon/detail/0fef92c97a445d0a18b460f34bee8786",
+    "label": "カユーマルスグリンツ",
+    "sub": "アイテム / 武器 / カユーマルスグリンツ"
+  },
+  {
+    "id": "item/weapon/detail/1027b5980e163e6435b3f41a87a73e78",
+    "label": "奮起のシュルフトダガー",
+    "sub": "アイテム / 武器 / 奮起のシュルフトダガー"
+  },
+  {
+    "id": "item/weapon/detail/10d707be8999143d30983fa1bdd42658",
+    "label": "クラテール",
+    "sub": "アイテム / 武器 / クラテール"
+  },
+  {
+    "id": "item/weapon/detail/115059ee41e3391e2a6eb391e82943ee",
+    "label": "エッジオブアルトゥーラ",
+    "sub": "アイテム / 武器 / エッジオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/1186fe288e1a525ee6d629d009eff399",
+    "label": "ドゥーヴァスウォール",
+    "sub": "アイテム / 武器 / ドゥーヴァスウォール"
+  },
+  {
+    "id": "item/weapon/detail/1363677e27fb74b829a2ab75dcb22ccc",
+    "label": "シールドオブアルトゥーラ",
+    "sub": "アイテム / 武器 / シールドオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/15f6d76a2d32ddd5cb1c65a50222b8a8",
+    "label": "孤高のマジックスタッフ",
+    "sub": "アイテム / 武器 / 孤高のマジックスタッフ"
+  },
+  {
+    "id": "item/weapon/detail/16a64f2936f90462a0739ac8671ee650",
+    "label": "黒砕の槍",
+    "sub": "アイテム / 武器 / 黒砕の槍"
+  },
+  {
+    "id": "item/weapon/detail/18f03346d1a255764c48c02584974bfd",
+    "label": "フォールントゥルース",
+    "sub": "アイテム / 武器 / フォールントゥルース"
+  },
+  {
+    "id": "item/weapon/detail/19d05c61631c889b13cf181fc2761940",
+    "label": "ダガーオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ダガーオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/1b093fd43c2fa87cd2424cb905724a73",
+    "label": "サーベルオブヴァーミリオン",
+    "sub": "アイテム / 武器 / サーベルオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/1b9827fc6a291c987716cca251c47a24",
+    "label": "精霊の魔道篭手",
+    "sub": "アイテム / 武器 / 精霊の魔道篭手"
+  },
+  {
+    "id": "item/weapon/detail/1c4464f9f299b28636034a536b879e19",
+    "label": "孤高のアサルトブレイド",
+    "sub": "アイテム / 武器 / 孤高のアサルトブレイド"
+  },
+  {
+    "id": "item/weapon/detail/1c5d372b58a869820873bbdc10216298",
+    "label": "炎王のダガー",
+    "sub": "アイテム / 武器 / 炎王のダガー"
+  },
+  {
+    "id": "item/weapon/detail/2009068573e6fe3d64be171dc26d6b50",
+    "label": "黒砕の魔道篭手",
+    "sub": "アイテム / 武器 / 黒砕の魔道篭手"
+  },
+  {
+    "id": "item/weapon/detail/206d61b8cbcf2fdacff43eb42ec7aa37",
+    "label": "ディーナーソリフェラム",
+    "sub": "アイテム / 武器 / ディーナーソリフェラム"
+  },
+  {
+    "id": "item/weapon/detail/2109fa191157026e0ea841b1b2642381",
+    "label": "奮起のシュルフトロッド",
+    "sub": "アイテム / 武器 / 奮起のシュルフトロッド"
+  },
+  {
+    "id": "item/weapon/detail/2115d98312678d8d8c834a40d4957241",
+    "label": "奮起のシュルフトブレイド",
+    "sub": "アイテム / 武器 / 奮起のシュルフトブレイド"
+  },
+  {
+    "id": "item/weapon/detail/22778b1caef0e42adb916e70dc98881e",
+    "label": "孤高のレンジャーハンズ",
+    "sub": "アイテム / 武器 / 孤高のレンジャーハンズ"
+  },
+  {
+    "id": "item/weapon/detail/25a6b17b20d735a45939892a993f7f77",
+    "label": "スタッフオブアルトゥーラ",
+    "sub": "アイテム / 武器 / スタッフオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/277f64fc46dd3402158d04422899c234",
+    "label": "白翼の剣",
+    "sub": "アイテム / 武器 / 白翼の剣"
+  },
+  {
+    "id": "item/weapon/detail/29dce341cfc94554ce4bcd5f35f5a5db",
+    "label": "奮起のシュルフトシューター",
+    "sub": "アイテム / 武器 / 奮起のシュルフトシューター"
+  },
+  {
+    "id": "item/weapon/detail/2a0af05b2d5897f37377a5b0d8888578",
+    "label": "孤高のスナイプランス",
+    "sub": "アイテム / 武器 / 孤高のスナイプランス"
+  },
+  {
+    "id": "item/weapon/detail/2a0efb963e87ea59c38af7dc69bb6f58",
+    "label": "白翼のダガー",
+    "sub": "アイテム / 武器 / 白翼のダガー"
+  },
+  {
+    "id": "item/weapon/detail/2ae29c6336255c884745ee9cae8ea3d6",
+    "label": "ケインオブリュミエル",
+    "sub": "アイテム / 武器 / ケインオブリュミエル"
+  },
+  {
+    "id": "item/weapon/detail/2b408461bc5a4e2edc6034876fc918ef",
+    "label": "ブラーヴシールド",
+    "sub": "アイテム / 武器 / ブラーヴシールド"
+  },
+  {
+    "id": "item/weapon/detail/2b7890ea46853411f90d5a9f5ea49a89",
+    "label": "ザールズヴェッセル",
+    "sub": "アイテム / 武器 / ザールズヴェッセル"
+  },
+  {
+    "id": "item/weapon/detail/2c50df6ee4a10e9f0089e7a8d151a5d6",
+    "label": "サジェスワンズ",
+    "sub": "アイテム / 武器 / サジェスワンズ"
+  },
+  {
+    "id": "item/weapon/detail/2dfc6931cdd5129a258be8c7886e1ee8",
+    "label": "エッジオブヴァーミリオン",
+    "sub": "アイテム / 武器 / エッジオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/2f32e240ef5da214d23ba1578c3581fe",
+    "label": "蛮勇のマジックワンズ",
+    "sub": "アイテム / 武器 / 蛮勇のマジックワンズ"
+  },
+  {
+    "id": "item/weapon/detail/2fc0866eb23c6337758f8b01df878c65",
+    "label": "白翼の盾",
+    "sub": "アイテム / 武器 / 白翼の盾"
+  },
+  {
+    "id": "item/weapon/detail/2fc0ff641bc138b352b2b67a881f46e8",
+    "label": "白翼の魔道弓",
+    "sub": "アイテム / 武器 / 白翼の魔道弓"
+  },
+  {
+    "id": "item/weapon/detail/30770d43297eba025ff5fc7085713a99",
+    "label": "イデアルシミター",
+    "sub": "アイテム / 武器 / イデアルシミター"
+  },
+  {
+    "id": "item/weapon/detail/308eb6a0020902769198daabb84702ed",
+    "label": "精霊の弓",
+    "sub": "アイテム / 武器 / 精霊の弓"
+  },
+  {
+    "id": "item/weapon/detail/30e95c23acba70223423ce4362126056",
+    "label": "ガードオブゲイーク",
+    "sub": "アイテム / 武器 / ガードオブゲイーク"
+  },
+  {
+    "id": "item/weapon/detail/32032762be1fb51a9d9556300700298d",
+    "label": "蛮勇のマジックスタッフ",
+    "sub": "アイテム / 武器 / 蛮勇のマジックスタッフ"
+  },
+  {
+    "id": "item/weapon/detail/327c36e325aa455d1246cc5e8784c7ff",
+    "label": "スタッフオブヴァーミリオン",
+    "sub": "アイテム / 武器 / スタッフオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/355df720860e5e879390df7795ff96f8",
+    "label": "ファルザネハガード",
+    "sub": "アイテム / 武器 / ファルザネハガード"
+  },
+  {
+    "id": "item/weapon/detail/35725790e11785f14dbc144df255ba02",
+    "label": "孤高のアサルトシールド",
+    "sub": "アイテム / 武器 / 孤高のアサルトシールド"
+  },
+  {
+    "id": "item/weapon/detail/36a2fcc0b9888b9f881835a81dd43410",
+    "label": "黄金の盾",
+    "sub": "アイテム / 武器 / 黄金の盾"
+  },
+  {
+    "id": "item/weapon/detail/37e493bd8efee18d31311b1a0e977957",
+    "label": "蛮勇のレンジャーハンズ",
+    "sub": "アイテム / 武器 / 蛮勇のレンジャーハンズ"
+  },
+  {
+    "id": "item/weapon/detail/384a94918d328ea036193773585c8235",
+    "label": "ハンズオブクールツ",
+    "sub": "アイテム / 武器 / ハンズオブクールツ"
+  },
+  {
+    "id": "item/weapon/detail/3951f431ec8691ceba1fec539882a223",
+    "label": "ピュルガトワール",
+    "sub": "アイテム / 武器 / ピュルガトワール"
+  },
+  {
+    "id": "item/weapon/detail/39f2e44f2d43e4b2f199cc96455becc0",
+    "label": "黒砕の魔道弓",
+    "sub": "アイテム / 武器 / 黒砕の魔道弓"
+  },
+  {
+    "id": "item/weapon/detail/3a1c6a3910cb4c80eb1499e95b7c7e42",
+    "label": "ギャリープワンズ",
+    "sub": "アイテム / 武器 / ギャリープワンズ"
+  },
+  {
+    "id": "item/weapon/detail/3b83f6e9e77f51f64edc2bd2a5bb07b7",
+    "label": "ユーチェスタッフ",
+    "sub": "アイテム / 武器 / ユーチェスタッフ"
+  },
+  {
+    "id": "item/weapon/detail/3c46d80b140fb0851d714eba643d9e44",
+    "label": "蛮勇のレンジャーウォール",
+    "sub": "アイテム / 武器 / 蛮勇のレンジャーウォール"
+  },
+  {
+    "id": "item/weapon/detail/3d4e39bb33e75467263aed496809da5b",
+    "label": "ブレイドオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ブレイドオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/3e40a651bd1619ddd263a297814e5103",
+    "label": "シャルール",
+    "sub": "アイテム / 武器 / シャルール"
+  },
+  {
+    "id": "item/weapon/detail/3e571e87ec7fc5fbb57410b729fe84df",
+    "label": "クリュエルダガー",
+    "sub": "アイテム / 武器 / クリュエルダガー"
+  },
+  {
+    "id": "item/weapon/detail/3f91ba4c4c10cd38724921a9b67fb6c8",
+    "label": "白翼の杖",
+    "sub": "アイテム / 武器 / 白翼の杖"
+  },
+  {
+    "id": "item/weapon/detail/4088f20cd276e36b986946ad0aa46854",
+    "label": "エクスプロジオン",
+    "sub": "アイテム / 武器 / エクスプロジオン"
+  },
+  {
+    "id": "item/weapon/detail/42a36228f0666572845d572fe7b17301",
+    "label": "白翼の魔道剣",
+    "sub": "アイテム / 武器 / 白翼の魔道剣"
+  },
+  {
+    "id": "item/weapon/detail/434236880bbcf8724749a473a719734f",
+    "label": "ロクサネスヴェール",
+    "sub": "アイテム / 武器 / ロクサネスヴェール"
+  },
+  {
+    "id": "item/weapon/detail/4410b65f9d9d7eed486c4d390ba06d67",
+    "label": "ザルリンドアックス",
+    "sub": "アイテム / 武器 / ザルリンドアックス"
+  },
+  {
+    "id": "item/weapon/detail/4528cdcf6c7505727bc639ec7c2303f1",
+    "label": "パトラートエッジ",
+    "sub": "アイテム / 武器 / パトラートエッジ"
+  },
+  {
+    "id": "item/weapon/detail/460eb931db56adabf6fbce121d8ef481",
+    "label": "蛮勇のスナイプダガー",
+    "sub": "アイテム / 武器 / 蛮勇のスナイプダガー"
+  },
+  {
+    "id": "item/weapon/detail/4889c10e6ba12a6be92b25d99b0e806a",
+    "label": "白翼の大剣",
+    "sub": "アイテム / 武器 / 白翼の大剣"
+  },
+  {
+    "id": "item/weapon/detail/49ba7fa8b5e55f13d0df1887794016ba",
+    "label": "怨嗟のチェインウォール",
+    "sub": "アイテム / 武器 / 怨嗟のチェインウォール"
+  },
+  {
+    "id": "item/weapon/detail/4b690cef4da59268ee784a27eb16677b",
+    "label": "イラーデオブパベーゼ",
+    "sub": "アイテム / 武器 / イラーデオブパベーゼ"
+  },
+  {
+    "id": "item/weapon/detail/4c7db7d17be37a694ea53baa528d61a6",
+    "label": "暁紅のスティールボウ",
+    "sub": "アイテム / 武器 / 暁紅のスティールボウ"
+  },
+  {
+    "id": "item/weapon/detail/4dc13da936ab9ec32d9a8d87c929daa8",
+    "label": "蛮勇のアサルトシールド",
+    "sub": "アイテム / 武器 / 蛮勇のアサルトシールド"
+  },
+  {
+    "id": "item/weapon/detail/4ef69d2e4dae5930948a58daf379aab0",
+    "label": "黄金の槍",
+    "sub": "アイテム / 武器 / 黄金の槍"
+  },
+  {
+    "id": "item/weapon/detail/4fb36d75f460481dd2b62ece88a65c9b",
+    "label": "ランスオブカプラーン",
+    "sub": "アイテム / 武器 / ランスオブカプラーン"
+  },
+  {
+    "id": "item/weapon/detail/507b9a1030ded1659873512996d21b77",
+    "label": "アルティノンソード",
+    "sub": "アイテム / 武器 / アルティノンソード"
+  },
+  {
+    "id": "item/weapon/detail/51b3c1d831528646e99f82d62dde605c",
+    "label": "炎王の魔道篭手",
+    "sub": "アイテム / 武器 / 炎王の魔道篭手"
+  },
+  {
+    "id": "item/weapon/detail/51d9800070e5014e5afbb92796afe8ee",
+    "label": "精霊の大剣",
+    "sub": "アイテム / 武器 / 精霊の大剣"
+  },
+  {
+    "id": "item/weapon/detail/52023e99db6e6c531a0c7bcde05e238e",
+    "label": "ダガーオブオンブル",
+    "sub": "アイテム / 武器 / ダガーオブオンブル"
+  },
+  {
+    "id": "item/weapon/detail/53125a7f61278a4a831ab7e44e3dac01",
+    "label": "暁紅のスティールロッド",
+    "sub": "アイテム / 武器 / 暁紅のスティールロッド"
+  },
+  {
+    "id": "item/weapon/detail/544610d75338dd976515b0753132ec28",
+    "label": "プレザンスウォール",
+    "sub": "アイテム / 武器 / プレザンスウォール"
+  },
+  {
+    "id": "item/weapon/detail/57ac874a4f20dc9ca9405ddfb82b3d45",
+    "label": "怨嗟のアイアングレイブ",
+    "sub": "アイテム / 武器 / 怨嗟のアイアングレイブ"
+  },
+  {
+    "id": "item/weapon/detail/5801a1cdaa5340ae42940d4268c9d40e",
+    "label": "ハンズオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ハンズオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/58a2b6125e040f7f90b8f2480506fa4f",
+    "label": "炎王のロッド",
+    "sub": "アイテム / 武器 / 炎王のロッド"
+  },
+  {
+    "id": "item/weapon/detail/59666d4563ac2db7cae259447b32ba00",
+    "label": "黒砕の盾",
+    "sub": "アイテム / 武器 / 黒砕の盾"
+  },
+  {
+    "id": "item/weapon/detail/5aaa6777ad441acfd2a03cb71ead6e0e",
+    "label": "エピックスソフラーブ",
+    "sub": "アイテム / 武器 / エピックスソフラーブ"
+  },
+  {
+    "id": "item/weapon/detail/5b7d0c0f88b8dc2ab607e052eaa99a4f",
+    "label": "ワンズオブエジデルハ",
+    "sub": "アイテム / 武器 / ワンズオブエジデルハ"
+  },
+  {
+    "id": "item/weapon/detail/5c9d7ab4153905713dcc11ec363342b8",
+    "label": "アルサケスロウズ",
+    "sub": "アイテム / 武器 / アルサケスロウズ"
+  },
+  {
+    "id": "item/weapon/detail/5e9e1643a8b6ca1483ab5a5af93cb2b2",
+    "label": "蛮勇のスナイプアロウ",
+    "sub": "アイテム / 武器 / 蛮勇のスナイプアロウ"
+  },
+  {
+    "id": "item/weapon/detail/6026316fa0b10b5d8c929bbff7c24513",
+    "label": "怨嗟のギロチンエッジ",
+    "sub": "アイテム / 武器 / 怨嗟のギロチンエッジ"
+  },
+  {
+    "id": "item/weapon/detail/602ac4a092fe7dd1a339d9c3a18935e6",
+    "label": "精霊の盾",
+    "sub": "アイテム / 武器 / 精霊の盾"
+  },
+  {
+    "id": "item/weapon/detail/605d822428f07af076cad3713dba6313",
+    "label": "ボウオブトゥルビオン",
+    "sub": "アイテム / 武器 / ボウオブトゥルビオン"
+  },
+  {
+    "id": "item/weapon/detail/613967b615220a6a072488574560ceb7",
+    "label": "黒砕の大剣",
+    "sub": "アイテム / 武器 / 黒砕の大剣"
+  },
+  {
+    "id": "item/weapon/detail/622a24a81a8f5599901fa2667c287f97",
+    "label": "ロッドオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ロッドオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/6239f50f5c76723ec79d00b2428a0fbe",
+    "label": "怨嗟のジュートボウ",
+    "sub": "アイテム / 武器 / 怨嗟のジュートボウ"
+  },
+  {
+    "id": "item/weapon/detail/62a8e9f4ff006271fbe328ca5a625e3a",
+    "label": "黄金の魔道篭手",
+    "sub": "アイテム / 武器 / 黄金の魔道篭手"
+  },
+  {
+    "id": "item/weapon/detail/64d8c40bdd4d4f74388565af5a051874",
+    "label": "ガードオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ガードオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/6537cb52026cb1f0351ef360f3aab9f8",
+    "label": "孤高のレンジャーウォール",
+    "sub": "アイテム / 武器 / 孤高のレンジャーウォール"
+  },
+  {
+    "id": "item/weapon/detail/667a6a8c2f9598d61d15f5511bf7ab87",
+    "label": "スペルオブユラーン",
+    "sub": "アイテム / 武器 / スペルオブユラーン"
+  },
+  {
+    "id": "item/weapon/detail/67195b926b933b04eaca2cd63ffea63a",
+    "label": "奮起のシュルフトシミター",
+    "sub": "アイテム / 武器 / 奮起のシュルフトシミター"
+  },
+  {
+    "id": "item/weapon/detail/679cf4b13a0a9c64795f94ec062ec6fa",
+    "label": "炎王の弓",
+    "sub": "アイテム / 武器 / 炎王の弓"
+  },
+  {
+    "id": "item/weapon/detail/680647a6f6575e34036ee10c1184721c",
+    "label": "ディリーメスピア",
+    "sub": "アイテム / 武器 / ディリーメスピア"
+  },
+  {
+    "id": "item/weapon/detail/683cc640e3a9d4ec332d04f6afb1a0ba",
+    "label": "炎王の剣",
+    "sub": "アイテム / 武器 / 炎王の剣"
+  },
+  {
+    "id": "item/weapon/detail/69ad704ec181bc8b582d798f5579aa8c",
+    "label": "黒砕の杖",
+    "sub": "アイテム / 武器 / 黒砕の杖"
+  },
+  {
+    "id": "item/weapon/detail/69d197f7d11021706cd209b5d737d9a7",
+    "label": "シュブリマシオン",
+    "sub": "アイテム / 武器 / シュブリマシオン"
+  },
+  {
+    "id": "item/weapon/detail/69e9658531a0cd25d6f8631dc6de1dbe",
+    "label": "白翼の大盾",
+    "sub": "アイテム / 武器 / 白翼の大盾"
+  },
+  {
+    "id": "item/weapon/detail/6b56b16b85045f1092ff6bb1baf972f9",
+    "label": "アロウオブアルトゥーラ",
+    "sub": "アイテム / 武器 / アロウオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/6b678e5807a54c4da3ee060bc5451269",
+    "label": "黄金の大剣",
+    "sub": "アイテム / 武器 / 黄金の大剣"
+  },
+  {
+    "id": "item/weapon/detail/6ea6061a0b95cfb2c00df99ef2f38b7d",
+    "label": "サナズスクラマサクス",
+    "sub": "アイテム / 武器 / サナズスクラマサクス"
+  },
+  {
+    "id": "item/weapon/detail/7034bc31245bfa82da0651286884c3d1",
+    "label": "精霊の魔道弓",
+    "sub": "アイテム / 武器 / 精霊の魔道弓"
+  },
+  {
+    "id": "item/weapon/detail/71bca364a2ef3a289e462c81cd3e4537",
+    "label": "エイムオブカールタル",
+    "sub": "アイテム / 武器 / エイムオブカールタル"
+  },
+  {
+    "id": "item/weapon/detail/71d1613cde9ee4ece582fb567d19e2bf",
+    "label": "白翼の大杖",
+    "sub": "アイテム / 武器 / 白翼の大杖"
+  },
+  {
+    "id": "item/weapon/detail/73933e4297057262f60bed53d3595a49",
+    "label": "スタッフオブユノース",
+    "sub": "アイテム / 武器 / スタッフオブユノース"
+  },
+  {
+    "id": "item/weapon/detail/7431bc9340502b2b9b9957bca426580a",
+    "label": "英傑のスナイプランス",
+    "sub": "アイテム / 武器 / 英傑のスナイプランス"
+  },
+  {
+    "id": "item/weapon/detail/74729171b252796f8639eb820061f686",
+    "label": "パッシオンソード",
+    "sub": "アイテム / 武器 / パッシオンソード"
+  },
+  {
+    "id": "item/weapon/detail/748f9d4d31a4214c755a4bd48cbb76fd",
+    "label": "アヴァールガントレット",
+    "sub": "アイテム / 武器 / アヴァールガントレット"
+  },
+  {
+    "id": "item/weapon/detail/7593d8a6eb26196307b9ad6e91293dad",
+    "label": "ジーナスシューター",
+    "sub": "アイテム / 武器 / ジーナスシューター"
+  },
+  {
+    "id": "item/weapon/detail/76a344fe79a5693c2ae2ca6265f01fff",
+    "label": "白翼のロッド",
+    "sub": "アイテム / 武器 / 白翼のロッド"
+  },
+  {
+    "id": "item/weapon/detail/77f96e0e359d50326796ed8dcd2058d3",
+    "label": "怨嗟のソーブレード",
+    "sub": "アイテム / 武器 / 怨嗟のソーブレード"
+  },
+  {
+    "id": "item/weapon/detail/7960135d30a774b84167f831b22c4287",
+    "label": "孤高のレンジャーシミター",
+    "sub": "アイテム / 武器 / 孤高のレンジャーシミター"
+  },
+  {
+    "id": "item/weapon/detail/7980d3f00e1bd369eac1e74ebd633354",
+    "label": "炎王の魔道剣",
+    "sub": "アイテム / 武器 / 炎王の魔道剣"
+  },
+  {
+    "id": "item/weapon/detail/7b529d66b08fc106ae3afaf559ae003b",
+    "label": "アームオブグラース",
+    "sub": "アイテム / 武器 / アームオブグラース"
+  },
+  {
+    "id": "item/weapon/detail/7c4c68c14fa22be6590bcd7053647919",
+    "label": "フォートオブフォンセ",
+    "sub": "アイテム / 武器 / フォートオブフォンセ"
+  },
+  {
+    "id": "item/weapon/detail/7ce092a0d82947be9ea64d33e8446881",
+    "label": "フランム",
+    "sub": "アイテム / 武器 / フランム"
+  },
+  {
+    "id": "item/weapon/detail/7d7095d18b5006cee3792335b4511714",
+    "label": "ルークスガントレット",
+    "sub": "アイテム / 武器 / ルークスガントレット"
+  },
+  {
+    "id": "item/weapon/detail/7f113f748e2ccf33cbb4a5f4d658fd47",
+    "label": "エリュプシオン",
+    "sub": "アイテム / 武器 / エリュプシオン"
+  },
+  {
+    "id": "item/weapon/detail/7fb9d234e33873ce8ce226f750082349",
+    "label": "黒砕のロッド",
+    "sub": "アイテム / 武器 / 黒砕のロッド"
+  },
+  {
+    "id": "item/weapon/detail/81dbbc0e21d5bd372df0c0269f7f9cd4",
+    "label": "奮起のシュルフトソード",
+    "sub": "アイテム / 武器 / 奮起のシュルフトソード"
+  },
+  {
+    "id": "item/weapon/detail/83054fdac29cbbd8360218fa04bf3d0f",
+    "label": "黒砕の魔道剣",
+    "sub": "アイテム / 武器 / 黒砕の魔道剣"
+  },
+  {
+    "id": "item/weapon/detail/830e3d18481129225a7417315ffc7c4d",
+    "label": "孤高のマジックスペル",
+    "sub": "アイテム / 武器 / 孤高のマジックスペル"
+  },
+  {
+    "id": "item/weapon/detail/83657f502662851ad677469c982bec9f",
+    "label": "蛮勇のアサルトソード",
+    "sub": "アイテム / 武器 / 蛮勇のアサルトソード"
+  },
+  {
+    "id": "item/weapon/detail/8381be81c783dd0170bc6bc5400a9b03",
+    "label": "ワンズオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ワンズオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/84d73b70305d28facc2888c6f9cf435c",
+    "label": "怨嗟のキンキーケイン",
+    "sub": "アイテム / 武器 / 怨嗟のキンキーケイン"
+  },
+  {
+    "id": "item/weapon/detail/85f0053542e904f6749e17a5e7cc460f",
+    "label": "暁紅のスティールシールド",
+    "sub": "アイテム / 武器 / 暁紅のスティールシールド"
+  },
+  {
+    "id": "item/weapon/detail/86f8d0eca97616a514faa8b556c20dc7",
+    "label": "スペルスオブティフォン",
+    "sub": "アイテム / 武器 / スペルスオブティフォン"
+  },
+  {
+    "id": "item/weapon/detail/8835e6510bf5d42161e7a0bac66c24f3",
+    "label": "黄金のダガー",
+    "sub": "アイテム / 武器 / 黄金のダガー"
+  },
+  {
+    "id": "item/weapon/detail/8a0035811775001e561e7cc24c568d9f",
+    "label": "アウクシリア",
+    "sub": "アイテム / 武器 / アウクシリア"
+  },
+  {
+    "id": "item/weapon/detail/8cea6c7bb238ad7a2d994edb41bcf866",
+    "label": "シャフナッツセプター",
+    "sub": "アイテム / 武器 / シャフナッツセプター"
+  },
+  {
+    "id": "item/weapon/detail/8d8343014ec0d0727f6c5790fe60d9c8",
+    "label": "ブレスアルダシール",
+    "sub": "アイテム / 武器 / ブレスアルダシール"
+  },
+  {
+    "id": "item/weapon/detail/8e6526813c6621b9376b843192fff15a",
+    "label": "暁紅のスティールシューター",
+    "sub": "アイテム / 武器 / 暁紅のスティールシューター"
+  },
+  {
+    "id": "item/weapon/detail/8e7524eb7f04f93b07140bfc78aa43be",
+    "label": "タラーネフウォール",
+    "sub": "アイテム / 武器 / タラーネフウォール"
+  },
+  {
+    "id": "item/weapon/detail/913f0c728774f658e4e49e88f07fbed0",
+    "label": "フォートオブフィーリ",
+    "sub": "アイテム / 武器 / フォートオブフィーリ"
+  },
+  {
+    "id": "item/weapon/detail/9177de257ca0e5af6cd4e3cf2f74cdda",
+    "label": "英傑のアサルトシールド",
+    "sub": "アイテム / 武器 / 英傑のアサルトシールド"
+  },
+  {
+    "id": "item/weapon/detail/931c67decd5d7ca6c2c2131fc8814212",
+    "label": "ジャリア",
+    "sub": "アイテム / 武器 / ジャリア"
+  },
+  {
+    "id": "item/weapon/detail/96ab254a97aa091e206653fb6c2a847f",
+    "label": "アヴァランシュ",
+    "sub": "アイテム / 武器 / アヴァランシュ"
+  },
+  {
+    "id": "item/weapon/detail/98d3c476b50892db4ae7d47f4cf109fc",
+    "label": "奮起のシュルフトケイン",
+    "sub": "アイテム / 武器 / 奮起のシュルフトケイン"
+  },
+  {
+    "id": "item/weapon/detail/9a4fb5280e4180535ae4bceee68fbce1",
+    "label": "ジェネルースタッフ",
+    "sub": "アイテム / 武器 / ジェネルースタッフ"
+  },
+  {
+    "id": "item/weapon/detail/9b8f540cfcc104f3a06620257f62e38d",
+    "label": "蛮勇のレンジャーロッド",
+    "sub": "アイテム / 武器 / 蛮勇のレンジャーロッド"
+  },
+  {
+    "id": "item/weapon/detail/9f854c6f968b885b1dc864f5c7f00b45",
+    "label": "炎王の大盾",
+    "sub": "アイテム / 武器 / 炎王の大盾"
+  },
+  {
+    "id": "item/weapon/detail/a1c400dd6153a671c94c071c485e7a59",
+    "label": "白翼の魔道篭手",
+    "sub": "アイテム / 武器 / 白翼の魔道篭手"
+  },
+  {
+    "id": "item/weapon/detail/a303434f173ec73cee1b8a900b8e88c0",
+    "label": "デザストル",
+    "sub": "アイテム / 武器 / デザストル"
+  },
+  {
+    "id": "item/weapon/detail/a3bba062aa996660f9f4ce880b772567",
+    "label": "黒砕の剣",
+    "sub": "アイテム / 武器 / 黒砕の剣"
+  },
+  {
+    "id": "item/weapon/detail/a40b7451d798cc3c4378b8ab6486bea0",
+    "label": "奮起のシュルフトアーム",
+    "sub": "アイテム / 武器 / 奮起のシュルフトアーム"
+  },
+  {
+    "id": "item/weapon/detail/a482cf8119e96153286f6a5031dc86ca",
+    "label": "暁紅のスティールケイン",
+    "sub": "アイテム / 武器 / 暁紅のスティールケイン"
+  },
+  {
+    "id": "item/weapon/detail/a4ab0d7561c220a8c0c01913625ae549",
+    "label": "奮起のシュルフトボウ",
+    "sub": "アイテム / 武器 / 奮起のシュルフトボウ"
+  },
+  {
+    "id": "item/weapon/detail/a55b755fec0c5c3777ef7fc8be223adc",
+    "label": "精霊の槍",
+    "sub": "アイテム / 武器 / 精霊の槍"
+  },
+  {
+    "id": "item/weapon/detail/a637444325ac30c7a70d54a9614c8723",
+    "label": "ボウオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ボウオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/a66e0b287ac40497a596d6e76c599985",
+    "label": "ソードオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ソードオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/a681590222e045656057982b8acb254a",
+    "label": "レヴリーシューター",
+    "sub": "アイテム / 武器 / レヴリーシューター"
+  },
+  {
+    "id": "item/weapon/detail/a6904c3ca1effef7e6fc4d4014f0cfe1",
+    "label": "イスカンダルシールス",
+    "sub": "アイテム / 武器 / イスカンダルシールス"
+  },
+  {
+    "id": "item/weapon/detail/a72177c224ce5a50776edcf1c0e3d38c",
+    "label": "炎王の大剣",
+    "sub": "アイテム / 武器 / 炎王の大剣"
+  },
+  {
+    "id": "item/weapon/detail/a72390eec4dd78d62573f9fbb610ae90",
+    "label": "ランスオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ランスオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/a77e8f7244236382de6e711277219c22",
+    "label": "怨嗟のトリスペル",
+    "sub": "アイテム / 武器 / 怨嗟のトリスペル"
+  },
+  {
+    "id": "item/weapon/detail/a7e8d33c0994c993046ad5506a616a5a",
+    "label": "アンスタンボウ",
+    "sub": "アイテム / 武器 / アンスタンボウ"
+  },
+  {
+    "id": "item/weapon/detail/a8189d0e3f862ddd244592330cfe5747",
+    "label": "ランスオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ランスオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/a82932fb4b5681f031e6a5a99a2ec91b",
+    "label": "暁紅のスティールワンズ",
+    "sub": "アイテム / 武器 / 暁紅のスティールワンズ"
+  },
+  {
+    "id": "item/weapon/detail/aa379f7a26e6ce84654ef5c7f1ea5bb1",
+    "label": "ロッドオブエタン",
+    "sub": "アイテム / 武器 / ロッドオブエタン"
+  },
+  {
+    "id": "item/weapon/detail/aa968e3ddba256f76517fcbbc36cd2e0",
+    "label": "孤高のアサルトソード",
+    "sub": "アイテム / 武器 / 孤高のアサルトソード"
+  },
+  {
+    "id": "item/weapon/detail/ab95e844c5b5b782fdc4fa2d5a2d54bb",
+    "label": "精霊の剣",
+    "sub": "アイテム / 武器 / 精霊の剣"
+  },
+  {
+    "id": "item/weapon/detail/ac43304e4ac62d676eb8e9fc75145743",
+    "label": "ボゾールグカルド",
+    "sub": "アイテム / 武器 / ボゾールグカルド"
+  },
+  {
+    "id": "item/weapon/detail/acffc31164f2c9ea565ffada674a3176",
+    "label": "シャムスシューター",
+    "sub": "アイテム / 武器 / シャムスシューター"
+  },
+  {
+    "id": "item/weapon/detail/ad81d3e374569a3e0ac5822617f79620",
+    "label": "蛮勇のアサルトブレイド",
+    "sub": "アイテム / 武器 / 蛮勇のアサルトブレイド"
+  },
+  {
+    "id": "item/weapon/detail/ae9cc7f1cecb16865dd9fb4063c1d63a",
+    "label": "ロスタムスブレイズ",
+    "sub": "アイテム / 武器 / ロスタムスブレイズ"
+  },
+  {
+    "id": "item/weapon/detail/aec8634568f96b5515b65836898788da",
+    "label": "エフォールスピア",
+    "sub": "アイテム / 武器 / エフォールスピア"
+  },
+  {
+    "id": "item/weapon/detail/b03dc7fbd004673c519f45b5f2cb0e05",
+    "label": "暁紅のスティールダガー",
+    "sub": "アイテム / 武器 / 暁紅のスティールダガー"
+  },
+  {
+    "id": "item/weapon/detail/b04ba08bd3b9b8dbc665593d67ea8ea5",
+    "label": "マルヤムロッド",
+    "sub": "アイテム / 武器 / マルヤムロッド"
+  },
+  {
+    "id": "item/weapon/detail/b24e4106e00c97f24c76e3117ab06660",
+    "label": "パベーゼプリュイ",
+    "sub": "アイテム / 武器 / パベーゼプリュイ"
+  },
+  {
+    "id": "item/weapon/detail/b3e2a7e7d24e6c6f447cb68712e618d3",
+    "label": "ヘイズフェリドゥーン",
+    "sub": "アイテム / 武器 / ヘイズフェリドゥーン"
+  },
+  {
+    "id": "item/weapon/detail/b576d0fd67d9d3f796a959878860ef8b",
+    "label": "白翼の弓",
+    "sub": "アイテム / 武器 / 白翼の弓"
+  },
+  {
+    "id": "item/weapon/detail/b6d5649f26b2aa274b679f3521486fec",
+    "label": "暁紅のスティールアーム",
+    "sub": "アイテム / 武器 / 暁紅のスティールアーム"
+  },
+  {
+    "id": "item/weapon/detail/b743b0dda1b0e923623c90cfc8127cde",
+    "label": "英傑のアサルトブレイド",
+    "sub": "アイテム / 武器 / 英傑のアサルトブレイド"
+  },
+  {
+    "id": "item/weapon/detail/b85d42eddd7d349527e273b47a824e21",
+    "label": "英傑のマジックワンズ",
+    "sub": "アイテム / 武器 / 英傑のマジックワンズ"
+  },
+  {
+    "id": "item/weapon/detail/ba8397dfca395ab9c9d85783f029dc7e",
+    "label": "英傑のレンジャーウォール",
+    "sub": "アイテム / 武器 / 英傑のレンジャーウォール"
+  },
+  {
+    "id": "item/weapon/detail/bce0b525ab9f6fe35e205d9aa72f7b15",
+    "label": "ワンズオブラメール",
+    "sub": "アイテム / 武器 / ワンズオブラメール"
+  },
+  {
+    "id": "item/weapon/detail/bdb5c45375ae4a64eda9cf4c7a9b3269",
+    "label": "黄金の剣",
+    "sub": "アイテム / 武器 / 黄金の剣"
+  },
+  {
+    "id": "item/weapon/detail/c03ef24c888fe8f4ab62bbb102b0f634",
+    "label": "サイフオブアルトゥーラ",
+    "sub": "アイテム / 武器 / サイフオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/c2920b9f6ff40d7fb28a5d31f1345af8",
+    "label": "怨嗟のレリーフシールド",
+    "sub": "アイテム / 武器 / 怨嗟のレリーフシールド"
+  },
+  {
+    "id": "item/weapon/detail/c6ce924128215b4bcb10881957b5c5be",
+    "label": "黒砕のダガー",
+    "sub": "アイテム / 武器 / 黒砕のダガー"
+  },
+  {
+    "id": "item/weapon/detail/c9b8923044260a963fe593be36bb6324",
+    "label": "精霊のダガー",
+    "sub": "アイテム / 武器 / 精霊のダガー"
+  },
+  {
+    "id": "item/weapon/detail/ca64bf817777fceee073594afccf5892",
+    "label": "蛮勇のレンジャーシミター",
+    "sub": "アイテム / 武器 / 蛮勇のレンジャーシミター"
+  },
+  {
+    "id": "item/weapon/detail/ca9a9c11e032749892b25c7080c0e87f",
+    "label": "フランベルジュオブグレール",
+    "sub": "アイテム / 武器 / フランベルジュオブグレール"
+  },
+  {
+    "id": "item/weapon/detail/cc587d78a91902e322c2fe3c851584f0",
+    "label": "蛮勇のマジックスペル",
+    "sub": "アイテム / 武器 / 蛮勇のマジックスペル"
+  },
+  {
+    "id": "item/weapon/detail/cc822113e4310a779b14e10e7e59a094",
+    "label": "ブレイドオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ブレイドオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/cd9a764028808ee899dd050d91f2ab1a",
+    "label": "レイピアオブデェーヴェ",
+    "sub": "アイテム / 武器 / レイピアオブデェーヴェ"
+  },
+  {
+    "id": "item/weapon/detail/cf04dd938e13ebdb4980e83394c8ecb6",
+    "label": "エッジオブアスラーン",
+    "sub": "アイテム / 武器 / エッジオブアスラーン"
+  },
+  {
+    "id": "item/weapon/detail/cf1c0c5ce623a0dbed611dfe66637ee5",
+    "label": "英傑のスナイプアロウ",
+    "sub": "アイテム / 武器 / 英傑のスナイプアロウ"
+  },
+  {
+    "id": "item/weapon/detail/cf4172a522787eeab04450765f20ba01",
+    "label": "ジャムシードダート",
+    "sub": "アイテム / 武器 / ジャムシードダート"
+  },
+  {
+    "id": "item/weapon/detail/cf42f95d8a4532bf2e8db0e9f0302e50",
+    "label": "奮起のシュルフトスピア",
+    "sub": "アイテム / 武器 / 奮起のシュルフトスピア"
+  },
+  {
+    "id": "item/weapon/detail/cf5e51f06e7f13bd79f10e751b990804",
+    "label": "スペルオブアルトゥーラ",
+    "sub": "アイテム / 武器 / スペルオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/d0f2a819947390492dacda6790868162",
+    "label": "黄金の大杖",
+    "sub": "アイテム / 武器 / 黄金の大杖"
+  },
+  {
+    "id": "item/weapon/detail/d1baa3d8ac555baf18d21f955ba81344",
+    "label": "黄金のロッド",
+    "sub": "アイテム / 武器 / 黄金のロッド"
+  },
+  {
+    "id": "item/weapon/detail/d40851a23c3a76a2f8a29eb638b9d7c2",
+    "label": "ブレッシュオブエクレール",
+    "sub": "アイテム / 武器 / ブレッシュオブエクレール"
+  },
+  {
+    "id": "item/weapon/detail/d50e7f3cd41676359fe330642704659b",
+    "label": "黒砕の大杖",
+    "sub": "アイテム / 武器 / 黒砕の大杖"
+  },
+  {
+    "id": "item/weapon/detail/d512cb464b334a64b65983081c37bec0",
+    "label": "炎王の盾",
+    "sub": "アイテム / 武器 / 炎王の盾"
+  },
+  {
+    "id": "item/weapon/detail/d5b1f7ec0acc907e1a3f90ca51567f27",
+    "label": "スペルオブヴァーミリオン",
+    "sub": "アイテム / 武器 / スペルオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/d6451e6d2cf71f3a509ba0c1a7803a80",
+    "label": "英傑のマジックスタッフ",
+    "sub": "アイテム / 武器 / 英傑のマジックスタッフ"
+  },
+  {
+    "id": "item/weapon/detail/d6f127901ded534df09bf26e68145674",
+    "label": "サイスフーシャング",
+    "sub": "アイテム / 武器 / サイスフーシャング"
+  },
+  {
+    "id": "item/weapon/detail/d7ae5819a99ac08db66d0a22d2bb7543",
+    "label": "黄金の魔道弓",
+    "sub": "アイテム / 武器 / 黄金の魔道弓"
+  },
+  {
+    "id": "item/weapon/detail/d7c63615819a27ba134e9f2699030ff4",
+    "label": "フィラーシュブレイド",
+    "sub": "アイテム / 武器 / フィラーシュブレイド"
+  },
+  {
+    "id": "item/weapon/detail/d7ce003ffe2110d10debfbff891b36e1",
+    "label": "アンフェール",
+    "sub": "アイテム / 武器 / アンフェール"
+  },
+  {
+    "id": "item/weapon/detail/d8c01dd527195436f049144f8502cc47",
+    "label": "英傑のレンジャーロッド",
+    "sub": "アイテム / 武器 / 英傑のレンジャーロッド"
+  },
+  {
+    "id": "item/weapon/detail/da0eb634fae868bf9db16979679814cf",
+    "label": "英傑のレンジャーシミター",
+    "sub": "アイテム / 武器 / 英傑のレンジャーシミター"
+  },
+  {
+    "id": "item/weapon/detail/da2da2ac16f0cfc55caeeb863734ce86",
+    "label": "アーフェトバジラール",
+    "sub": "アイテム / 武器 / アーフェトバジラール"
+  },
+  {
+    "id": "item/weapon/detail/dc3931e9fcf68e79755f7b9bdd7be453",
+    "label": "白翼の槍",
+    "sub": "アイテム / 武器 / 白翼の槍"
+  },
+  {
+    "id": "item/weapon/detail/dd0d834bad131eb6204254ee376401bd",
+    "label": "トーチオブホロース",
+    "sub": "アイテム / 武器 / トーチオブホロース"
+  },
+  {
+    "id": "item/weapon/detail/dd1c8c1eb1b2c8a5669a0e4d22e384d7",
+    "label": "英傑のスナイプダガー",
+    "sub": "アイテム / 武器 / 英傑のスナイプダガー"
+  },
+  {
+    "id": "item/weapon/detail/deee6e7e99178552ebbffb44304f2a42",
+    "label": "怨嗟のスピネルアーム",
+    "sub": "アイテム / 武器 / 怨嗟のスピネルアーム"
+  },
+  {
+    "id": "item/weapon/detail/df498a1ed71ee3c375e0969afb4b9ac9",
+    "label": "ワンズオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ワンズオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/e0905b6275cab6c0d8ebe25f1bbbd9de",
+    "label": "イスィークロッド",
+    "sub": "アイテム / 武器 / イスィークロッド"
+  },
+  {
+    "id": "item/weapon/detail/e0d2f2e49109523d5926491644e23b0c",
+    "label": "フュネーリボウ",
+    "sub": "アイテム / 武器 / フュネーリボウ"
+  },
+  {
+    "id": "item/weapon/detail/e19809e86b1509a51d77e8824c163cbe",
+    "label": "精霊の大盾",
+    "sub": "アイテム / 武器 / 精霊の大盾"
+  },
+  {
+    "id": "item/weapon/detail/e1def3c0ea7e52788ae6b8921d27303b",
+    "label": "精霊の魔道剣",
+    "sub": "アイテム / 武器 / 精霊の魔道剣"
+  },
+  {
+    "id": "item/weapon/detail/e2ca2ec86f28915fab5370a0d4aaa3df",
+    "label": "ショレハブレイド",
+    "sub": "アイテム / 武器 / ショレハブレイド"
+  },
+  {
+    "id": "item/weapon/detail/e2dd52776dbb00eb5c12b1bc9fe52f1b",
+    "label": "怨嗟のバスタードソード",
+    "sub": "アイテム / 武器 / 怨嗟のバスタードソード"
+  },
+  {
+    "id": "item/weapon/detail/e40400a5d6f1a481325c5505d54ae6f7",
+    "label": "蛮勇のスナイプランス",
+    "sub": "アイテム / 武器 / 蛮勇のスナイプランス"
+  },
+  {
+    "id": "item/weapon/detail/e4e9c1fc1c4ab062a24456495b54198e",
+    "label": "精霊の杖",
+    "sub": "アイテム / 武器 / 精霊の杖"
+  },
+  {
+    "id": "item/weapon/detail/e51920b6714fa80a0df1730cfa4d06f1",
+    "label": "ウォールオブアルトゥーラ",
+    "sub": "アイテム / 武器 / ウォールオブアルトゥーラ"
+  },
+  {
+    "id": "item/weapon/detail/e6ffdbd7eeeb115d1e87be600ee7a93c",
+    "label": "黄金の杖",
+    "sub": "アイテム / 武器 / 黄金の杖"
+  },
+  {
+    "id": "item/weapon/detail/e7717ded48cebc5fa7329163815d1428",
+    "label": "黒砕の弓",
+    "sub": "アイテム / 武器 / 黒砕の弓"
+  },
+  {
+    "id": "item/weapon/detail/e9887eadf1a728934a9bf29f7af97e76",
+    "label": "精霊のロッド",
+    "sub": "アイテム / 武器 / 精霊のロッド"
+  },
+  {
+    "id": "item/weapon/detail/eb02e4869d2fe52b8b52c49dd8401d80",
+    "label": "怨嗟のスフェーンワンズ",
+    "sub": "アイテム / 武器 / 怨嗟のスフェーンワンズ"
+  },
+  {
+    "id": "item/weapon/detail/ebbc9eb2cd6bc21f342c40ec5a8c88a6",
+    "label": "暁紅のスティールエッジ",
+    "sub": "アイテム / 武器 / 暁紅のスティールエッジ"
+  },
+  {
+    "id": "item/weapon/detail/ebc6bd0828f9f87b35aa66d1809ae2a4",
+    "label": "クリスウラガン",
+    "sub": "アイテム / 武器 / クリスウラガン"
+  },
+  {
+    "id": "item/weapon/detail/ed6a7722bdd7a3812b72c14c04eaf2d8",
+    "label": "黒砕の大盾",
+    "sub": "アイテム / 武器 / 黒砕の大盾"
+  },
+  {
+    "id": "item/weapon/detail/edef8752016bdffa454bdb06f7710459",
+    "label": "英傑のマジックスペル",
+    "sub": "アイテム / 武器 / 英傑のマジックスペル"
+  },
+  {
+    "id": "item/weapon/detail/ee1b4d6a8af652a2b581c6843c81e1de",
+    "label": "炎王の杖",
+    "sub": "アイテム / 武器 / 炎王の杖"
+  },
+  {
+    "id": "item/weapon/detail/ee45be91832619de4b285ec6489b3f27",
+    "label": "ウォールオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ウォールオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/f07b247d182ce0a55ec4071134fdda8c",
+    "label": "ロシュニボウ",
+    "sub": "アイテム / 武器 / ロシュニボウ"
+  },
+  {
+    "id": "item/weapon/detail/f1870780e4fec766811a99cab70280d8",
+    "label": "ハンズオブヴァーミリオン",
+    "sub": "アイテム / 武器 / ハンズオブヴァーミリオン"
+  },
+  {
+    "id": "item/weapon/detail/f1da73a59896946e09f38b78a0c8a796",
+    "label": "炎王の槍",
+    "sub": "アイテム / 武器 / 炎王の槍"
+  },
+  {
+    "id": "item/weapon/detail/f213147eb0f735380e63ded54b09fd80",
+    "label": "奮起のシュルフトシールド",
+    "sub": "アイテム / 武器 / 奮起のシュルフトシールド"
+  },
+  {
+    "id": "item/weapon/detail/f2b127feb87663ba97522331a81d4046",
+    "label": "黄金の弓",
+    "sub": "アイテム / 武器 / 黄金の弓"
+  },
+  {
+    "id": "item/weapon/detail/f3548256a34bd0b3de87a02868a1844a",
+    "label": "黄金の大盾",
+    "sub": "アイテム / 武器 / 黄金の大盾"
+  },
+  {
+    "id": "item/weapon/detail/f3808e2bf9735b90066ee1e035ad3ae7",
+    "label": "暁紅のスティールランス",
+    "sub": "アイテム / 武器 / 暁紅のスティールランス"
+  },
+  {
+    "id": "item/weapon/detail/f6dc2de5c4b8293ea699fa0b06ac7d45",
+    "label": "デルバルワンズ",
+    "sub": "アイテム / 武器 / デルバルワンズ"
+  },
+  {
+    "id": "item/weapon/detail/f8d79e787708507c851b1448faf60de2",
+    "label": "ダガーオブヴァシャーク",
+    "sub": "アイテム / 武器 / ダガーオブヴァシャーク"
+  },
+  {
+    "id": "item/weapon/detail/f9884a43dd78f35f1d61c886d8cea716",
+    "label": "黄金の魔道剣",
+    "sub": "アイテム / 武器 / 黄金の魔道剣"
+  },
+  {
+    "id": "item/weapon/detail/fbb4e11d04f58fcfa46c242eccf0fa26",
+    "label": "ヴォルカン",
+    "sub": "アイテム / 武器 / ヴォルカン"
+  },
+  {
+    "id": "item/weapon/detail/fc726ed9f543f6fec85fa3ea54b7f7ec",
+    "label": "怨嗟のスパイクメイス",
+    "sub": "アイテム / 武器 / 怨嗟のスパイクメイス"
+  },
+  {
+    "id": "item/weapon/detail/fd0e69b7ecff3ec4cec3082ff61755e6",
+    "label": "セターレフガントレット",
+    "sub": "アイテム / 武器 / セターレフガントレット"
+  },
+  {
+    "id": "item/weapon/detail/fd98715f65b5fd81fed9cf86a25f7c97",
+    "label": "エヴァポラシオン",
+    "sub": "アイテム / 武器 / エヴァポラシオン"
+  },
+  {
+    "id": "item/weapon/detail/fffe25cf765db0d0446cebfeec2fe062",
+    "label": "怨嗟のマラカイトロッド",
+    "sub": "アイテム / 武器 / 怨嗟のマラカイトロッド"
+  },
+  {
+    "id": "item/weapon/gauntlet",
+    "label": "魔道篭手",
+    "sub": "アイテム / 武器 / 魔道篭手"
+  },
+  {
+    "id": "item/weapon/handsword",
+    "label": "片手剣",
+    "sub": "アイテム / 武器 / 片手剣"
+  },
+  {
+    "id": "item/weapon/largeshield",
+    "label": "大盾",
+    "sub": "アイテム / 武器 / 大盾"
+  },
+  {
+    "id": "item/weapon/largestaff",
+    "label": "大杖",
+    "sub": "アイテム / 武器 / 大杖"
+  },
+  {
+    "id": "item/weapon/largesword",
+    "label": "大剣",
+    "sub": "アイテム / 武器 / 大剣"
+  },
+  {
+    "id": "item/weapon/magicbow",
+    "label": "魔道弓",
+    "sub": "アイテム / 武器 / 魔道弓"
+  },
+  {
+    "id": "item/weapon/magicsword",
+    "label": "魔道剣",
+    "sub": "アイテム / 武器 / 魔道剣"
+  },
+  {
+    "id": "item/weapon/rod",
+    "label": "ロッド",
+    "sub": "アイテム / 武器 / ロッド"
+  },
+  {
+    "id": "item/weapon/shield",
+    "label": "盾",
+    "sub": "アイテム / 武器 / 盾"
+  },
+  {
+    "id": "item/weapon/spear",
+    "label": "精霊槍",
+    "sub": "アイテム / 武器 / 精霊槍"
+  },
+  {
+    "id": "item/weapon/staff",
+    "label": "杖",
+    "sub": "アイテム / 武器 / 杖"
+  },
+  {
+    "id": "quest/list",
+    "label": "一覧で探す",
+    "sub": "ワールドクエスト / 一覧で探す"
+  },
+  {
+    "id": "quest/reward",
+    "label": "報酬から探す",
+    "sub": "ワールドクエスト / 報酬から探す"
+  },
+  {
+    "id": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0",
+    "label": "Ukon Uncini",
+    "sub": "スクリーンショット / ギャラリー / Ukon Uncini"
+  },
+  {
+    "id": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19",
+    "label": "Hamachi Hachi: 「聞いてくれる、久々にエンドコンテンツにタンクで行ったら敵の攻撃じゃあなく落下し",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 「聞いてくれる、久々にエンドコンテンツにタンクで行ったら敵の攻撃じゃあなく落下し"
+  },
+  {
+    "id": "ss/detail/121103",
+    "label": "Puuko Yamada",
+    "sub": "スクリーンショット / ギャラリー / Puuko Yamada"
+  },
+  {
+    "id": "ss/detail/127080",
+    "label": "Toffy Apple: 雨宿り",
+    "sub": "スクリーンショット / ギャラリー / Toffy Apple: 雨宿り"
+  },
+  {
+    "id": "ss/detail/149499",
+    "label": "Huuka Familia: オークの体育座り",
+    "sub": "スクリーンショット / ギャラリー / Huuka Familia: オークの体育座り"
+  },
+  {
+    "id": "ss/detail/149791",
+    "label": "Rice Ohmori: ひとりぼっちのお誕生日",
+    "sub": "スクリーンショット / ギャラリー / Rice Ohmori: ひとりぼっちのお誕生日"
+  },
+  {
+    "id": "ss/detail/150093",
+    "label": "Migogi Hatano: グリッテン防衛戦隊！！",
+    "sub": "スクリーンショット / ギャラリー / Migogi Hatano: グリッテン防衛戦隊！！"
+  },
+  {
+    "id": "ss/detail/204673",
+    "label": "Hamachi Hachi: いくつ夜を越えれば 涙は強さになる",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: いくつ夜を越えれば 涙は強さになる"
+  },
+  {
+    "id": "ss/detail/211615",
+    "label": "Hamachi Hachi: 「マスター、女の子にはもっと優しく接してあげなきゃ」「待ってこいつメスなの」",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 「マスター、女の子にはもっと優しく接してあげなきゃ」「待ってこいつメスなの」"
+  },
+  {
+    "id": "ss/detail/216984",
+    "label": "Hamachi Hachi: 僕は 罪と咎を、この胸に抱きましょう",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 僕は 罪と咎を、この胸に抱きましょう"
+  },
+  {
+    "id": "ss/detail/219448",
+    "label": "Hamachi Hachi: 岸○メル先生増殖",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 岸○メル先生増殖"
+  },
+  {
+    "id": "ss/detail/220081",
+    "label": "Hamachi Hachi: 「ねえちょっと見てオレ今超カッコよく凍ってない？！」「いつもそんなことしてるから",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 「ねえちょっと見てオレ今超カッコよく凍ってない？！」「いつもそんなことしてるから"
+  },
+  {
+    "id": "ss/detail/220410",
+    "label": "Hamachi Hachi: またレスタニアがにぎやかになりますね",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: またレスタニアがにぎやかになりますね"
+  },
+  {
+    "id": "ss/detail/228816",
+    "label": "Hamachi Hachi: 明けましておめでとうございます！ メルゴダで、初日の出を拝む覚者様多いのではない",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 明けましておめでとうございます！ メルゴダで、初日の出を拝む覚者様多いのではない"
+  },
+  {
+    "id": "ss/detail/230655",
+    "label": "Tess Valsion: コラボ装備でもう1枚～",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: コラボ装備でもう1枚～"
+  },
+  {
+    "id": "ss/detail/233884",
+    "label": "Hamachi Hachi: 皆さん お元気ですか 私は 光の戦士として 生きています",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 皆さん お元気ですか 私は 光の戦士として 生きています"
+  },
+  {
+    "id": "ss/detail/246626",
+    "label": "Tess Valsion: 前垂れ系胴鎧のロマン無限大…。",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 前垂れ系胴鎧のロマン無限大…。"
+  },
+  {
+    "id": "ss/detail/247107",
+    "label": "Tess Valsion: 黒ケミスト('ω')",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 黒ケミスト('ω')"
+  },
+  {
+    "id": "ss/detail/247867",
+    "label": "Tess Valsion: ( ˘ω˘ )",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: ( ˘ω˘ )"
+  },
+  {
+    "id": "ss/detail/248178",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
+  },
+  {
+    "id": "ss/detail/259093",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
+  },
+  {
+    "id": "ss/detail/260847",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
+  },
+  {
+    "id": "ss/detail/268188",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
+  },
+  {
+    "id": "ss/detail/274974",
+    "label": "Tess Valsion: 推しカプです",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 推しカプです"
+  },
+  {
+    "id": "ss/detail/275418",
+    "label": "Hamachi Hachi: 長くは続かないとは思っていたものの、いざその時が来るとなると・・ポーンと共にシリ",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 長くは続かないとは思っていたものの、いざその時が来るとなると・・ポーンと共にシリ"
+  },
+  {
+    "id": "ss/detail/276218",
+    "label": "Hamachi Hachi: 「聞いてくれる、久々にエンドコンテンツにタンクで行ったら敵の攻撃じゃあなく落下し",
+    "sub": "スクリーンショット / ギャラリー / Hamachi Hachi: 「聞いてくれる、久々にエンドコンテンツにタンクで行ったら敵の攻撃じゃあなく落下し"
+  },
+  {
+    "id": "ss/detail/276339",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
+  },
+  {
+    "id": "ss/detail/276794",
+    "label": "Tess Valsion: 推しカプです",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 推しカプです"
+  },
+  {
+    "id": "ss/detail/277866",
+    "label": "Tess Valsion: ラストサマー！思い出作り！",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: ラストサマー！思い出作り！"
+  },
+  {
+    "id": "ss/detail/277995",
+    "label": "Ggggg Jigonsu",
+    "sub": "スクリーンショット / ギャラリー / Ggggg Jigonsu"
+  },
+  {
+    "id": "ss/detail/277999",
+    "label": "Marsh Deckard",
+    "sub": "スクリーンショット / ギャラリー / Marsh Deckard"
+  },
+  {
+    "id": "ss/detail/278010",
+    "label": "Ryo Nanase: Ryo「世界は五大竜の力で守られてる――だが、黒竜の竜力は継承される事なく、消滅",
+    "sub": "スクリーンショット / ギャラリー / Ryo Nanase: Ryo「世界は五大竜の力で守られてる――だが、黒竜の竜力は継承される事なく、消滅"
+  },
+  {
+    "id": "ss/detail/278014",
+    "label": "Tess Valsion: 海デートと言えば白いワンピース…",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 海デートと言えば白いワンピース…"
+  },
+  {
+    "id": "ss/detail/278019",
+    "label": "Hagen Shine",
+    "sub": "スクリーンショット / ギャラリー / Hagen Shine"
+  },
+  {
+    "id": "ss/detail/278029",
+    "label": "Volg Wanagar: 数多いポーンの中より私を選び 指名くださったこのご恩ーー！！ くうぅぅぅ！！あり",
+    "sub": "スクリーンショット / ギャラリー / Volg Wanagar: 数多いポーンの中より私を選び 指名くださったこのご恩ーー！！ くうぅぅぅ！！あり"
+  },
+  {
+    "id": "ss/detail/278030",
+    "label": "Cynthia Strain: おそくなりましたが、運営様ありがとうございます～ポーンさんと一緒にビーチを満喫し",
+    "sub": "スクリーンショット / ギャラリー / Cynthia Strain: おそくなりましたが、運営様ありがとうございます～ポーンさんと一緒にビーチを満喫し"
+  },
+  {
+    "id": "ss/detail/278032",
+    "label": "Road Light: ヴォルカニック装備の注文が出来上がりました♪",
+    "sub": "スクリーンショット / ギャラリー / Road Light: ヴォルカニック装備の注文が出来上がりました♪"
+  },
+  {
+    "id": "ss/detail/278336",
+    "label": "Tess Valsion: 交わす言葉、二人だけの秘密。",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 交わす言葉、二人だけの秘密。"
+  },
+  {
+    "id": "ss/detail/278728",
+    "label": "Tess Valsion: レスタニア・ラストサマー。最後のブリビデート…。",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: レスタニア・ラストサマー。最後のブリビデート…。"
+  },
+  {
+    "id": "ss/detail/278968",
+    "label": "Tess Valsion: 今日は家デートです",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion: 今日は家デートです"
+  },
+  {
+    "id": "ss/detail/280211",
+    "label": "Shalla Bal: 「ほんとマスターは１号ちゃんに甘々ね」「ええ、でも…覚者さまは私がこの姿になって",
+    "sub": "スクリーンショット / ギャラリー / Shalla Bal: 「ほんとマスターは１号ちゃんに甘々ね」「ええ、でも…覚者さまは私がこの姿になって"
+  },
+  {
+    "id": "ss/detail/280215",
+    "label": "Volg Wanagar: 時は止まってくれませんが、たまに自室でゆっくりしてます。",
+    "sub": "スクリーンショット / ギャラリー / Volg Wanagar: 時は止まってくれませんが、たまに自室でゆっくりしてます。"
+  },
+  {
+    "id": "ss/detail/280221",
+    "label": "Owari Ichinose: @45 偽ネカ「前回は@114。随分と間が空きましたね。」覚者「う～ん、幻の水竜",
+    "sub": "スクリーンショット / ギャラリー / Owari Ichinose: @45 偽ネカ「前回は@114。随分と間が空きましたね。」覚者「う～ん、幻の水竜"
+  },
+  {
+    "id": "ss/gallery",
+    "label": "ギャラリー",
+    "sub": "スクリーンショット / ギャラリー"
+  },
+  {
+    "id": "index",
+    "label": "トップ",
+    "sub": ""
+  }
+]

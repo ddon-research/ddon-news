@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+/*
+ *
+ *   parts.form.css
+ *
+ * ・_parts_form_seach
+ *
+*/
+
+/*================================================================================================*/
+
+/*
+ *
+ * $_parts_form_seach
+ *
+ *
+*/
+._parts_form_seach{
+}
+
+	._parts_form_seach input[type="text"]{
+		height:22px;
+		width:160px;
+		font-size:14px;
+		border-radius:4px;
+		box-shadow:0;
+		-webkit-appearance:none;
+		border:1px solid #c6c1c1;
+		background:#fff;
+		-webkit-transition-property: all;
+		-webkit-transition-duration: 0.2s;
+		-webkit-transition-timing-function: linear;
+		transition-property: all;
+		transition-duration: 0.2;
+		transition-timing-function: linear;
+	}
+	._parts_form_seach input[type="text"]:focus{
+		width:300px;
+	}
