@@ -277,8 +277,9 @@ export default function DocItemLayout({ children }) {
     if (!root) return undefined;
     let cancelled = false;
     const cleanups = [];
-    const baseUrl = siteConfig.baseUrl || '/ddon-news/';
-    const docPrefix = locale === 'en' ? `${baseUrl}en/` : baseUrl;
+    const rawBase = siteConfig.baseUrl || '/ddon-news/';
+    const baseUrl = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+    const docPrefix = locale === 'en' && !baseUrl.endsWith('/en/') ? `${baseUrl}en/` : baseUrl;
     const itemsUrl = locale === 'en' ? `${baseUrl}items-catalog.en.json` : `${baseUrl}items-catalog.json`;
     const ssUrl = locale === 'en' ? `${baseUrl}ss-catalog.en.json` : `${baseUrl}ss-catalog.json`;
 
@@ -297,7 +298,7 @@ export default function DocItemLayout({ children }) {
       // Snapshot original pre-rendered DOM panels so unarchived detail links remain intact
       const domRecords = [...resultBody.querySelectorAll('._parts_ui_itemPanel')].map((el, idx) => {
         const href = el.querySelector('a')?.getAttribute('href') || '';
-        const idMatch = /(item\/[^/?#]+)$/.exec(href);
+        const idMatch = /(item\/[^?#]+?)(?:\/)?(?:[?#]|$)/.exec(href);
         const rankText = el.querySelector('.item_lv_rank')?.textContent || '';
         const rm = /\d+/.exec(rankText);
         return {
