@@ -1505,6 +1505,11 @@
     "sub": "アイテム / 素材 / 目玉石"
   },
   {
+    "id": "item/material/detail/3485bd03e97a062e1210d3d0369bca70",
+    "label": "封結印のクレスト",
+    "sub": "アイテム / 素材 / 封結印のクレスト"
+  },
+  {
     "id": "item/material/detail/34d645f23960622b8f5cd45a0888e8a8",
     "label": "水彫りの未鑑定装具【兵】",
     "sub": "アイテム / 素材 / 水彫りの未鑑定装具【兵】"
@@ -1710,6 +1715,11 @@
     "sub": "アイテム / 素材 / 闇加護のクレスト・改"
   },
   {
+    "id": "item/material/detail/4af91ef751b9e1433104b09c7d4b443c",
+    "label": "竜族討ちのクレスト４",
+    "sub": "アイテム / 素材 / 竜族討ちのクレスト４"
+  },
+  {
     "id": "item/material/detail/4c06884a4375aa21117269bbcb6bbfde",
     "label": "特級香木",
     "sub": "アイテム / 素材 / 特級香木"
@@ -1883,6 +1893,11 @@
     "id": "item/material/detail/60f3e832a59dd8adac4233b0d4fa171a",
     "label": "炎熱のトカゲ皮",
     "sub": "アイテム / 素材 / 炎熱のトカゲ皮"
+  },
+  {
+    "id": "item/material/detail/61c92bafa522fa0eaa2f9f4d71631140",
+    "label": "翼紋のリングプレート",
+    "sub": "アイテム / 素材 / 翼紋のリングプレート"
   },
   {
     "id": "item/material/detail/622ffe6f19fdbce4aa8cefb736c85a5c",
@@ -2330,6 +2345,11 @@
     "sub": "アイテム / 素材 / 絶水のクレスト・改"
   },
   {
+    "id": "item/material/detail/964c1b63ef64f3ad8d20f95face5c26d",
+    "label": "竜族討ちのクレスト",
+    "sub": "アイテム / 素材 / 竜族討ちのクレスト"
+  },
+  {
     "id": "item/material/detail/96de01662e45ed4568931735f593079a",
     "label": "骨片砂",
     "sub": "アイテム / 素材 / 骨片砂"
@@ -2673,6 +2693,11 @@
     "id": "item/material/detail/b9ef467ef50edcc431a600597bfdbf9c",
     "label": "白銀の目玉石",
     "sub": "アイテム / 素材 / 白銀の目玉石"
+  },
+  {
+    "id": "item/material/detail/ba5a75347a8a6a2355e166d07c9a972d",
+    "label": "メドゥーサの蛇髪",
+    "sub": "アイテム / 素材 / メドゥーサの蛇髪"
   },
   {
     "id": "item/material/detail/bb737ac35f0248414e33e2b77cb024e0",
@@ -3168,6 +3193,11 @@
     "id": "item/material/detail/f2842d72dd5c028a7e04bd934ad4b87d",
     "label": "突風の特質錬石",
     "sub": "アイテム / 素材 / 突風の特質錬石"
+  },
+  {
+    "id": "item/material/detail/f290a9461ff4d527e44bb2a927bdbc50",
+    "label": "ズールの大角",
+    "sub": "アイテム / 素材 / ズールの大角"
   },
   {
     "id": "item/material/detail/f383c55663a53769625dad248299a89c",
@@ -4893,6 +4923,11 @@
     "id": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0",
     "label": "Ukon Uncini",
     "sub": "スクリーンショット / ギャラリー / Ukon Uncini"
+  },
+  {
+    "id": "ss/8044e21c7fd97f14f642da0788ca012fa660123d",
+    "label": "Tess Valsion",
+    "sub": "スクリーンショット / ギャラリー / Tess Valsion"
   },
   {
     "id": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19",

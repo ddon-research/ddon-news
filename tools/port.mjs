@@ -59,16 +59,30 @@ function walkFiles(dir) {
   return out;
 }
 
-// ---- discover valid archived pages --------------------------------------------------------
-const rawHtmlFiles = walkFiles(newsRoot)
-  .filter((p) => p.endsWith('.html'))
-  .map((p) => path.relative(newsRoot, p).replace(/\\/g, '/'))
-  .sort();
+// ---- discover valid archived (+ recovered) pages -----------------------------------------
+const recNewsRoot = path.join(recoverRoot, 'lestanianews');
+const rawEntries = [];
+const seenRel = new Set();
+for (const p of walkFiles(newsRoot)) {
+  if (!p.endsWith('.html')) continue;
+  const rel = path.relative(newsRoot, p).replace(/\\/g, '/');
+  seenRel.add(rel);
+  rawEntries.push({ rel, abs: p, label: 'archive' });
+}
+for (const p of walkFiles(recNewsRoot)) {
+  if (!p.endsWith('.html')) continue;
+  const rel = path.relative(recNewsRoot, p).replace(/\\/g, '/');
+  if (!seenRel.has(rel)) {
+    seenRel.add(rel);
+    rawEntries.push({ rel, abs: p, label: 'recovered' });
+  }
+}
+rawEntries.sort((a, b) => a.rel.localeCompare(b.rel));
 
 const pages = [];
 const skipped404 = [];
-for (const rel of rawHtmlFiles) {
-  const html = readMaybeGz(path.join(newsRoot, rel));
+for (const { rel, abs, label } of rawEntries) {
+  const html = readMaybeGz(abs);
   const titleMatch = /<title>([\s\S]*?)<\/title>/i.exec(html);
   const titleText = (titleMatch?.[1] || '').trim();
   if (rel === 'index.html' || !html.includes('id="MainClm"') || /お探しのページが存在しません/.test(titleText)) {
@@ -77,7 +91,7 @@ for (const rel of rawHtmlFiles) {
   }
   const docId = rel === 'top/index.html' ? 'index' : rel.replace(/\/index\.html$/, '').replace(/\.html$/, '');
   const slug = docId === 'index' ? '/' : '/' + docId;
-  pages.push({ rel, docId, slug, html });
+  pages.push({ rel, docId, slug, html, label });
 }
 
 const allDocIds = new Set(pages.map((p) => p.docId));
@@ -448,12 +462,13 @@ const frames = {};
 const searchItems = [];
 
 const sourceList = {};
-const sourcesPath = path.join(archRoot, 'SOURCES.tsv');
-if (fs.existsSync(sourcesPath)) {
+for (const sourcesPath of [path.join(archRoot, 'SOURCES.tsv'), path.join(recoverRoot, 'SOURCES-CC.tsv')]) {
+  if (!fs.existsSync(sourcesPath)) continue;
   for (const line of fs.readFileSync(sourcesPath, 'utf8').split(/\r?\n/)) {
     if (!line || line.startsWith('path\t')) continue;
     const cols = line.split('\t');
-    if (cols.length >= 3) sourceList[cols[0].replace(/\\/g, '/')] = { url: cols[1], ts: cols[2] };
+    const key = cols[0].replace(/\\/g, '/');
+    if (cols.length >= 3 && !sourceList[key]) sourceList[key] = { url: cols[1] || null, ts: cols[2] };
   }
 }
 
@@ -559,7 +574,7 @@ for (const p of pages) {
       'custom_edit_url: null',
       '---',
       '',
-      `{/* Ported from archive/lestanianews/${p.rel} by tools/port.mjs */}`,
+      `{/* Ported from ${p.label}/lestanianews/${p.rel} by tools/port.mjs */}`,
       '',
       '<div className="contents">',
       jsxBody,

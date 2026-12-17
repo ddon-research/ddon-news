@@ -1835,6 +1835,9 @@
   "sidebar.news.doc.item/material/detail/33fbbc4adf64a9cd1a09e314e09febf2": {
     "message": "Eye Ore"
   },
+  "sidebar.news.doc.item/material/detail/3485bd03e97a062e1210d3d0369bca70": {
+    "message": "Crest of Sealing"
+  },
   "sidebar.news.doc.item/material/detail/34d645f23960622b8f5cd45a0888e8a8": {
     "message": "Unappraised Water Trinket (Soldier)"
   },
@@ -1958,6 +1961,9 @@
   "sidebar.news.doc.item/material/detail/4a9e5d98645b1a0274793349526f8593": {
     "message": "Crest of Dark Protection+"
   },
+  "sidebar.news.doc.item/material/detail/4af91ef751b9e1433104b09c7d4b443c": {
+    "message": "Crest of Dragonsbane IV"
+  },
   "sidebar.news.doc.item/material/detail/4c06884a4375aa21117269bbcb6bbfde": {
     "message": "Premium Fragrant Wood"
   },
@@ -2062,6 +2068,9 @@
   },
   "sidebar.news.doc.item/material/detail/60f3e832a59dd8adac4233b0d4fa171a": {
     "message": "Blazing Lizard Pelt"
+  },
+  "sidebar.news.doc.item/material/detail/61c92bafa522fa0eaa2f9f4d71631140": {
+    "message": "Winged Crest Ring Plate"
   },
   "sidebar.news.doc.item/material/detail/622ffe6f19fdbce4aa8cefb736c85a5c": {
     "message": "Rotten Tree"
@@ -2330,6 +2339,9 @@
   "sidebar.news.doc.item/material/detail/9628a6d6294e0ce08b02fa4c083bae1d": {
     "message": "Crest of Drench Prevention+"
   },
+  "sidebar.news.doc.item/material/detail/964c1b63ef64f3ad8d20f95face5c26d": {
+    "message": "Crest of Dragonsbane"
+  },
   "sidebar.news.doc.item/material/detail/96de01662e45ed4568931735f593079a": {
     "message": "Bone Meal"
   },
@@ -2536,6 +2548,9 @@
   },
   "sidebar.news.doc.item/material/detail/b9ef467ef50edcc431a600597bfdbf9c": {
     "message": "Silver Eye Ore"
+  },
+  "sidebar.news.doc.item/material/detail/ba5a75347a8a6a2355e166d07c9a972d": {
+    "message": "Medusa's Serpent Hair"
   },
   "sidebar.news.doc.item/material/detail/bb737ac35f0248414e33e2b77cb024e0": {
     "message": "Crest of Deeper Sleep+"
@@ -2834,6 +2849,9 @@
   "sidebar.news.doc.item/material/detail/f2842d72dd5c028a7e04bd934ad4b87d": {
     "message": "Gusty Winds Stone"
   },
+  "sidebar.news.doc.item/material/detail/f290a9461ff4d527e44bb2a927bdbc50": {
+    "message": "Zuhl's Large Horn"
+  },
   "sidebar.news.doc.item/material/detail/f383c55663a53769625dad248299a89c": {
     "message": "Fluffly Ghost Cloth"
   },
@@ -3103,6 +3121,9 @@
   },
   "sidebar.news.doc.ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0": {
     "message": "Ukon Uncini"
+  },
+  "sidebar.news.doc.ss/8044e21c7fd97f14f642da0788ca012fa660123d": {
+    "message": "Tess Valsion"
   },
   "sidebar.news.doc.ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19": {
     "message": "Hamachi Hachi: \"Listen to this—I went into endgame content as a Tank for the first time in ages, and instead of an enemy attack, I fell...\""

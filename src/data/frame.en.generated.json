@@ -5254,6 +5254,21 @@
       }
     ]
   },
+  "item/material/detail/3485bd03e97a062e1210d3d0369bca70": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Crest of Sealing"
+      }
+    ]
+  },
   "item/material/detail/34d645f23960622b8f5cd45a0888e8a8": {
     "sectionLabel": "Item",
     "titleClass": "title_item",
@@ -5869,6 +5884,21 @@
       }
     ]
   },
+  "item/material/detail/4af91ef751b9e1433104b09c7d4b443c": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Crest of Dragonsbane IV"
+      }
+    ]
+  },
   "item/material/detail/4c06884a4375aa21117269bbcb6bbfde": {
     "sectionLabel": "Item",
     "titleClass": "title_item",
@@ -6391,6 +6421,21 @@
       },
       {
         "label": "Blazing Lizard Pelt"
+      }
+    ]
+  },
+  "item/material/detail/61c92bafa522fa0eaa2f9f4d71631140": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Winged Crest Ring Plate"
       }
     ]
   },
@@ -7729,6 +7774,21 @@
       }
     ]
   },
+  "item/material/detail/964c1b63ef64f3ad8d20f95face5c26d": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Crest of Dragonsbane"
+      }
+    ]
+  },
   "item/material/detail/96de01662e45ed4568931735f593079a": {
     "sectionLabel": "Item",
     "titleClass": "title_item",
@@ -8761,6 +8821,21 @@
       },
       {
         "label": "Silver Eye Ore"
+      }
+    ]
+  },
+  "item/material/detail/ba5a75347a8a6a2355e166d07c9a972d": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Medusa's Serpent Hair"
       }
     ]
   },
@@ -10246,6 +10321,21 @@
       },
       {
         "label": "Gusty Winds Stone"
+      }
+    ]
+  },
+  "item/material/detail/f290a9461ff4d527e44bb2a927bdbc50": {
+    "sectionLabel": "Item",
+    "titleClass": "title_item",
+    "crumbs": [
+      {
+        "label": "Item"
+      },
+      {
+        "label": "Material"
+      },
+      {
+        "label": "Zuhl's Large Horn"
       }
     ]
   },
@@ -15433,6 +15523,22 @@
       },
       {
         "label": "Ukon Uncini"
+      }
+    ]
+  },
+  "ss/8044e21c7fd97f14f642da0788ca012fa660123d": {
+    "sectionLabel": "Screenshots",
+    "titleClass": "title_ss",
+    "crumbs": [
+      {
+        "label": "Screenshots"
+      },
+      {
+        "label": "Gallery",
+        "id": "ss/gallery"
+      },
+      {
+        "label": "Tess Valsion"
       }
     ]
   },

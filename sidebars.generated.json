@@ -3643,6 +3643,12 @@
         },
         {
           "type": "doc",
+          "id": "item/material/detail/3485bd03e97a062e1210d3d0369bca70",
+          "label": "封結印のクレスト",
+          "key": "item/material/detail/3485bd03e97a062e1210d3d0369bca70"
+        },
+        {
+          "type": "doc",
           "id": "item/material/detail/34d645f23960622b8f5cd45a0888e8a8",
           "label": "水彫りの未鑑定装具【兵】",
           "key": "item/material/detail/34d645f23960622b8f5cd45a0888e8a8"
@@ -3889,6 +3895,12 @@
         },
         {
           "type": "doc",
+          "id": "item/material/detail/4af91ef751b9e1433104b09c7d4b443c",
+          "label": "竜族討ちのクレスト４",
+          "key": "item/material/detail/4af91ef751b9e1433104b09c7d4b443c"
+        },
+        {
+          "type": "doc",
           "id": "item/material/detail/4c06884a4375aa21117269bbcb6bbfde",
           "label": "特級香木",
           "key": "item/material/detail/4c06884a4375aa21117269bbcb6bbfde"
@@ -4096,6 +4108,12 @@
           "id": "item/material/detail/60f3e832a59dd8adac4233b0d4fa171a",
           "label": "炎熱のトカゲ皮",
           "key": "item/material/detail/60f3e832a59dd8adac4233b0d4fa171a"
+        },
+        {
+          "type": "doc",
+          "id": "item/material/detail/61c92bafa522fa0eaa2f9f4d71631140",
+          "label": "翼紋のリングプレート",
+          "key": "item/material/detail/61c92bafa522fa0eaa2f9f4d71631140"
         },
         {
           "type": "doc",
@@ -4633,6 +4651,12 @@
         },
         {
           "type": "doc",
+          "id": "item/material/detail/964c1b63ef64f3ad8d20f95face5c26d",
+          "label": "竜族討ちのクレスト",
+          "key": "item/material/detail/964c1b63ef64f3ad8d20f95face5c26d"
+        },
+        {
+          "type": "doc",
           "id": "item/material/detail/96de01662e45ed4568931735f593079a",
           "label": "骨片砂",
           "key": "item/material/detail/96de01662e45ed4568931735f593079a"
@@ -5044,6 +5068,12 @@
           "id": "item/material/detail/b9ef467ef50edcc431a600597bfdbf9c",
           "label": "白銀の目玉石",
           "key": "item/material/detail/b9ef467ef50edcc431a600597bfdbf9c"
+        },
+        {
+          "type": "doc",
+          "id": "item/material/detail/ba5a75347a8a6a2355e166d07c9a972d",
+          "label": "メドゥーサの蛇髪",
+          "key": "item/material/detail/ba5a75347a8a6a2355e166d07c9a972d"
         },
         {
           "type": "doc",
@@ -5641,6 +5671,12 @@
         },
         {
           "type": "doc",
+          "id": "item/material/detail/f290a9461ff4d527e44bb2a927bdbc50",
+          "label": "ズールの大角",
+          "key": "item/material/detail/f290a9461ff4d527e44bb2a927bdbc50"
+        },
+        {
+          "type": "doc",
           "id": "item/material/detail/f383c55663a53769625dad248299a89c",
           "label": "フワフワおばけ布",
           "key": "item/material/detail/f383c55663a53769625dad248299a89c"
@@ -6187,6 +6223,12 @@
           "id": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0",
           "label": "Ukon Uncini",
           "key": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0"
+        },
+        {
+          "type": "doc",
+          "id": "ss/8044e21c7fd97f14f642da0788ca012fa660123d",
+          "label": "Tess Valsion",
+          "key": "ss/8044e21c7fd97f14f642da0788ca012fa660123d"
         },
         {
           "type": "doc",
