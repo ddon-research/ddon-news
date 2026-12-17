@@ -744,6 +744,26 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 .missing-link { text-decoration: underline dotted; color: #9c9586; }
 .external-link { color: #a39a72; }
 .pm-main code { background: #262523; color: #dcd6c4; border: 1px solid #3c3a36; padding: 1px 5px; }
+.pm-main ._patrs_form_seachBtn,
+.pm-main ._patrs_form_seachBtn input,
+.pm-main ._parts_ui_moreBtn .news-static-action,
+.pm-main ._parts_ui_defultTab li .news-static-action { cursor: pointer; }
+.pm-main ._parts_ui_itemPanel a { display: block; color: inherit; text-decoration: none; }
+.pm-main ._parts_ui_itemPanel a:hover .item_name p { color: #f0dfaa; }
+.news-filter-status {
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #bfb8a6;
+  text-align: center;
+  background: rgba(25, 25, 25, 0.75);
+  border: 1px solid #3c3932;
+}
+.news-reward-catlink { margin: 8px 0 0; font-size: 12px; }
+.news-reward-catlink a { color: #e2cfa1; text-decoration: underline; }
+.parts_ui_questSeachItemList a { display: block; color: inherit; text-decoration: none; }
+.parts_ui_questSeachItemList li { height: auto; min-height: 76px; width: 64px; }
+.parts_ui_questSeachItemList li dd { display: block !important; font-size: 11px !important; line-height: 1.25 !important; margin-top: 3px; word-break: break-word; }
 
 /* ---- narrow widths ---- */
 @media (max-width: 996px) {

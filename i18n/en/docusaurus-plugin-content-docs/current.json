@@ -11,6 +11,18 @@
   "sidebar.news.doc.ギャラリー": {
     "message": "Gallery"
   },
+  "sidebar.news.category.覚者ギャラリー": {
+    "message": "Arisen Gallery"
+  },
+  "sidebar.news.doc.ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0": {
+    "message": "Ukon Uncini"
+  },
+  "sidebar.news.doc.ss/8044e21c7fd97f14f642da0788ca012fa660123d": {
+    "message": "Tess Valsion"
+  },
+  "sidebar.news.doc.ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19": {
+    "message": "Hamachi Hachi"
+  },
   "sidebar.news.category.アイテム": {
     "message": "Item"
   },
@@ -3115,17 +3127,5 @@
   },
   "sidebar.news.doc.ss/detail/280221": {
     "message": "Owari Ichinose: @45 Fake Neka: \"Last time was @114. It's been quite a while.\" Arisen: \"Hmm, the Phantom Water Dragon...\""
-  },
-  "sidebar.news.category.覚者ギャラリー": {
-    "message": "Arisen Gallery"
-  },
-  "sidebar.news.doc.ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0": {
-    "message": "Ukon Uncini"
-  },
-  "sidebar.news.doc.ss/8044e21c7fd97f14f642da0788ca012fa660123d": {
-    "message": "Tess Valsion"
-  },
-  "sidebar.news.doc.ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19": {
-    "message": "Hamachi Hachi: \"Listen to this—I went into endgame content as a Tank for the first time in ages, and instead of an enemy attack, I fell...\""
   }
 }

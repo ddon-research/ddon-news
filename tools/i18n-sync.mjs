@@ -534,7 +534,24 @@ if (cmd === 'extract') {
   fs.writeFileSync(frameEnPath, JSON.stringify(framesEn, null, 2) + '\n', 'utf8');
   fs.writeFileSync(searchEnPath, JSON.stringify(searchEntries), 'utf8');
 
-  console.log(`apply: wrote ${mdxFiles.length} translated mdx files, current.json, frame.en.generated.json, labels.en.generated.json, search-index.en.json`);
+  const itemsCatalogPath = path.join(root, 'static', 'items-catalog.json');
+  if (fs.existsSync(itemsCatalogPath)) {
+    const itemsJa = JSON.parse(fs.readFileSync(itemsCatalogPath, 'utf8'));
+    const itemsEn = itemsJa.map((it) => ({ ...it, name: tr(it.name) }));
+    fs.writeFileSync(path.join(root, 'static', 'items-catalog.en.json'), JSON.stringify(itemsEn), 'utf8');
+  }
+  const ssCatalogPath = path.join(root, 'static', 'ss-catalog.json');
+  if (fs.existsSync(ssCatalogPath)) {
+    const ssJa = JSON.parse(fs.readFileSync(ssCatalogPath, 'utf8'));
+    const ssEn = ssJa.map((it) => ({
+      ...it,
+      msg: it.msg ? tr(it.msg) : '',
+      categories: (it.categories || []).map((c) => ({ ...c, label: c.label ? tr(c.label) : '' })),
+    }));
+    fs.writeFileSync(path.join(root, 'static', 'ss-catalog.en.json'), JSON.stringify(ssEn), 'utf8');
+  }
+
+  console.log(`apply: wrote ${mdxFiles.length} translated mdx files, current.json, frame.en.generated.json, labels.en.generated.json, search-index.en.json, items-catalog.en.json, ss-catalog.en.json`);
 } else {
   console.error(`Unknown command: ${cmd}`);
   process.exit(1);

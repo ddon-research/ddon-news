@@ -358,6 +358,20 @@ function serializeNode(n, ctx) {
       return `<MissingLink href=${JSON.stringify(res.raw)}${extraStr}>${inner}</MissingLink>`;
     }
     if (res.kind === 'ui-js' || res.kind === 'none') {
+      const clsIdx = extra.findIndex((p) => p.startsWith('className='));
+      if (clsIdx >= 0) {
+        const prevCls = extra[clsIdx].slice('className='.length).replace(/^\{|\}$/g, '');
+        let merged = 'news-static-action';
+        try {
+          const v = JSON.parse(prevCls);
+          if (v) merged = `news-static-action ${v}`;
+        } catch {
+          merged = 'news-static-action';
+        }
+        const rest = extra.filter((_, idx) => idx !== clsIdx);
+        const restStr = rest.length ? ' ' + rest.join(' ') : '';
+        return `<span className=${JSON.stringify(merged)}${restStr}>${inner}</span>`;
+      }
       return `<span className="news-static-action"${extraStr}>${inner}</span>`;
     }
   }
@@ -552,6 +566,8 @@ const useitemDetailDocs = [];
 const ssDetailDocs = [];
 const ssProfileDocs = [];
 const searchIndex = [];
+const itemsCatalog = [];
+const ssCatalog = [];
 
 const detailParentFor = (docId, rootNode) => {
   if (!docId.includes('/detail/')) return null;
@@ -634,7 +650,9 @@ for (const p of pages) {
     } else {
       const arisenName = textOf(find(mainClm, (n) => hasClass(n, 'arisen_name'))).replace(/\s+/g, ' ').trim();
       const msgText = textOf(find(mainClm, (n) => hasClass(n, 'msg'))).replace(/\s+/g, ' ').trim();
-      pageTitle = arisenName ? (msgText ? `${arisenName}: ${msgText.slice(0, 40)}` : arisenName) : pageTitle;
+      pageTitle = p.docId.startsWith('ss/detail/')
+        ? (arisenName ? (msgText ? `${arisenName}: ${msgText.slice(0, 40)}` : arisenName) : pageTitle)
+        : (arisenName || pageTitle);
       crumbs.push({ label: 'スクリーンショット' }, { label: 'ギャラリー', id: 'ss/gallery' }, { label: pageTitle });
     }
   } else if (p.docId.startsWith('item/')) {
@@ -670,6 +688,70 @@ for (const p of pages) {
   else if (p.docId.startsWith('ss/detail/')) ssDetailDocs.push({ type: 'doc', ...itemEntry });
   else if (p.docId.startsWith('ss/') && p.docId !== 'ss/gallery') ssProfileDocs.push({ type: 'doc', ...itemEntry });
 
+  if (detailParent && p.docId.startsWith('item/')) {
+    const rankEl = find(contentNode, (n) => hasClass(n, 'exObi'));
+    const rm = /\d+/.exec(textOf(rankEl));
+    const iconBox = find(contentNode, (n) => hasClass(n, 'detail_itemIcon'));
+    let bg = null;
+    let icon = null;
+    if (iconBox) {
+      const imgs = [...walk(iconBox)].filter((n) => n.tagName === 'img');
+      const r0 = imgs[0] ? resolveArchiveAsset(attr(imgs[0], 'src'), `lestanianews/${p.rel}`) : null;
+      const r1 = imgs[1] ? resolveArchiveAsset(attr(imgs[1], 'src'), `lestanianews/${p.rel}`) : null;
+      if (r0 && !r0.missing) {
+        copyWebImage(r0);
+        bg = r0.rel;
+      }
+      if (r1 && !r1.missing) {
+        copyWebImage(r1);
+        icon = r1.rel;
+      }
+    }
+    itemsCatalog.push({
+      id: p.docId,
+      listId: detailParent.parentId,
+      name: pageTitle,
+      rank: rm ? Number(rm[0]) : 0,
+      bg,
+      icon,
+    });
+  } else if (p.docId.startsWith('ss/detail/')) {
+    const ssId = p.docId.split('/').pop();
+    const msg = textOf(find(contentNode, (n) => hasClass(n, 'msg'))).replace(/\s+/g, ' ').trim();
+    const date = textOf(find(contentNode, (n) => hasClass(n, 'date'))).replace(/\s+/g, ' ').trim();
+    const arisenName = textOf(find(contentNode, (n) => hasClass(n, 'arisen_name'))).replace(/\s+/g, ' ').trim();
+    const galBtn = find(contentNode, (n) => hasClass(n, 'galleryBtn'));
+    const galLink = galBtn ? find(galBtn, (x) => x.tagName === 'a') : null;
+    const galRes = galLink ? resolveLink(attr(galLink, 'href'), `lestanianews/${p.rel}`) : null;
+    const profileId = galRes?.kind === 'page' ? galRes.docId : null;
+    const goodEl = find(contentNode, (n) => hasClass(n, 'number') && String(attr(n, 'id') || '').includes('goodcount'));
+    const goodCount = Number(textOf(goodEl).trim()) || 0;
+    const catBox = find(contentNode, (n) => attr(n, 'id') === 'js-cat_tag');
+    const categories = [];
+    if (catBox) {
+      for (const a of walk(catBox)) {
+        if (a.tagName !== 'a') continue;
+        categories.push({ id: String(attr(a, 'data-category') || ''), label: textOf(a).replace(/\s+/g, ' ').trim() });
+      }
+    }
+    const detailImgBox = find(contentNode, (n) => hasClass(n, '_parts_ui_screenshot_detail_image'));
+    const detailImg = detailImgBox ? find(detailImgBox, (x) => x.tagName === 'img') : null;
+    const rImg = detailImg ? resolveArchiveAsset(attr(detailImg, 'src'), `lestanianews/${p.rel}`) : null;
+    if (rImg && !rImg.missing) copyWebImage(rImg);
+    ssCatalog.push({
+      id: p.docId,
+      ssId,
+      msg,
+      date,
+      arisenName,
+      profileId,
+      goodCount,
+      categories,
+      img: rImg && !rImg.missing ? rImg.rel : null,
+      missingImg: rImg?.missing ? String(rImg.missing).replace(/^https?:\/\//i, '') : null,
+    });
+  }
+
   searchItems.push({
     id: p.docId,
     label: catLabelMap.get(p.docId) || pageTitle,
@@ -699,7 +781,20 @@ const sidebar = [
     collapsible: true,
     collapsed: false,
     className: 'section sprite-head title_ss',
-    items: [{ type: 'doc', id: 'ss/gallery', label: 'ギャラリー' }],
+    items: [
+      { type: 'doc', id: 'ss/gallery', label: 'ギャラリー' },
+      ...(ssProfileDocs.length
+        ? [
+            {
+              type: 'category',
+              label: '覚者ギャラリー',
+              collapsible: true,
+              collapsed: true,
+              items: ssProfileDocs,
+            },
+          ]
+        : []),
+    ],
   },
   {
     type: 'category',
@@ -763,7 +858,6 @@ const hiddenGroups = [
   ['素材詳細', materialDetailDocs],
   ['使用アイテム詳細', useitemDetailDocs],
   ['スクリーンショット詳細', ssDetailDocs],
-  ['覚者ギャラリー', ssProfileDocs],
 ];
 for (const [label, items] of hiddenGroups) {
   if (items.length) {
@@ -786,6 +880,16 @@ fs.writeFileSync(path.join(root, 'src', 'data', 'search.generated.json'), JSON.s
 fs.writeFileSync(path.join(staticDir, 'search-index.json'), JSON.stringify(searchIndex), 'utf8');
 if (!fs.existsSync(path.join(staticDir, 'search-index.en.json'))) {
   fs.writeFileSync(path.join(staticDir, 'search-index.en.json'), JSON.stringify(searchIndex), 'utf8');
+}
+itemsCatalog.sort((a, b) => b.rank - a.rank || a.name.localeCompare(b.name, 'ja'));
+ssCatalog.sort((a, b) => b.date.localeCompare(a.date));
+fs.writeFileSync(path.join(staticDir, 'items-catalog.json'), JSON.stringify(itemsCatalog), 'utf8');
+fs.writeFileSync(path.join(staticDir, 'ss-catalog.json'), JSON.stringify(ssCatalog), 'utf8');
+if (!fs.existsSync(path.join(staticDir, 'items-catalog.en.json'))) {
+  fs.writeFileSync(path.join(staticDir, 'items-catalog.en.json'), JSON.stringify(itemsCatalog), 'utf8');
+}
+if (!fs.existsSync(path.join(staticDir, 'ss-catalog.en.json'))) {
+  fs.writeFileSync(path.join(staticDir, 'ss-catalog.en.json'), JSON.stringify(ssCatalog), 'utf8');
 }
 
 console.log(

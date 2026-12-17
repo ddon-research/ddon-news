@@ -25,6 +25,32 @@
           "type": "doc",
           "id": "ss/gallery",
           "label": "ギャラリー"
+        },
+        {
+          "type": "category",
+          "label": "覚者ギャラリー",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0",
+              "label": "Ukon Uncini",
+              "key": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0"
+            },
+            {
+              "type": "doc",
+              "id": "ss/8044e21c7fd97f14f642da0788ca012fa660123d",
+              "label": "Tess Valsion",
+              "key": "ss/8044e21c7fd97f14f642da0788ca012fa660123d"
+            },
+            {
+              "type": "doc",
+              "id": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19",
+              "label": "Hamachi Hachi",
+              "key": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19"
+            }
+          ]
         }
       ]
     },
@@ -6208,33 +6234,6 @@
           "id": "ss/detail/280221",
           "label": "Owari Ichinose: @45 偽ネカ「前回は@114。随分と間が空きましたね。」覚者「う～ん、幻の水竜",
           "key": "ss/detail/280221"
-        }
-      ]
-    },
-    {
-      "type": "category",
-      "label": "覚者ギャラリー",
-      "collapsible": true,
-      "collapsed": true,
-      "className": "hidden-sidebar-group",
-      "items": [
-        {
-          "type": "doc",
-          "id": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0",
-          "label": "Ukon Uncini",
-          "key": "ss/56bdd370a2e6fb8ec73c0f4517ecaa9ca0c592e0"
-        },
-        {
-          "type": "doc",
-          "id": "ss/8044e21c7fd97f14f642da0788ca012fa660123d",
-          "label": "Tess Valsion",
-          "key": "ss/8044e21c7fd97f14f642da0788ca012fa660123d"
-        },
-        {
-          "type": "doc",
-          "id": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19",
-          "label": "Hamachi Hachi: 「聞いてくれる、久々にエンドコンテンツにタンクで行ったら敵の攻撃じゃあなく落下し",
-          "key": "ss/a8f4738a26a9af3cb25c8b0e1d5d308ee3ea5f19"
         }
       ]
     }
