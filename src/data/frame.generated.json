@@ -3750,6 +3750,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "王室歌のグリモア"
       }
     ]
@@ -3763,6 +3767,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "黒水晶"
@@ -3780,6 +3788,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "竜角"
       }
     ]
@@ -3793,6 +3805,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "高粘度スライムリキッド"
@@ -3810,6 +3826,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶呪のクレスト・改"
       }
     ]
@@ -3823,6 +3843,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "レリックスティール＜ウルテカ地方＞"
@@ -3840,6 +3864,10 @@
         "label": "素材"
       },
       {
+        "label": "精錬材：防具",
+        "id": "item/material/refinewarmor"
+      },
+      {
         "label": "上質護錬石"
       }
     ]
@@ -3853,6 +3881,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "謎の臓器"
@@ -3870,6 +3902,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "魔犬の毛皮"
       }
     ]
@@ -3883,6 +3919,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "破滅鳴る漆黒の竜鱗"
@@ -3900,6 +3940,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "魔護のスクロール"
       }
     ]
@@ -3913,6 +3957,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "黒呪のディードボックス"
@@ -3930,6 +3978,10 @@
         "label": "素材"
       },
       {
+        "label": "肉",
+        "id": "item/material/meat"
+      },
+      {
         "label": "強酸袋"
       }
     ]
@@ -3943,6 +3995,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "ヴォルカニックサンド"
@@ -3960,6 +4016,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "ハーピーの風切り羽根"
       }
     ]
@@ -3973,6 +4033,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "紡ぎ糸"
@@ -3990,6 +4054,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "燃え滾るマグマ塊"
       }
     ]
@@ -4003,6 +4071,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "耐撃強化布"
@@ -4020,6 +4092,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "プランクトン液"
       }
     ]
@@ -4033,6 +4109,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "超防闇霧のクレスト・改"
@@ -4050,6 +4130,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "祝福された聖布"
       }
     ]
@@ -4063,6 +4147,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ノーザンオレガノ"
@@ -4080,6 +4168,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "一級品シャイニーシルク"
       }
     ]
@@ -4093,6 +4185,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "染料",
+        "id": "item/material/dyes"
       },
       {
         "label": "黄染めの色液"
@@ -4110,6 +4206,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "亡者の削れた爪"
       }
     ]
@@ -4123,6 +4223,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "エイプの毛"
@@ -4140,6 +4244,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "水彫りの未鑑定装具【将】"
       }
     ]
@@ -4153,6 +4261,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "アルケマイト"
@@ -4170,6 +4282,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "あたたかい泥湯"
       }
     ]
@@ -4183,6 +4299,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "魔狼のすじ肉"
@@ -4200,6 +4320,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "ガーネット"
       }
     ]
@@ -4213,6 +4337,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "侵食封じの特質錬石"
@@ -4230,6 +4358,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "呪力を帯びた枯草"
       }
     ]
@@ -4243,6 +4375,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "粗砂"
@@ -4260,6 +4396,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "白輝砂"
       }
     ]
@@ -4273,6 +4413,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "ゴアマンティコアの白髭"
@@ -4290,6 +4434,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "ブルーカラント"
       }
     ]
@@ -4303,6 +4451,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "呪刻の骨片"
@@ -4320,6 +4472,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "コカトリスの烏羽根"
       }
     ]
@@ -4333,6 +4489,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "王家紋章のメダル＜メガドシス地方＞"
@@ -4350,6 +4510,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "勝機の特質錬石"
       }
     ]
@@ -4363,6 +4527,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "クリスタルガラス"
@@ -4380,6 +4548,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "フェルヤナカンミタケ"
       }
     ]
@@ -4393,6 +4565,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "魔晶石"
@@ -4410,6 +4586,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "スフィンクスの瑠璃羽根"
       }
     ]
@@ -4423,6 +4603,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "巨大な眼球"
@@ -4440,6 +4624,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "巨人の臼歯"
       }
     ]
@@ -4453,6 +4641,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "トパーズ"
@@ -4470,6 +4662,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "錬金封じの特質錬石"
       }
     ]
@@ -4483,6 +4679,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "幻惑のスクロール"
@@ -4500,6 +4700,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "石呪の大粒涙"
       }
     ]
@@ -4513,6 +4717,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "濁った竜牙"
@@ -4530,6 +4738,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "大型獣の頭骨"
       }
     ]
@@ -4543,6 +4755,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "ほむら石"
@@ -4560,6 +4776,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "聖加護のクレスト・改"
       }
     ]
@@ -4573,6 +4793,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "複合器官"
@@ -4590,6 +4814,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "赤鉄砂"
       }
     ]
@@ -4603,6 +4831,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "火炎草"
@@ -4620,6 +4852,10 @@
         "label": "素材"
       },
       {
+        "label": "肉",
+        "id": "item/material/meat"
+      },
+      {
         "label": "ナイトメアの声帯"
       }
     ]
@@ -4633,6 +4869,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "獣寄せの肉塊"
@@ -4650,6 +4890,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "ハードレザークロス"
       }
     ]
@@ -4663,6 +4907,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "ドラゴンレザー"
@@ -4680,6 +4928,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "万物融解液"
       }
     ]
@@ -4693,6 +4945,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "異質な金羽根"
@@ -4710,6 +4966,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "霊竜の牙"
       }
     ]
@@ -4723,6 +4983,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【集中】"
@@ -4740,6 +5004,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "火結晶"
       }
     ]
@@ -4753,6 +5021,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "異界の雫"
@@ -4770,6 +5042,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "ヤミイロタケ"
       }
     ]
@@ -4783,6 +5059,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "エメラルド"
@@ -4800,6 +5080,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "魔女のグリモア"
       }
     ]
@@ -4813,6 +5097,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "堕落の禁角"
@@ -4830,6 +5118,10 @@
         "label": "素材"
       },
       {
+        "label": "肉",
+        "id": "item/material/meat"
+      },
+      {
         "label": "海妖鳥の鳴管"
       }
     ]
@@ -4843,6 +5135,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "氷加護のクレスト・改"
@@ -4860,6 +5156,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "高純度魔鉱メダル"
       }
     ]
@@ -4873,6 +5173,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "巨大な硬骨"
@@ -4890,6 +5194,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "翔彫りの未鑑定装具【将】"
       }
     ]
@@ -4903,6 +5211,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "災厄を招く黒爪"
@@ -4920,6 +5232,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "凝灰石"
       }
     ]
@@ -4933,6 +5249,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "守護のスクロール"
@@ -4950,6 +5270,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "屍食鬼の角"
       }
     ]
@@ -4963,6 +5287,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "霊竜の爪"
@@ -4980,6 +5308,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "魔道力のスクロール"
       }
     ]
@@ -4993,6 +5325,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "マンドラゴラの葉っぱ"
@@ -5010,6 +5346,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "雪彫りの未鑑定装具【皇】"
       }
     ]
@@ -5023,6 +5363,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "魔獣の爪"
@@ -5040,6 +5384,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "奈落の印"
       }
     ]
@@ -5053,6 +5401,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "亡者エキス"
@@ -5070,6 +5422,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "古戦士の骨"
       }
     ]
@@ -5083,6 +5439,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "狂巨人の尺骨"
@@ -5100,6 +5460,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "粗紐"
       }
     ]
@@ -5113,6 +5477,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "結界布"
@@ -5130,6 +5498,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "コカトリスの魔石"
       }
     ]
@@ -5143,6 +5515,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "高地の赤玉土"
@@ -5160,6 +5536,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "ヴォルカニックガラス"
       }
     ]
@@ -5173,6 +5553,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "侵食された巨大眼球"
@@ -5190,6 +5574,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "レスタニアマーブル"
       }
     ]
@@ -5203,6 +5591,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "メルガンクロス"
@@ -5220,6 +5612,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "巨人のイボ角"
       }
     ]
@@ -5233,6 +5629,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "瑠璃色の竜鱗"
@@ -5250,6 +5650,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "目玉石"
       }
     ]
@@ -5263,6 +5667,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "封結印のクレスト"
@@ -5280,6 +5688,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "水彫りの未鑑定装具【兵】"
       }
     ]
@@ -5293,6 +5705,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "呻き囁くドクロ"
@@ -5310,6 +5726,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "自然木炭"
       }
     ]
@@ -5323,6 +5743,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "不吉の黒布"
@@ -5340,6 +5764,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "キンガライト"
       }
     ]
@@ -5353,6 +5781,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "咆える炎塊"
@@ -5370,6 +5802,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "スピリットクリスタル"
       }
     ]
@@ -5383,6 +5819,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "影まといの爪"
@@ -5400,6 +5840,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "王家紋章のメダル＜ウルテカ地方＞"
       }
     ]
@@ -5413,6 +5857,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "賢臣の魂"
@@ -5430,6 +5878,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "パールマッシュルーム"
       }
     ]
@@ -5443,6 +5895,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "染料",
+        "id": "item/material/dyes"
       },
       {
         "label": "桃染めの色液"
@@ -5460,6 +5916,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "樹人の炭枝"
       }
     ]
@@ -5473,6 +5933,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "拝竜院の聖布"
@@ -5490,6 +5954,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "護獣の緑毛"
       }
     ]
@@ -5503,6 +5971,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "プラチナムブラッド"
@@ -5520,6 +5992,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "竜牙"
       }
     ]
@@ -5533,6 +6009,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "マモノノコシカケ"
@@ -5550,6 +6030,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "煌めく黄金羽根"
       }
     ]
@@ -5563,6 +6047,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "雪彫りの未鑑定装具【王】"
@@ -5580,6 +6068,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "軟体消しの特質錬石"
       }
     ]
@@ -5593,6 +6085,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "不吉な死肉"
@@ -5610,6 +6106,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "メメントファイバー＜ウルテカ地方＞"
       }
     ]
@@ -5623,6 +6123,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【蘇生】"
@@ -5640,6 +6144,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "ミスリル鉱"
       }
     ]
@@ -5653,6 +6161,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "灰花岩"
@@ -5670,6 +6182,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "銀色の剛毛"
       }
     ]
@@ -5683,6 +6199,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "絶金のクレスト・改"
@@ -5700,6 +6220,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "魔力を帯びた骨"
       }
     ]
@@ -5713,6 +6237,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "讃美のスクロール"
@@ -5730,6 +6258,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "雪彫りの未鑑定装具【将】"
       }
     ]
@@ -5743,6 +6275,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "癒しの雫"
@@ -5760,6 +6296,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "珪化木"
       }
     ]
@@ -5773,6 +6313,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "雷感電のクレスト【雷防低下】・改"
@@ -5790,6 +6334,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "ザンドラタリス"
       }
     ]
@@ -5803,6 +6351,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "石晶化のクレスト・改"
@@ -5820,6 +6372,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "超魔防激減のクレスト・改"
       }
     ]
@@ -5833,6 +6389,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "精錬材：武器",
+        "id": "item/material/refineweapon"
       },
       {
         "label": "良質攻錬石"
@@ -5850,6 +6410,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "マンドラゴラの小枝"
       }
     ]
@@ -5863,6 +6427,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "大鬼の生縞皮"
@@ -5880,6 +6448,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "闇加護のクレスト・改"
       }
     ]
@@ -5893,6 +6465,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "竜族討ちのクレスト４"
@@ -5910,6 +6486,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "特級香木"
       }
     ]
@@ -5923,6 +6503,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "双耐のクレスト【魔攻・魔防】・改"
@@ -5940,6 +6524,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "ふかふかの土"
       }
     ]
@@ -5953,6 +6541,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "鬼の秘蔵酒"
@@ -5970,6 +6562,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "トロールの毒苔"
       }
     ]
@@ -5983,6 +6579,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "絶気のクレスト・改"
@@ -6000,6 +6600,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "コロッサスの角"
       }
     ]
@@ -6013,6 +6617,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "染料",
+        "id": "item/material/dyes"
       },
       {
         "label": "赤染めの色液"
@@ -6030,6 +6638,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "風縒り糸"
       }
     ]
@@ -6043,6 +6655,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "亜人斬りの特質錬石"
@@ -6060,6 +6676,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "聖印のスクロール"
       }
     ]
@@ -6073,6 +6693,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "発泡水"
@@ -6090,6 +6714,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "虹染めの曲爪"
       }
     ]
@@ -6103,6 +6731,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "古びたレンガ材"
@@ -6120,6 +6752,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "迷わせ小枝"
       }
     ]
@@ -6133,6 +6769,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "絶倒のクレスト・改"
@@ -6150,6 +6790,10 @@
         "label": "素材"
       },
       {
+        "label": "肉",
+        "id": "item/material/meat"
+      },
+      {
         "label": "コカトリスの毒腺"
       }
     ]
@@ -6163,6 +6807,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "グリフィンスピネル"
@@ -6180,6 +6828,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "絹砂"
       }
     ]
@@ -6193,6 +6845,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "超物防激減のクレスト・改"
@@ -6210,6 +6866,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "霊鉄石の破片"
       }
     ]
@@ -6223,6 +6883,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "魔加護のスクロール"
@@ -6240,6 +6904,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "狂乱の呪符"
       }
     ]
@@ -6253,6 +6921,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "木材",
+        "id": "item/material/wood"
       },
       {
         "label": "ラスニテ産ハードウッド"
@@ -6270,6 +6942,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "ブラックウッド"
       }
     ]
@@ -6283,6 +6959,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "胞子まみれの変色羽"
@@ -6300,6 +6980,10 @@
         "label": "素材"
       },
       {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
+      },
+      {
         "label": "閃きの果実【癒活】"
       }
     ]
@@ -6313,6 +6997,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "クモ糸"
@@ -6330,6 +7018,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "賢者の史書片"
       }
     ]
@@ -6343,6 +7035,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "古代種麦穂"
@@ -6360,6 +7056,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "ガラキノコ"
       }
     ]
@@ -6373,6 +7073,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "ヒノコタケ"
@@ -6390,6 +7094,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "魔泥砂"
       }
     ]
@@ -6403,6 +7111,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ヘンルーダ"
@@ -6420,6 +7132,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "炎熱のトカゲ皮"
       }
     ]
@@ -6433,6 +7149,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "翼紋のリングプレート"
@@ -6450,6 +7170,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "腐朽木"
       }
     ]
@@ -6463,6 +7187,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "古びたグリモア"
@@ -6480,6 +7208,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "スフィンクスの髪"
       }
     ]
@@ -6493,6 +7225,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "ケイブシュリンプの卵"
@@ -6510,6 +7246,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "鳥の羽根"
       }
     ]
@@ -6523,6 +7263,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【守護】"
@@ -6540,6 +7284,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "振鳴石"
       }
     ]
@@ -6553,6 +7301,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "しなやかな獣毛"
@@ -6570,6 +7322,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "特上ガラキノコ"
       }
     ]
@@ -6583,6 +7339,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "油海のクレスト・改"
@@ -6600,6 +7360,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "封結印のクレスト・改"
       }
     ]
@@ -6613,6 +7377,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【重化】"
@@ -6630,6 +7398,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "ピジョンブラッド"
       }
     ]
@@ -6643,6 +7415,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ローズ・メガドシス"
@@ -6660,6 +7436,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "猛毒のクレスト・改"
       }
     ]
@@ -6673,6 +7453,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "分厚い竜鱗"
@@ -6690,6 +7474,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "卒倒の特質錬石"
       }
     ]
@@ -6703,6 +7491,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "純白のタテガミ"
@@ -6720,6 +7512,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "炎加護のクレスト・改"
       }
     ]
@@ -6733,6 +7529,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "夢現のスクロール"
@@ -6750,6 +7550,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "獣の骨"
       }
     ]
@@ -6763,6 +7567,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "雷印のスクロール"
@@ -6780,6 +7588,10 @@
         "label": "素材"
       },
       {
+        "label": "染料",
+        "id": "item/material/dyes"
+      },
+      {
         "label": "黒染めの色液"
       }
     ]
@@ -6793,6 +7605,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "白聖吸のクレスト【聖防低下】・改"
@@ -6810,6 +7626,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "ホワイトウッド"
       }
     ]
@@ -6823,6 +7643,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "使者の魔角"
@@ -6840,6 +7664,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "鋼鉄の羽根細工"
       }
     ]
@@ -6853,6 +7681,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "巨人殺しの特質錬石"
@@ -6870,6 +7702,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "ボーンパール"
       }
     ]
@@ -6883,6 +7719,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "滅びへ向かう鍵石"
@@ -6900,6 +7740,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "火山噴出岩"
       }
     ]
@@ -6913,6 +7757,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "巨人の一枚皮"
@@ -6930,6 +7778,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "簡易浄化結晶"
       }
     ]
@@ -6943,6 +7795,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "細糸"
@@ -6960,6 +7816,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "神殿薬園の竜綿花"
       }
     ]
@@ -6973,6 +7833,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "光煌の火翼"
@@ -6990,6 +7854,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "鉄合糸"
       }
     ]
@@ -7003,6 +7871,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "リンドブルムフィン"
@@ -7020,6 +7892,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "追憶の砂"
       }
     ]
@@ -7033,6 +7909,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "火印のスクロール"
@@ -7050,6 +7930,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "か細い大腿骨"
       }
     ]
@@ -7063,6 +7947,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "熾れる冠角"
@@ -7080,6 +7968,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "メメントファイバー＜メガドシス地方＞"
       }
     ]
@@ -7093,6 +7985,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "スタースフェーン"
@@ -7110,6 +8006,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "雲彫りの未鑑定装具【兵】"
       }
     ]
@@ -7123,6 +8023,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "古傷が刻まれたウロコ皮"
@@ -7140,6 +8044,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "小妖精の擬翼"
       }
     ]
@@ -7153,6 +8061,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "丙種強化型戦甲"
@@ -7170,6 +8082,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "滑らかな白泥"
       }
     ]
@@ -7183,6 +8099,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "巨人の毛髪"
@@ -7200,6 +8120,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "琥珀色の竜鱗"
       }
     ]
@@ -7213,6 +8137,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "使者の忌み尾"
@@ -7230,6 +8158,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "グリフィンの羽根"
       }
     ]
@@ -7243,6 +8175,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【柔化】"
@@ -7260,6 +8196,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "トロールの青毒苔"
       }
     ]
@@ -7273,6 +8213,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "ひび割れた黒い角"
@@ -7290,6 +8234,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "ゴブリンの角"
       }
     ]
@@ -7303,6 +8251,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "大きな魚眼石"
@@ -7320,6 +8272,10 @@
         "label": "素材"
       },
       {
+        "label": "金属",
+        "id": "item/material/metal"
+      },
+      {
         "label": "フリッカージェム"
       }
     ]
@@ -7333,6 +8289,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "リワードメダル"
@@ -7350,6 +8310,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "双耐のクレスト【物攻・物防】・改"
       }
     ]
@@ -7363,6 +8327,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "革紐"
@@ -7380,6 +8348,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "高級マホガニー材"
       }
     ]
@@ -7393,6 +8365,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "雲彫りの未鑑定装具【皇】"
@@ -7410,6 +8386,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "魔の水薬"
       }
     ]
@@ -7423,6 +8403,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【無恐】"
@@ -7440,6 +8424,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "白骨岩"
       }
     ]
@@ -7453,6 +8441,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "濡れ黒羽根"
@@ -7470,6 +8462,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "滅びの鷲爪"
       }
     ]
@@ -7483,6 +8479,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "魔族還しの特質錬石"
@@ -7500,6 +8500,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "紫檀材"
       }
     ]
@@ -7513,6 +8517,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "吸魂布"
@@ -7530,6 +8538,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "暗雲秘める黒水晶"
       }
     ]
@@ -7543,6 +8555,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "覇魔のクレスト【凍結】・改"
@@ -7560,6 +8576,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶油のクレスト・改"
       }
     ]
@@ -7573,6 +8593,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "レリックスティール＜メガドシス地方＞"
@@ -7590,6 +8614,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "オーククロス"
       }
     ]
@@ -7603,6 +8631,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "魔女のベルベット"
@@ -7620,6 +8652,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "千年苔"
       }
     ]
@@ -7633,6 +8669,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "エントの種子"
@@ -7650,6 +8690,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶毒のクレスト・改"
       }
     ]
@@ -7663,6 +8707,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "青灰色の竜鱗"
@@ -7680,6 +8728,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "グレイプニル"
       }
     ]
@@ -7693,6 +8745,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "その他",
+        "id": "item/material/etc"
       },
       {
         "label": "執行者の魂"
@@ -7710,6 +8766,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "鬼のなめし液"
       }
     ]
@@ -7723,6 +8783,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "木材",
+        "id": "item/material/wood"
       },
       {
         "label": "良質加工木材"
@@ -7740,6 +8804,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "ツキヨタケ"
       }
     ]
@@ -7753,6 +8821,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "ニオイタケモドキ"
@@ -7770,6 +8842,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶水のクレスト・改"
       }
     ]
@@ -7783,6 +8859,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "竜族討ちのクレスト"
@@ -7800,6 +8880,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "骨片砂"
       }
     ]
@@ -7813,6 +8897,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "木材",
+        "id": "item/material/wood"
       },
       {
         "label": "のたうつ生き樹皮"
@@ -7830,6 +8918,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "血なまぐさい巨大牙"
       }
     ]
@@ -7843,6 +8935,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "霊鳴泥砂"
@@ -7860,6 +8956,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "ウルテカの熱水"
       }
     ]
@@ -7873,6 +8973,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "ドローミ"
@@ -7890,6 +8994,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "古代種小麦"
       }
     ]
@@ -7903,6 +9011,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "コゲシメジ"
@@ -7920,6 +9032,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "エナジーリキッド"
       }
     ]
@@ -7933,6 +9049,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "ハーピーの胸肉"
@@ -7950,6 +9070,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "脆弱のクレスト・改"
       }
     ]
@@ -7963,6 +9087,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "染料",
+        "id": "item/material/dyes"
       },
       {
         "label": "緑染めの色液"
@@ -7980,6 +9108,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "雪彫りの未鑑定装具【兵】"
       }
     ]
@@ -7993,6 +9125,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "サンクトサップ"
@@ -8010,6 +9146,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "まばゆい銀羽根"
       }
     ]
@@ -8023,6 +9163,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "水竜の鋭い牙"
@@ -8040,6 +9184,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "強練糸"
       }
     ]
@@ -8053,6 +9201,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "グリフィンの艶羽根"
@@ -8070,6 +9222,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "魔獣の毛"
       }
     ]
@@ -8083,6 +9239,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "黒闇霧のクレスト【闇防低下】・改"
@@ -8100,6 +9260,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "水彫りの未鑑定装具【王】"
       }
     ]
@@ -8113,6 +9277,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "鬼人の角"
@@ -8130,6 +9298,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "豊穣のリボン"
       }
     ]
@@ -8143,6 +9315,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "帯電する大血管"
@@ -8160,6 +9336,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "金色のミスルトウ"
       }
     ]
@@ -8173,6 +9353,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "獣毛"
@@ -8190,6 +9374,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "禁断の砂金"
       }
     ]
@@ -8203,6 +9391,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "魔竜の顎とげ"
@@ -8220,6 +9412,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "闇印のスクロール"
       }
     ]
@@ -8233,6 +9429,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "緩衝材"
@@ -8250,6 +9450,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "樹芯草"
       }
     ]
@@ -8263,6 +9467,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "実影のスクロール"
@@ -8280,6 +9488,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "アルケムウッド"
       }
     ]
@@ -8293,6 +9505,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "黒鉱石"
@@ -8310,6 +9526,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "黄泉の雫"
       }
     ]
@@ -8323,6 +9543,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "強酸性スライム片"
@@ -8340,6 +9564,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "変質した獣毛"
       }
     ]
@@ -8353,6 +9581,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "ブロブの溶肉"
@@ -8370,6 +9602,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "キングローリエ"
       }
     ]
@@ -8383,6 +9619,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "ティンクトゥラ"
@@ -8400,6 +9640,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "竜族討ちの特質錬石"
       }
     ]
@@ -8413,6 +9657,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "雲彫りの未鑑定装具【王】"
@@ -8430,6 +9678,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "マンティコアの粗皮"
       }
     ]
@@ -8443,6 +9695,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "鬼人の毛"
@@ -8460,6 +9716,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "まだらムードのガーネット"
       }
     ]
@@ -8473,6 +9733,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "ケイブシュリンプ"
@@ -8490,6 +9754,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶眠のクレスト・改"
       }
     ]
@@ -8503,6 +9771,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "糸",
+        "id": "item/material/thread"
       },
       {
         "label": "魔封糸"
@@ -8520,6 +9792,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "耐火紐"
       }
     ]
@@ -8533,6 +9809,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "カースドクロス"
@@ -8550,6 +9830,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "青砂金"
       }
     ]
@@ -8563,6 +9847,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【集視】"
@@ -8580,6 +9868,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "セコイア材"
       }
     ]
@@ -8593,6 +9885,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "災厄の歪み角"
@@ -8610,6 +9906,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "鬼人の剛毛"
       }
     ]
@@ -8623,6 +9923,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "青銅の尾羽"
@@ -8640,6 +9944,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "魔鳥の羽根"
       }
     ]
@@ -8653,6 +9961,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "変色した硬角"
@@ -8670,6 +9982,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "防魔のサテン"
       }
     ]
@@ -8683,6 +9999,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "木材",
+        "id": "item/material/wood"
       },
       {
         "label": "大きなイモムシ"
@@ -8700,6 +10020,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "虚空の拍動"
       }
     ]
@@ -8713,6 +10037,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "雲彫りの未鑑定装具【将】"
@@ -8730,6 +10058,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶遅のクレスト・改"
       }
     ]
@@ -8743,6 +10075,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "モスの硬質輝石"
@@ -8760,6 +10096,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "火垂れ山の火山灰"
       }
     ]
@@ -8773,6 +10113,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "上質の白骨"
@@ -8790,6 +10134,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "もろい砂岩石"
       }
     ]
@@ -8803,6 +10151,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "雷加護のクレスト・改"
@@ -8820,6 +10172,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "白銀の目玉石"
       }
     ]
@@ -8833,6 +10189,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "毛",
+        "id": "item/material/hair"
       },
       {
         "label": "メドゥーサの蛇髪"
@@ -8850,6 +10210,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "安眠のクレスト・改"
       }
     ]
@@ -8863,6 +10227,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "タソガレダケ"
@@ -8880,6 +10248,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "翔彫りの未鑑定装具【兵】"
       }
     ]
@@ -8893,6 +10265,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "マンドラゴラキノコ"
@@ -8910,6 +10286,10 @@
         "label": "素材"
       },
       {
+        "label": "精錬材：武器",
+        "id": "item/material/refineweapon"
+      },
+      {
         "label": "攻錬石"
       }
     ]
@@ -8923,6 +10303,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "拝竜院の護符"
@@ -8940,6 +10324,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "虫の透明羽"
       }
     ]
@@ -8953,6 +10341,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "呪刻の脊椎"
@@ -8970,6 +10362,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "鈍遅のクレスト・改"
       }
     ]
@@ -8983,6 +10379,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "地域素材",
+        "id": "item/material/local"
       },
       {
         "label": "王者の火焔岩"
@@ -9000,6 +10400,10 @@
         "label": "素材"
       },
       {
+        "label": "木材",
+        "id": "item/material/wood"
+      },
+      {
         "label": "モローラワン材"
       }
     ]
@@ -9013,6 +10417,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ゴブリンズフラワー"
@@ -9030,6 +10438,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "煌金化のクレスト・改"
       }
     ]
@@ -9043,6 +10455,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ベラドンナ"
@@ -9060,6 +10476,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "浄水石粉末"
       }
     ]
@@ -9073,6 +10493,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "紅き造竜鱗"
@@ -9090,6 +10514,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "聖炎鋼"
       }
     ]
@@ -9103,6 +10531,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "カースドスカル"
@@ -9120,6 +10552,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "コバルトヘリオトロープ"
       }
     ]
@@ -9133,6 +10569,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "ジルコン"
@@ -9150,6 +10590,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "白聖吸のクレスト・改"
       }
     ]
@@ -9163,6 +10607,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "ポーンの閃き",
+        "id": "item/material/flair"
       },
       {
         "label": "閃きの果実【剛化】"
@@ -9180,6 +10628,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "太い硬骨"
       }
     ]
@@ -9193,6 +10645,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "染料",
+        "id": "item/material/dyes"
       },
       {
         "label": "青染めの色液"
@@ -9210,6 +10666,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "キメラのヤギ角"
       }
     ]
@@ -9223,6 +10683,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "エレメンタルレース"
@@ -9240,6 +10704,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "ディナンヒソップ"
       }
     ]
@@ -9253,6 +10721,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "木材",
+        "id": "item/material/wood"
       },
       {
         "label": "金縞の硬木"
@@ -9270,6 +10742,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "魔獣のタテガミ"
       }
     ]
@@ -9283,6 +10759,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "金雲母"
@@ -9300,6 +10780,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "贖罪の魔晶"
       }
     ]
@@ -9313,6 +10797,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "竜の大骨塊"
@@ -9330,6 +10818,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "白く艶めくホネソギムシ"
       }
     ]
@@ -9343,6 +10835,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "魔獣の肝"
@@ -9360,6 +10856,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "魔力のこもった巨骨"
       }
     ]
@@ -9373,6 +10873,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鉱石",
+        "id": "item/material/ore"
       },
       {
         "label": "黒刃の破片"
@@ -9390,6 +10894,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "ファーラナミント"
       }
     ]
@@ -9403,6 +10911,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "絶石のクレスト・改"
@@ -9420,6 +10932,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "ロックレザー"
       }
     ]
@@ -9433,6 +10949,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "戦鬼原種の鼻軟骨"
@@ -9450,6 +10970,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "コートクロス"
       }
     ]
@@ -9463,6 +10987,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "グリフィンのクチバシ"
@@ -9480,6 +11008,10 @@
         "label": "素材"
       },
       {
+        "label": "骨",
+        "id": "item/material/bone"
+      },
+      {
         "label": "変異した獣骨塊"
       }
     ]
@@ -9493,6 +11025,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "精錬材：防具",
+        "id": "item/material/refinewarmor"
       },
       {
         "label": "護錬石"
@@ -9510,6 +11046,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "剛力のスクロール"
       }
     ]
@@ -9523,6 +11063,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "マンティコアのサソリ尾"
@@ -9540,6 +11084,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶封のクレスト・改"
       }
     ]
@@ -9553,6 +11101,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "ウォーターウィード"
@@ -9570,6 +11122,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "鬼人裂きの特質錬石"
       }
     ]
@@ -9583,6 +11139,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "頑守のクレスト・改"
@@ -9600,6 +11160,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "禍々しい角"
       }
     ]
@@ -9613,6 +11177,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "アングルスホーン"
@@ -9630,6 +11198,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "魔獣の蛇皮"
       }
     ]
@@ -9643,6 +11215,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "虹色眼輝石"
@@ -9660,6 +11236,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "腐死滅ぼしの特質錬石"
       }
     ]
@@ -9673,6 +11253,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "混沌差す闇色の竜鱗"
@@ -9690,6 +11274,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "骸骨砕きの特質錬石"
       }
     ]
@@ -9703,6 +11291,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "宝石",
+        "id": "item/material/gem"
       },
       {
         "label": "眼輝石"
@@ -9720,6 +11312,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "衝撃のクレスト・改"
       }
     ]
@@ -9733,6 +11329,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "ロックカッター"
@@ -9750,6 +11350,10 @@
         "label": "素材"
       },
       {
+        "label": "角",
+        "id": "item/material/corner"
+      },
+      {
         "label": "するどい背とげ"
       }
     ]
@@ -9763,6 +11367,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "翔彫りの未鑑定装具【皇】"
@@ -9780,6 +11388,10 @@
         "label": "素材"
       },
       {
+        "label": "その他",
+        "id": "item/material/etc"
+      },
+      {
         "label": "小さな遺り火"
       }
     ]
@@ -9793,6 +11405,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "皮",
+        "id": "item/material/skin"
       },
       {
         "label": "竜の逆鱗"
@@ -9810,6 +11426,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "丈夫な耐熱鱗"
       }
     ]
@@ -9823,6 +11443,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "氷印のスクロール"
@@ -9840,6 +11464,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "護のスクロール"
       }
     ]
@@ -9853,6 +11481,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "霊体清めの特質錬石"
@@ -9870,6 +11502,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "獣狩りの特質錬石"
       }
     ]
@@ -9883,6 +11519,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "幻のケモノ生肉"
@@ -9900,6 +11540,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "ごわついた鰐皮"
       }
     ]
@@ -9913,6 +11557,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "黒ドクロ"
@@ -9930,6 +11578,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "たゆたうおぼろ布"
       }
     ]
@@ -9943,6 +11595,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "造魔破壊の特質錬石"
@@ -9960,6 +11616,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "竜彫りの秘装具【ハイセプター】"
       }
     ]
@@ -9973,6 +11633,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "戦鬼原種の大牙"
@@ -9990,6 +11654,10 @@
         "label": "素材"
       },
       {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "サンドクリスタル"
       }
     ]
@@ -10003,6 +11671,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "祝福の雫"
@@ -10020,6 +11692,10 @@
         "label": "素材"
       },
       {
+        "label": "鉱石",
+        "id": "item/material/ore"
+      },
+      {
         "label": "アダマス鉱"
       }
     ]
@@ -10033,6 +11709,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "骨",
+        "id": "item/material/bone"
       },
       {
         "label": "乾いた骨"
@@ -10050,6 +11730,10 @@
         "label": "素材"
       },
       {
+        "label": "宝石",
+        "id": "item/material/gem"
+      },
+      {
         "label": "工芸用小粒輝石"
       }
     ]
@@ -10063,6 +11747,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "尖った爪"
@@ -10080,6 +11768,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "エラナウォーター"
       }
     ]
@@ -10093,6 +11785,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "異形の燃角"
@@ -10110,6 +11806,10 @@
         "label": "素材"
       },
       {
+        "label": "肉",
+        "id": "item/material/meat"
+      },
+      {
         "label": "有翼種の心臓"
       }
     ]
@@ -10123,6 +11823,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "磨き砂"
@@ -10140,6 +11844,10 @@
         "label": "素材"
       },
       {
+        "label": "毛",
+        "id": "item/material/hair"
+      },
+      {
         "label": "魔獅子の大タテガミ"
       }
     ]
@@ -10153,6 +11861,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "砂材",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "森の黒土"
@@ -10170,6 +11882,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "骸狼の牙"
       }
     ]
@@ -10183,6 +11899,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "黒呪のオーブ"
@@ -10200,6 +11920,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "呪詛祓いの特質錬石"
       }
     ]
@@ -10213,6 +11937,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "戦甲砕きの特質錬石"
@@ -10230,6 +11958,10 @@
         "label": "素材"
       },
       {
+        "label": "羽",
+        "id": "item/material/feather"
+      },
+      {
         "label": "変形した黒の翼膜"
       }
     ]
@@ -10243,6 +11975,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "黒闇霧のクレスト・改"
@@ -10260,6 +11996,10 @@
         "label": "素材"
       },
       {
+        "label": "草",
+        "id": "item/material/grass"
+      },
+      {
         "label": "ブルーフラワー"
       }
     ]
@@ -10273,6 +12013,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "オールドゼラニウム"
@@ -10290,6 +12034,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：防具",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "絶弱のクレスト・改"
       }
     ]
@@ -10303,6 +12051,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "液体",
+        "id": "item/material/liquid"
       },
       {
         "label": "コカトリスの羊水"
@@ -10320,6 +12072,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "突風の特質錬石"
       }
     ]
@@ -10333,6 +12089,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "角",
+        "id": "item/material/corner"
       },
       {
         "label": "ズールの大角"
@@ -10350,6 +12110,10 @@
         "label": "素材"
       },
       {
+        "label": "布",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "フワフワおばけ布"
       }
     ]
@@ -10363,6 +12127,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "オークの乱れ牙"
@@ -10380,6 +12148,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "最果てのディードボックス"
       }
     ]
@@ -10393,6 +12165,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "布",
+        "id": "item/material/cloth"
       },
       {
         "label": "スパイダーメッシュ"
@@ -10410,6 +12186,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "霊竜の鱗"
       }
     ]
@@ -10423,6 +12203,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
       },
       {
         "label": "ヨドミタケ"
@@ -10440,6 +12224,10 @@
         "label": "素材"
       },
       {
+        "label": "地域素材",
+        "id": "item/material/local"
+      },
+      {
         "label": "炎極の神木"
       }
     ]
@@ -10453,6 +12241,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "呪詛の手紙"
@@ -10470,6 +12262,10 @@
         "label": "素材"
       },
       {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "雷感電のクレスト・改"
       }
     ]
@@ -10483,6 +12279,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "草",
+        "id": "item/material/grass"
       },
       {
         "label": "灰かぶり草"
@@ -10500,6 +12300,10 @@
         "label": "素材"
       },
       {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "水彫りの未鑑定装具【皇】"
       }
     ]
@@ -10513,6 +12317,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "戦場に舞う大羽根"
@@ -10530,6 +12338,10 @@
         "label": "素材"
       },
       {
+        "label": "特質材",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "有翼墜としの特質錬石"
       }
     ]
@@ -10543,6 +12355,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "肉",
+        "id": "item/material/meat"
       },
       {
         "label": "脈打つ心臓"
@@ -10560,6 +12376,10 @@
         "label": "素材"
       },
       {
+        "label": "液体",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "渓谷の湧き水"
       }
     ]
@@ -10573,6 +12393,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "牙",
+        "id": "item/material/fang"
       },
       {
         "label": "ベヘモットファング"
@@ -10590,6 +12414,10 @@
         "label": "素材"
       },
       {
+        "label": "キノコ",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "上質ガラキノコ"
       }
     ]
@@ -10603,6 +12431,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "鑑定ジュエリー",
+        "id": "item/material/jewel"
       },
       {
         "label": "翔彫りの未鑑定装具【王】"
@@ -10620,6 +12452,10 @@
         "label": "素材"
       },
       {
+        "label": "皮",
+        "id": "item/material/skin"
+      },
+      {
         "label": "黒鷲の濡れ皮"
       }
     ]
@@ -10633,6 +12469,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "巻物",
+        "id": "item/material/scroll"
       },
       {
         "label": "星空のスクロール"
@@ -10650,6 +12490,10 @@
         "label": "素材"
       },
       {
+        "label": "糸",
+        "id": "item/material/thread"
+      },
+      {
         "label": "混成金糸"
       }
     ]
@@ -10663,6 +12507,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "クレスト：武器",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "流水のクレスト・改"
@@ -10680,6 +12528,10 @@
         "label": "素材"
       },
       {
+        "label": "巻物",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "魔力のスクロール"
       }
     ]
@@ -10695,6 +12547,10 @@
         "label": "素材"
       },
       {
+        "label": "牙",
+        "id": "item/material/fang"
+      },
+      {
         "label": "闇を秘めた黒爪"
       }
     ]
@@ -10708,6 +12564,10 @@
       },
       {
         "label": "素材"
+      },
+      {
+        "label": "羽",
+        "id": "item/material/feather"
       },
       {
         "label": "ハーピーの羽根"
@@ -11432,6 +13292,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "奮起のシュルフトワンズ"
       }
     ]
@@ -11445,6 +13309,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "英傑のレンジャーハンズ"
@@ -11462,6 +13330,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "マギカシャープール"
       }
     ]
@@ -11475,6 +13347,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "孤高のスナイプダガー"
@@ -11492,6 +13368,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "フィエルテロッド"
       }
     ]
@@ -11505,6 +13385,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "精霊の大杖"
@@ -11522,6 +13406,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "奮起のシュルフトガード"
       }
     ]
@@ -11535,6 +13423,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "ピュイサンスブレイド"
@@ -11552,6 +13444,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "暁紅のスティールセイバー"
       }
     ]
@@ -11565,6 +13461,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "炎王の大杖"
@@ -11582,6 +13482,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "エスパドンオブオラージュ"
       }
     ]
@@ -11595,6 +13499,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "暁紅のスティールガード"
@@ -11612,6 +13520,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "ロッドオブアルトゥーラ"
       }
     ]
@@ -11625,6 +13537,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "英傑のアサルトソード"
@@ -11642,6 +13558,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "暁紅のスティールソード"
       }
     ]
@@ -11655,6 +13575,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "孤高のレンジャーロッド"
@@ -11672,6 +13596,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "炎王の魔道弓"
       }
     ]
@@ -11685,6 +13613,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "孤高のスナイプアロウ"
@@ -11702,6 +13634,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "孤高のマジックワンズ"
       }
     ]
@@ -11715,6 +13651,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "カユーマルスグリンツ"
@@ -11732,6 +13672,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "奮起のシュルフトダガー"
       }
     ]
@@ -11745,6 +13689,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "クラテール"
@@ -11762,6 +13710,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "エッジオブアルトゥーラ"
       }
     ]
@@ -11775,6 +13727,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "ドゥーヴァスウォール"
@@ -11792,6 +13748,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "シールドオブアルトゥーラ"
       }
     ]
@@ -11805,6 +13765,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "孤高のマジックスタッフ"
@@ -11822,6 +13786,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "黒砕の槍"
       }
     ]
@@ -11835,6 +13803,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "フォールントゥルース"
@@ -11852,6 +13824,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "ダガーオブアルトゥーラ"
       }
     ]
@@ -11865,6 +13841,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "サーベルオブヴァーミリオン"
@@ -11882,6 +13862,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "精霊の魔道篭手"
       }
     ]
@@ -11895,6 +13879,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "孤高のアサルトブレイド"
@@ -11912,6 +13900,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "炎王のダガー"
       }
     ]
@@ -11925,6 +13917,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "黒砕の魔道篭手"
@@ -11942,6 +13938,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "ディーナーソリフェラム"
       }
     ]
@@ -11955,6 +13955,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "奮起のシュルフトロッド"
@@ -11972,6 +13976,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "奮起のシュルフトブレイド"
       }
     ]
@@ -11985,6 +13993,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "孤高のレンジャーハンズ"
@@ -12002,6 +14014,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "スタッフオブアルトゥーラ"
       }
     ]
@@ -12015,6 +14031,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "白翼の剣"
@@ -12032,6 +14052,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "奮起のシュルフトシューター"
       }
     ]
@@ -12045,6 +14069,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "孤高のスナイプランス"
@@ -12062,6 +14090,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "白翼のダガー"
       }
     ]
@@ -12075,6 +14107,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "ケインオブリュミエル"
@@ -12092,6 +14128,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "ブラーヴシールド"
       }
     ]
@@ -12105,6 +14145,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "ザールズヴェッセル"
@@ -12122,6 +14166,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "サジェスワンズ"
       }
     ]
@@ -12135,6 +14183,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "エッジオブヴァーミリオン"
@@ -12152,6 +14204,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "蛮勇のマジックワンズ"
       }
     ]
@@ -12165,6 +14221,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "白翼の盾"
@@ -12182,6 +14242,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "白翼の魔道弓"
       }
     ]
@@ -12195,6 +14259,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "イデアルシミター"
@@ -12212,6 +14280,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "精霊の弓"
       }
     ]
@@ -12225,6 +14297,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "ガードオブゲイーク"
@@ -12242,6 +14318,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "蛮勇のマジックスタッフ"
       }
     ]
@@ -12255,6 +14335,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "スタッフオブヴァーミリオン"
@@ -12272,6 +14356,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "ファルザネハガード"
       }
     ]
@@ -12285,6 +14373,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "孤高のアサルトシールド"
@@ -12302,6 +14394,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "黄金の盾"
       }
     ]
@@ -12315,6 +14411,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "蛮勇のレンジャーハンズ"
@@ -12332,6 +14432,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "ハンズオブクールツ"
       }
     ]
@@ -12345,6 +14449,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "ピュルガトワール"
@@ -12362,6 +14470,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "黒砕の魔道弓"
       }
     ]
@@ -12375,6 +14487,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "ギャリープワンズ"
@@ -12392,6 +14508,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "ユーチェスタッフ"
       }
     ]
@@ -12405,6 +14525,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "蛮勇のレンジャーウォール"
@@ -12422,6 +14546,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "ブレイドオブアルトゥーラ"
       }
     ]
@@ -12435,6 +14563,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "シャルール"
@@ -12452,6 +14584,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "クリュエルダガー"
       }
     ]
@@ -12465,6 +14601,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "白翼の杖"
@@ -12482,6 +14622,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "エクスプロジオン"
       }
     ]
@@ -12495,6 +14639,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "白翼の魔道剣"
@@ -12512,6 +14660,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "ロクサネスヴェール"
       }
     ]
@@ -12525,6 +14677,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "ザルリンドアックス"
@@ -12542,6 +14698,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "パトラートエッジ"
       }
     ]
@@ -12555,6 +14715,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "蛮勇のスナイプダガー"
@@ -12572,6 +14736,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "白翼の大剣"
       }
     ]
@@ -12585,6 +14753,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "怨嗟のチェインウォール"
@@ -12602,6 +14774,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "イラーデオブパベーゼ"
       }
     ]
@@ -12615,6 +14791,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "暁紅のスティールボウ"
@@ -12632,6 +14812,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "蛮勇のアサルトシールド"
       }
     ]
@@ -12645,6 +14829,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "黄金の槍"
@@ -12662,6 +14850,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "ランスオブカプラーン"
       }
     ]
@@ -12675,6 +14867,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "アルティノンソード"
@@ -12692,6 +14888,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "炎王の魔道篭手"
       }
     ]
@@ -12705,6 +14905,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "精霊の大剣"
@@ -12722,6 +14926,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "ダガーオブオンブル"
       }
     ]
@@ -12735,6 +14943,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "暁紅のスティールロッド"
@@ -12752,6 +14964,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "プレザンスウォール"
       }
     ]
@@ -12765,6 +14981,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "怨嗟のアイアングレイブ"
@@ -12782,6 +15002,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "ハンズオブアルトゥーラ"
       }
     ]
@@ -12795,6 +15019,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "炎王のロッド"
@@ -12812,6 +15040,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "黒砕の盾"
       }
     ]
@@ -12825,6 +15057,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "エピックスソフラーブ"
@@ -12842,6 +15078,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "ワンズオブエジデルハ"
       }
     ]
@@ -12855,6 +15095,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "アルサケスロウズ"
@@ -12872,6 +15116,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "蛮勇のスナイプアロウ"
       }
     ]
@@ -12885,6 +15133,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "怨嗟のギロチンエッジ"
@@ -12902,6 +15154,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "精霊の盾"
       }
     ]
@@ -12915,6 +15171,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "ボウオブトゥルビオン"
@@ -12932,6 +15192,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "黒砕の大剣"
       }
     ]
@@ -12945,6 +15209,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "ロッドオブヴァーミリオン"
@@ -12962,6 +15230,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "怨嗟のジュートボウ"
       }
     ]
@@ -12975,6 +15247,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "黄金の魔道篭手"
@@ -12992,6 +15268,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "ガードオブヴァーミリオン"
       }
     ]
@@ -13005,6 +15285,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "孤高のレンジャーウォール"
@@ -13022,6 +15306,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "スペルオブユラーン"
       }
     ]
@@ -13035,6 +15323,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "奮起のシュルフトシミター"
@@ -13052,6 +15344,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "炎王の弓"
       }
     ]
@@ -13065,6 +15361,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "ディリーメスピア"
@@ -13082,6 +15382,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "炎王の剣"
       }
     ]
@@ -13095,6 +15399,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "黒砕の杖"
@@ -13112,6 +15420,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "シュブリマシオン"
       }
     ]
@@ -13125,6 +15437,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "白翼の大盾"
@@ -13142,6 +15458,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "アロウオブアルトゥーラ"
       }
     ]
@@ -13155,6 +15475,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "黄金の大剣"
@@ -13172,6 +15496,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "サナズスクラマサクス"
       }
     ]
@@ -13185,6 +15513,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "精霊の魔道弓"
@@ -13202,6 +15534,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "エイムオブカールタル"
       }
     ]
@@ -13215,6 +15551,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "白翼の大杖"
@@ -13232,6 +15572,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "スタッフオブユノース"
       }
     ]
@@ -13245,6 +15589,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "英傑のスナイプランス"
@@ -13262,6 +15610,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "パッシオンソード"
       }
     ]
@@ -13275,6 +15627,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "アヴァールガントレット"
@@ -13292,6 +15648,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "ジーナスシューター"
       }
     ]
@@ -13305,6 +15665,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "白翼のロッド"
@@ -13322,6 +15686,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "怨嗟のソーブレード"
       }
     ]
@@ -13335,6 +15703,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "孤高のレンジャーシミター"
@@ -13352,6 +15724,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "炎王の魔道剣"
       }
     ]
@@ -13365,6 +15741,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "アームオブグラース"
@@ -13382,6 +15762,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "フォートオブフォンセ"
       }
     ]
@@ -13395,6 +15779,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "フランム"
@@ -13412,6 +15800,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "ルークスガントレット"
       }
     ]
@@ -13425,6 +15817,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "エリュプシオン"
@@ -13442,6 +15838,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "黒砕のロッド"
       }
     ]
@@ -13455,6 +15855,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "奮起のシュルフトソード"
@@ -13472,6 +15876,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "黒砕の魔道剣"
       }
     ]
@@ -13485,6 +15893,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "孤高のマジックスペル"
@@ -13502,6 +15914,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "蛮勇のアサルトソード"
       }
     ]
@@ -13515,6 +15931,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "ワンズオブヴァーミリオン"
@@ -13532,6 +15952,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "怨嗟のキンキーケイン"
       }
     ]
@@ -13545,6 +15969,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "暁紅のスティールシールド"
@@ -13562,6 +15990,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "スペルスオブティフォン"
       }
     ]
@@ -13575,6 +16007,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "黄金のダガー"
@@ -13592,6 +16028,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "アウクシリア"
       }
     ]
@@ -13605,6 +16045,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "シャフナッツセプター"
@@ -13622,6 +16066,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "ブレスアルダシール"
       }
     ]
@@ -13635,6 +16083,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "暁紅のスティールシューター"
@@ -13652,6 +16104,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "タラーネフウォール"
       }
     ]
@@ -13665,6 +16121,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "フォートオブフィーリ"
@@ -13682,6 +16142,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "英傑のアサルトシールド"
       }
     ]
@@ -13695,6 +16159,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "ジャリア"
@@ -13712,6 +16180,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "アヴァランシュ"
       }
     ]
@@ -13725,6 +16197,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "奮起のシュルフトケイン"
@@ -13742,6 +16218,10 @@
         "label": "武器"
       },
       {
+        "label": "杖",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "ジェネルースタッフ"
       }
     ]
@@ -13755,6 +16235,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "蛮勇のレンジャーロッド"
@@ -13772,6 +16256,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "炎王の大盾"
       }
     ]
@@ -13785,6 +16273,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "白翼の魔道篭手"
@@ -13802,6 +16294,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "デザストル"
       }
     ]
@@ -13815,6 +16311,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "黒砕の剣"
@@ -13832,6 +16332,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "奮起のシュルフトアーム"
       }
     ]
@@ -13845,6 +16349,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "暁紅のスティールケイン"
@@ -13862,6 +16370,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "奮起のシュルフトボウ"
       }
     ]
@@ -13875,6 +16387,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "精霊の槍"
@@ -13892,6 +16408,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "ボウオブヴァーミリオン"
       }
     ]
@@ -13905,6 +16425,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "ソードオブヴァーミリオン"
@@ -13922,6 +16446,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "レヴリーシューター"
       }
     ]
@@ -13935,6 +16463,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "イスカンダルシールス"
@@ -13952,6 +16484,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "炎王の大剣"
       }
     ]
@@ -13965,6 +16501,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "ランスオブヴァーミリオン"
@@ -13982,6 +16522,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "怨嗟のトリスペル"
       }
     ]
@@ -13995,6 +16539,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "アンスタンボウ"
@@ -14012,6 +16560,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "ランスオブアルトゥーラ"
       }
     ]
@@ -14025,6 +16577,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "暁紅のスティールワンズ"
@@ -14042,6 +16598,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "ロッドオブエタン"
       }
     ]
@@ -14055,6 +16615,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "孤高のアサルトソード"
@@ -14072,6 +16636,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "精霊の剣"
       }
     ]
@@ -14085,6 +16653,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "ボゾールグカルド"
@@ -14102,6 +16674,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "シャムスシューター"
       }
     ]
@@ -14115,6 +16691,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "蛮勇のアサルトブレイド"
@@ -14132,6 +16712,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "ロスタムスブレイズ"
       }
     ]
@@ -14145,6 +16729,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "エフォールスピア"
@@ -14162,6 +16750,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "暁紅のスティールダガー"
       }
     ]
@@ -14175,6 +16767,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "マルヤムロッド"
@@ -14192,6 +16788,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "パベーゼプリュイ"
       }
     ]
@@ -14205,6 +16805,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "ヘイズフェリドゥーン"
@@ -14222,6 +16826,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "白翼の弓"
       }
     ]
@@ -14235,6 +16843,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "暁紅のスティールアーム"
@@ -14252,6 +16864,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "英傑のアサルトブレイド"
       }
     ]
@@ -14265,6 +16881,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "英傑のマジックワンズ"
@@ -14282,6 +16902,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "英傑のレンジャーウォール"
       }
     ]
@@ -14295,6 +16919,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "ワンズオブラメール"
@@ -14312,6 +16940,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "黄金の剣"
       }
     ]
@@ -14325,6 +16957,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "サイフオブアルトゥーラ"
@@ -14342,6 +16978,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "怨嗟のレリーフシールド"
       }
     ]
@@ -14355,6 +16995,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "黒砕のダガー"
@@ -14372,6 +17016,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "精霊のダガー"
       }
     ]
@@ -14385,6 +17033,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "蛮勇のレンジャーシミター"
@@ -14402,6 +17054,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "フランベルジュオブグレール"
       }
     ]
@@ -14415,6 +17071,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "蛮勇のマジックスペル"
@@ -14432,6 +17092,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "ブレイドオブヴァーミリオン"
       }
     ]
@@ -14445,6 +17109,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "レイピアオブデェーヴェ"
@@ -14462,6 +17130,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "エッジオブアスラーン"
       }
     ]
@@ -14475,6 +17147,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "英傑のスナイプアロウ"
@@ -14492,6 +17168,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "ジャムシードダート"
       }
     ]
@@ -14505,6 +17185,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "奮起のシュルフトスピア"
@@ -14522,6 +17206,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "スペルオブアルトゥーラ"
       }
     ]
@@ -14535,6 +17223,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "黄金の大杖"
@@ -14552,6 +17244,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "黄金のロッド"
       }
     ]
@@ -14565,6 +17261,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "ブレッシュオブエクレール"
@@ -14582,6 +17282,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "黒砕の大杖"
       }
     ]
@@ -14595,6 +17299,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "盾",
+        "id": "item/weapon/shield"
       },
       {
         "label": "炎王の盾"
@@ -14612,6 +17320,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "スペルオブヴァーミリオン"
       }
     ]
@@ -14625,6 +17337,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "英傑のマジックスタッフ"
@@ -14642,6 +17358,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "サイスフーシャング"
       }
     ]
@@ -14655,6 +17375,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "黄金の魔道弓"
@@ -14672,6 +17396,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "フィラーシュブレイド"
       }
     ]
@@ -14685,6 +17413,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "アンフェール"
@@ -14702,6 +17434,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "英傑のレンジャーロッド"
       }
     ]
@@ -14715,6 +17451,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "英傑のレンジャーシミター"
@@ -14732,6 +17472,10 @@
         "label": "武器"
       },
       {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "アーフェトバジラール"
       }
     ]
@@ -14745,6 +17489,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "白翼の槍"
@@ -14762,6 +17510,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "トーチオブホロース"
       }
     ]
@@ -14775,6 +17527,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "英傑のスナイプダガー"
@@ -14792,6 +17548,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "怨嗟のスピネルアーム"
       }
     ]
@@ -14805,6 +17565,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "ワンズオブアルトゥーラ"
@@ -14822,6 +17586,10 @@
         "label": "武器"
       },
       {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "イスィークロッド"
       }
     ]
@@ -14835,6 +17603,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "フュネーリボウ"
@@ -14852,6 +17624,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "精霊の大盾"
       }
     ]
@@ -14865,6 +17641,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "精霊の魔道剣"
@@ -14882,6 +17662,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "ショレハブレイド"
       }
     ]
@@ -14895,6 +17679,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "怨嗟のバスタードソード"
@@ -14912,6 +17700,10 @@
         "label": "武器"
       },
       {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "蛮勇のスナイプランス"
       }
     ]
@@ -14925,6 +17717,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "精霊の杖"
@@ -14942,6 +17738,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "ウォールオブアルトゥーラ"
       }
     ]
@@ -14955,6 +17755,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "黄金の杖"
@@ -14972,6 +17776,10 @@
         "label": "武器"
       },
       {
+        "label": "弓",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "黒砕の弓"
       }
     ]
@@ -14985,6 +17793,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "精霊のロッド"
@@ -15002,6 +17814,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "怨嗟のスフェーンワンズ"
       }
     ]
@@ -15015,6 +17831,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "暁紅のスティールエッジ"
@@ -15032,6 +17852,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "クリスウラガン"
       }
     ]
@@ -15045,6 +17869,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "黒砕の大盾"
@@ -15062,6 +17890,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道弓",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "英傑のマジックスペル"
       }
     ]
@@ -15075,6 +17907,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "杖",
+        "id": "item/weapon/staff"
       },
       {
         "label": "炎王の杖"
@@ -15092,6 +17928,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "ウォールオブヴァーミリオン"
       }
     ]
@@ -15105,6 +17945,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "ロシュニボウ"
@@ -15122,6 +17966,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "ハンズオブヴァーミリオン"
       }
     ]
@@ -15135,6 +17983,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "炎王の槍"
@@ -15152,6 +18004,10 @@
         "label": "武器"
       },
       {
+        "label": "盾",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "奮起のシュルフトシールド"
       }
     ]
@@ -15165,6 +18021,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "弓",
+        "id": "item/weapon/bow"
       },
       {
         "label": "黄金の弓"
@@ -15182,6 +18042,10 @@
         "label": "武器"
       },
       {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "黄金の大盾"
       }
     ]
@@ -15195,6 +18059,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "精霊槍",
+        "id": "item/weapon/spear"
       },
       {
         "label": "暁紅のスティールランス"
@@ -15212,6 +18080,10 @@
         "label": "武器"
       },
       {
+        "label": "大杖",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "デルバルワンズ"
       }
     ]
@@ -15225,6 +18097,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ダガー",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "ダガーオブヴァシャーク"
@@ -15242,6 +18118,10 @@
         "label": "武器"
       },
       {
+        "label": "魔道剣",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "黄金の魔道剣"
       }
     ]
@@ -15255,6 +18135,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "大盾",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "ヴォルカン"
@@ -15272,6 +18156,10 @@
         "label": "武器"
       },
       {
+        "label": "片手剣",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "怨嗟のスパイクメイス"
       }
     ]
@@ -15285,6 +18173,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "魔道篭手",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "セターレフガントレット"
@@ -15302,6 +18194,10 @@
         "label": "武器"
       },
       {
+        "label": "大剣",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "エヴァポラシオン"
       }
     ]
@@ -15315,6 +18211,10 @@
       },
       {
         "label": "武器"
+      },
+      {
+        "label": "ロッド",
+        "id": "item/weapon/rod"
       },
       {
         "label": "怨嗟のマラカイトロッド"

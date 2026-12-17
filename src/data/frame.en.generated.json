@@ -3750,6 +3750,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Royal Family Chants Grimoire"
       }
     ]
@@ -3763,6 +3767,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Smoky Quartz"
@@ -3780,6 +3788,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Dragon Horn"
       }
     ]
@@ -3793,6 +3805,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Highly Viscous Slime Liquid"
@@ -3810,6 +3826,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Curse Prevention+"
       }
     ]
@@ -3823,6 +3843,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Relic Steel (Urteca District)"
@@ -3840,6 +3864,10 @@
         "label": "Material"
       },
       {
+        "label": "Refining Material: Armor",
+        "id": "item/material/refinewarmor"
+      },
+      {
         "label": "Quality Defense Upgrade Rock"
       }
     ]
@@ -3853,6 +3881,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Mystery Organs"
@@ -3870,6 +3902,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Demon Dog Pelt"
       }
     ]
@@ -3883,6 +3919,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Jet-black Dragon Scale"
@@ -3900,6 +3940,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Magickal Protection"
       }
     ]
@@ -3913,6 +3957,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Bitterblack Deed Box"
@@ -3930,6 +3978,10 @@
         "label": "Material"
       },
       {
+        "label": "Meat",
+        "id": "item/material/meat"
+      },
+      {
         "label": "Strong Acid Sac"
       }
     ]
@@ -3943,6 +3995,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Volcanic Sand"
@@ -3960,6 +4016,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Harpy Flight Feather"
       }
     ]
@@ -3973,6 +4033,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Spun Yarn"
@@ -3990,6 +4054,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Burning Magma Lump"
       }
     ]
@@ -4003,6 +4071,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Blow-Resistant Cloth"
@@ -4020,6 +4092,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Plankton Liquid"
       }
     ]
@@ -4033,6 +4109,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Blinding Immunity+"
@@ -4050,6 +4130,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Sacred Blessed Cloth"
       }
     ]
@@ -4063,6 +4147,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Northern Oregano"
@@ -4080,6 +4168,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Premium Shiny Silk"
       }
     ]
@@ -4093,6 +4185,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Dye",
+        "id": "item/material/dyes"
       },
       {
         "label": "Yellow Dye"
@@ -4110,6 +4206,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Undead Nail Shaving"
       }
     ]
@@ -4123,6 +4223,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Ape Fur"
@@ -4140,6 +4244,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Water Trinket (General)"
       }
     ]
@@ -4153,6 +4261,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Alchemite"
@@ -4170,6 +4282,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Warm Mud"
       }
     ]
@@ -4183,6 +4299,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Demon Wolf's Sinewy Meat"
@@ -4200,6 +4320,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Red Garnet"
       }
     ]
@@ -4213,6 +4337,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Corrupted Sealer Stone"
@@ -4230,6 +4358,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Cursed Withered Grass"
       }
     ]
@@ -4243,6 +4375,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Coarse Sand"
@@ -4260,6 +4396,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "White Shining Sand"
       }
     ]
@@ -4273,6 +4413,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Goremanticore's White Beard"
@@ -4290,6 +4434,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Bluecurrant"
       }
     ]
@@ -4303,6 +4451,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Cursed Bone Fragment"
@@ -4320,6 +4472,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Cockatrice Raven Pinion"
       }
     ]
@@ -4333,6 +4489,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Royal Crest Medal (Megadosys District)"
@@ -4350,6 +4510,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Victorious Chance Stone"
       }
     ]
@@ -4363,6 +4527,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Crystal Glass"
@@ -4380,6 +4548,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Feryana Sweet Mushroom"
       }
     ]
@@ -4393,6 +4565,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Demonic Gem"
@@ -4410,6 +4586,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Sphinx Azure Pinion"
       }
     ]
@@ -4423,6 +4603,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Giant Eyeball"
@@ -4440,6 +4624,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Giant's Molar"
       }
     ]
@@ -4453,6 +4641,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Topaz"
@@ -4470,6 +4662,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Alchemy Sealer Stone"
       }
     ]
@@ -4483,6 +4679,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Bewitching"
@@ -4500,6 +4700,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Stone-Curser's Tears"
       }
     ]
@@ -4513,6 +4717,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Murky Dragon Fang"
@@ -4530,6 +4738,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Giant Animal Skull"
       }
     ]
@@ -4543,6 +4755,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Blazing Ore"
@@ -4560,6 +4776,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Holy Protection+"
       }
     ]
@@ -4573,6 +4793,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Composite Organ"
@@ -4590,6 +4814,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Hematite Sand"
       }
     ]
@@ -4603,6 +4831,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Blaze Grass"
@@ -4620,6 +4852,10 @@
         "label": "Material"
       },
       {
+        "label": "Meat",
+        "id": "item/material/meat"
+      },
+      {
         "label": "Nightmare's Vocal Cords"
       }
     ]
@@ -4633,6 +4869,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Beast-Luring Meat"
@@ -4650,6 +4890,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Hard Leather Cloth"
       }
     ]
@@ -4663,6 +4907,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Dragonleather"
@@ -4680,6 +4928,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Alkahest"
       }
     ]
@@ -4693,6 +4945,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Transmuted Gold Feather"
@@ -4710,6 +4966,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Spectral Dragon Fang"
       }
     ]
@@ -4723,6 +4983,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Concentration)"
@@ -4740,6 +5004,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Flame Crystal"
       }
     ]
@@ -4753,6 +5021,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Otherworldly Drop"
@@ -4770,6 +5042,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Coconut-Scented Milkcap"
       }
     ]
@@ -4783,6 +5059,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Emerald"
@@ -4800,6 +5080,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Witch's Grimoire"
       }
     ]
@@ -4813,6 +5097,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Forbidden Horn of Corruption"
@@ -4830,6 +5118,10 @@
         "label": "Material"
       },
       {
+        "label": "Meat",
+        "id": "item/material/meat"
+      },
+      {
         "label": "Seabird Syrinx"
       }
     ]
@@ -4843,6 +5135,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Ice Protection+"
@@ -4860,6 +5156,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "High Quality Magick Medal"
       }
     ]
@@ -4873,6 +5173,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Giant Bone"
@@ -4890,6 +5194,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Flight Trinket (General)"
       }
     ]
@@ -4903,6 +5211,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Black Claw of Misfortune"
@@ -4920,6 +5232,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Volcanic Tuff"
       }
     ]
@@ -4933,6 +5249,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Defense"
@@ -4950,6 +5270,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Corpse-Eater's Horn"
       }
     ]
@@ -4963,6 +5287,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Spectral Dragon Claw"
@@ -4980,6 +5308,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Great Sorcery"
       }
     ]
@@ -4993,6 +5325,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Mandragora Leaf"
@@ -5010,6 +5346,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Snow Trinket (Emperor)"
       }
     ]
@@ -5023,6 +5363,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Beast Claw"
@@ -5040,6 +5384,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Mark of the Underworld"
       }
     ]
@@ -5053,6 +5401,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Undead Extract"
@@ -5070,6 +5422,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Ancient Warrior's Bone"
       }
     ]
@@ -5083,6 +5439,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Infected Giant Ulna"
@@ -5100,6 +5460,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Rough Thread"
       }
     ]
@@ -5113,6 +5477,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Protective Cloth"
@@ -5130,6 +5498,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Cockatrice Gastrolith"
       }
     ]
@@ -5143,6 +5515,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Highland Akadama"
@@ -5160,6 +5536,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Volcanic Glass"
       }
     ]
@@ -5173,6 +5553,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Corroded Giant Eyeball"
@@ -5190,6 +5574,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Lestania Marble"
       }
     ]
@@ -5203,6 +5591,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Mergan Cloth"
@@ -5220,6 +5612,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Giant's Horn"
       }
     ]
@@ -5233,6 +5629,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Azure Dragonscale"
@@ -5250,6 +5650,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Eye Ore"
       }
     ]
@@ -5263,6 +5667,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Sealing"
@@ -5280,6 +5688,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Water Trinket (Soldier)"
       }
     ]
@@ -5293,6 +5705,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Groaning Skull"
@@ -5310,6 +5726,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Natural Charcoal"
       }
     ]
@@ -5323,6 +5743,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Sinister Black Cloth"
@@ -5340,6 +5764,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Kingalite"
       }
     ]
@@ -5353,6 +5781,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Howling Blaze Lump"
@@ -5370,6 +5802,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Spirit Crystal"
       }
     ]
@@ -5383,6 +5819,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Shadowy Claw"
@@ -5400,6 +5840,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Royal Crest Medal (Urteca District)"
       }
     ]
@@ -5413,6 +5857,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Retainer's Spirit"
@@ -5430,6 +5878,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Pearl Mushroom"
       }
     ]
@@ -5443,6 +5895,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Dye",
+        "id": "item/material/dyes"
       },
       {
         "label": "Pink Dye"
@@ -5460,6 +5916,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Tree Man's Charred Branch"
       }
     ]
@@ -5473,6 +5933,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Dragon Temple's Blessed Cloth"
@@ -5490,6 +5954,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Protected Beast's Green Fur"
       }
     ]
@@ -5503,6 +5971,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Platinum Blood"
@@ -5520,6 +5992,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Dragon Fang"
       }
     ]
@@ -5533,6 +6009,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Fiend's Perch"
@@ -5550,6 +6030,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Bright Gold Feather"
       }
     ]
@@ -5563,6 +6047,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Snow Trinket (King)"
@@ -5580,6 +6068,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Soft Tissue Erasure Stone"
       }
     ]
@@ -5593,6 +6085,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Sinister Carrion"
@@ -5610,6 +6106,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Memento Fiber (Urteca District)"
       }
     ]
@@ -5623,6 +6123,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Resurrection)"
@@ -5640,6 +6144,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Mithril Ore"
       }
     ]
@@ -5653,6 +6161,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Ashen Flower Rock"
@@ -5670,6 +6182,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Silver Bristle"
       }
     ]
@@ -5683,6 +6199,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Gilded Prevention+"
@@ -5700,6 +6220,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Magick-Tinged Bone"
       }
     ]
@@ -5713,6 +6237,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Scroll of Tribute"
@@ -5730,6 +6258,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Snow Trinket (General)"
       }
     ]
@@ -5743,6 +6275,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Healing Drop"
@@ -5760,6 +6296,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Petrified Wood"
       }
     ]
@@ -5773,6 +6313,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Electrocution (Decreased Lightning Resist)+"
@@ -5790,6 +6334,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Zandoratalis"
       }
     ]
@@ -5803,6 +6351,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Crystallization+"
@@ -5820,6 +6372,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Depleted Magick Defense+"
       }
     ]
@@ -5833,6 +6389,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Refining Material: Weapons",
+        "id": "item/material/refineweapon"
       },
       {
         "label": "Quality Attack Upgrade Rock"
@@ -5850,6 +6410,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Mandragora Twig"
       }
     ]
@@ -5863,6 +6427,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Large Demon's Striped Pelt"
@@ -5880,6 +6448,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Dark Protection+"
       }
     ]
@@ -5893,6 +6465,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Dragonsbane IV"
@@ -5910,6 +6486,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Premium Fragrant Wood"
       }
     ]
@@ -5923,6 +6503,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Double Resist (Lowered Magick/Magick Defense)+"
@@ -5940,6 +6524,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Soft Soil"
       }
     ]
@@ -5953,6 +6541,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Demon's Prized Liquor"
@@ -5970,6 +6562,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Troll's Poisonous Moss"
       }
     ]
@@ -5983,6 +6579,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Stunning Prevention+"
@@ -6000,6 +6600,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Colossus Horn"
       }
     ]
@@ -6013,6 +6617,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Dye",
+        "id": "item/material/dyes"
       },
       {
         "label": "Red Dye"
@@ -6030,6 +6638,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Wind Twine"
       }
     ]
@@ -6043,6 +6655,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Demihuman Cutter Stone"
@@ -6060,6 +6676,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Holy"
       }
     ]
@@ -6073,6 +6693,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Sparkling Water"
@@ -6090,6 +6714,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Rainbow-Colored Claw"
       }
     ]
@@ -6103,6 +6731,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Old Brick Material"
@@ -6120,6 +6752,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Misleading Twig"
       }
     ]
@@ -6133,6 +6769,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Sidesplitting Laughter+"
@@ -6150,6 +6790,10 @@
         "label": "Material"
       },
       {
+        "label": "Meat",
+        "id": "item/material/meat"
+      },
+      {
         "label": "Cockatrice Poison Gland"
       }
     ]
@@ -6163,6 +6807,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Griffin Spinel"
@@ -6180,6 +6828,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Silken Sand"
       }
     ]
@@ -6193,6 +6845,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Depleted Defense+"
@@ -6210,6 +6866,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Spiritual Will Fragment"
       }
     ]
@@ -6223,6 +6883,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Magickal Defense"
@@ -6240,6 +6904,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Madness Amulet"
       }
     ]
@@ -6253,6 +6921,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Lumber",
+        "id": "item/material/wood"
       },
       {
         "label": "Rathnite Local Hardwood"
@@ -6270,6 +6942,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Black Wood"
       }
     ]
@@ -6283,6 +6959,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Discolored Spore-covered Feather"
@@ -6300,6 +6980,10 @@
         "label": "Material"
       },
       {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
+      },
+      {
         "label": "Fruit of Inspiration (Restoration)"
       }
     ]
@@ -6313,6 +6997,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Spider Thread"
@@ -6330,6 +7018,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "The Wise Wizard's Chronicles"
       }
     ]
@@ -6343,6 +7035,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Ancient Wheat Ear"
@@ -6360,6 +7056,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Gala Mushroom"
       }
     ]
@@ -6373,6 +7073,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Flame Mushroom"
@@ -6390,6 +7094,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Magick Silt"
       }
     ]
@@ -6403,6 +7111,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Wijnruit"
@@ -6420,6 +7132,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Blazing Lizard Pelt"
       }
     ]
@@ -6433,6 +7149,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Winged Crest Ring Plate"
@@ -6450,6 +7170,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Rotten Tree"
       }
     ]
@@ -6463,6 +7187,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Ancient Grimoire"
@@ -6480,6 +7208,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Sphinx Hair"
       }
     ]
@@ -6493,6 +7225,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Cave Shrimp Eggs"
@@ -6510,6 +7246,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Bird Feather"
       }
     ]
@@ -6523,6 +7263,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Protection)"
@@ -6540,6 +7284,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Ringing Ore"
       }
     ]
@@ -6553,6 +7301,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Supple Fur"
@@ -6570,6 +7322,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "High Quality Gala Mushroom"
       }
     ]
@@ -6583,6 +7339,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Greater Tarring+"
@@ -6600,6 +7360,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Sealing+"
       }
     ]
@@ -6613,6 +7377,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Heavy)"
@@ -6630,6 +7398,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Pigeon Blood"
       }
     ]
@@ -6643,6 +7415,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Rose Megadosys"
@@ -6660,6 +7436,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Fatal Poison+"
       }
     ]
@@ -6673,6 +7453,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Thick Dragonscale"
@@ -6690,6 +7474,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Fallen Soldier Stone"
       }
     ]
@@ -6703,6 +7491,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Pure White Mane"
@@ -6720,6 +7512,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Fire Protection+"
       }
     ]
@@ -6733,6 +7529,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Dream and Reality"
@@ -6750,6 +7550,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Animal Bone"
       }
     ]
@@ -6763,6 +7567,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Lightning"
@@ -6780,6 +7588,10 @@
         "label": "Material"
       },
       {
+        "label": "Dye",
+        "id": "item/material/dyes"
+      },
+      {
         "label": "Black Dye"
       }
     ]
@@ -6793,6 +7605,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Sanctity (Decreased Holy Resist)+"
@@ -6810,6 +7626,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "White Wood"
       }
     ]
@@ -6823,6 +7643,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Demon Envoy's Horn"
@@ -6840,6 +7664,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Steel Featherwork"
       }
     ]
@@ -6853,6 +7681,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Giant Killer Stone"
@@ -6870,6 +7702,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Bone Pearl"
       }
     ]
@@ -6883,6 +7719,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Portcrystal to Ruin"
@@ -6900,6 +7740,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Pyroclastic Rock"
       }
     ]
@@ -6913,6 +7757,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Giant Single Pelt"
@@ -6930,6 +7778,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Simple Purification Crystal"
       }
     ]
@@ -6943,6 +7795,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Filament"
@@ -6960,6 +7816,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Temple Garden Dragon Cotton"
       }
     ]
@@ -6973,6 +7833,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Bright Fire Wing"
@@ -6990,6 +7854,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Iron Thread"
       }
     ]
@@ -7003,6 +7871,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Lindwurm Fin"
@@ -7020,6 +7892,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Sand of Reminiscence"
       }
     ]
@@ -7033,6 +7909,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Fire"
@@ -7050,6 +7930,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Fine Femur"
       }
     ]
@@ -7063,6 +7947,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Smoldering Crown Horn"
@@ -7080,6 +7968,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Memento Fiber (Megadosys District)"
       }
     ]
@@ -7093,6 +7985,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Star Sphene"
@@ -7110,6 +8006,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Cloud Trinket (Soldier)"
       }
     ]
@@ -7123,6 +8023,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Scarred Lizardscale Pelt"
@@ -7140,6 +8044,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Pixie Mock Wing"
       }
     ]
@@ -7153,6 +8061,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Low-Grade Reinforced Armor"
@@ -7170,6 +8082,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Smooth White Mud"
       }
     ]
@@ -7183,6 +8099,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Giant Fur"
@@ -7200,6 +8120,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Amber Dragonscale"
       }
     ]
@@ -7213,6 +8137,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Envoy's Loathsome Tail"
@@ -7230,6 +8158,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Griffin Feather"
       }
     ]
@@ -7243,6 +8175,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Weaken)"
@@ -7260,6 +8196,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Troll's Blue Poisonous Moss"
       }
     ]
@@ -7273,6 +8213,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Cracked Black Horn"
@@ -7290,6 +8234,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Goblin Horn"
       }
     ]
@@ -7303,6 +8251,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Giant Apophyllite"
@@ -7320,6 +8272,10 @@
         "label": "Material"
       },
       {
+        "label": "Metal",
+        "id": "item/material/metal"
+      },
+      {
         "label": "Flicker Gem"
       }
     ]
@@ -7333,6 +8289,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Reward Medal"
@@ -7350,6 +8310,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Double Resist (Lowered Strength/Defense)+"
       }
     ]
@@ -7363,6 +8327,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Leather Cord"
@@ -7380,6 +8348,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Fine mahogany wood"
       }
     ]
@@ -7393,6 +8365,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Cloud Trinket (Emperor)"
@@ -7410,6 +8386,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Magickal Potion"
       }
     ]
@@ -7423,6 +8403,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Fearless)"
@@ -7440,6 +8424,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "White Bone Rock"
       }
     ]
@@ -7453,6 +8441,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Glossy Black Feather"
@@ -7470,6 +8462,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Eagle's Damaged Talon"
       }
     ]
@@ -7483,6 +8479,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Fiend Expeller Stone"
@@ -7500,6 +8500,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Rosewood"
       }
     ]
@@ -7513,6 +8517,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Soul Siphoning Cloth"
@@ -7530,6 +8538,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Dark Clouds Smoky Quartz"
       }
     ]
@@ -7543,6 +8555,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Superior Magick (Frozen)+"
@@ -7560,6 +8576,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Tar Prevention+"
       }
     ]
@@ -7573,6 +8593,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Relic Steel (Megadosys District)"
@@ -7590,6 +8614,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Orcish Cloth"
       }
     ]
@@ -7603,6 +8631,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Witch's Velvet"
@@ -7620,6 +8652,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Thousand-Year Moss"
       }
     ]
@@ -7633,6 +8669,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Ent Seed"
@@ -7650,6 +8690,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Poison Prevention+"
       }
     ]
@@ -7663,6 +8707,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Bluish Gray Dragonscale"
@@ -7680,6 +8728,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Gleipnir"
       }
     ]
@@ -7693,6 +8745,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Other",
+        "id": "item/material/etc"
       },
       {
         "label": "Executor's Spirit"
@@ -7710,6 +8766,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Demon Leather Tanning Solution"
       }
     ]
@@ -7723,6 +8783,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Lumber",
+        "id": "item/material/wood"
       },
       {
         "label": "High Quality Wood"
@@ -7740,6 +8804,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Moonlight Mushroom"
       }
     ]
@@ -7753,6 +8821,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Crab Brittlegill"
@@ -7770,6 +8842,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Drench Prevention+"
       }
     ]
@@ -7783,6 +8859,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Dragonsbane"
@@ -7800,6 +8880,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Bone Meal"
       }
     ]
@@ -7813,6 +8897,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Lumber",
+        "id": "item/material/wood"
       },
       {
         "label": "Writhing Live Bark"
@@ -7830,6 +8918,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Bloodied Giant Tusk"
       }
     ]
@@ -7843,6 +8935,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Spirit Resonance Mudsand"
@@ -7860,6 +8956,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Urteca Hot Spring Water"
       }
     ]
@@ -7873,6 +8973,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Drómi"
@@ -7890,6 +8994,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Ancient Wheat"
       }
     ]
@@ -7903,6 +9011,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Scorched Mushroom"
@@ -7920,6 +9032,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Energy Liquid"
       }
     ]
@@ -7933,6 +9049,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Harpy Breast Meat"
@@ -7950,6 +9070,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Fragility+"
       }
     ]
@@ -7963,6 +9087,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Dye",
+        "id": "item/material/dyes"
       },
       {
         "label": "Green Dye"
@@ -7980,6 +9108,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Snow Trinket (Soldier)"
       }
     ]
@@ -7993,6 +9125,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Sancto Sap"
@@ -8010,6 +9146,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Dazzling Silver Plume"
       }
     ]
@@ -8023,6 +9163,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Water Dragon Fang"
@@ -8040,6 +9184,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Strong Thread"
       }
     ]
@@ -8053,6 +9201,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Griffin Glossy Plume"
@@ -8070,6 +9222,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Beast Fur"
       }
     ]
@@ -8083,6 +9239,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Twilight (Decreased Dark Resist)+"
@@ -8100,6 +9260,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Water Trinket (King)"
       }
     ]
@@ -8113,6 +9277,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Ogre's Horn"
@@ -8130,6 +9298,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Ribbon of Rich Bounty"
       }
     ]
@@ -8143,6 +9315,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Charged Great Vessel"
@@ -8160,6 +9336,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Golden Mistletoe"
       }
     ]
@@ -8173,6 +9353,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Animal Fur"
@@ -8190,6 +9374,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Forbidden Gold Sand"
       }
     ]
@@ -8203,6 +9391,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Evil Dragon's Chin Spike"
@@ -8220,6 +9412,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Darkness"
       }
     ]
@@ -8233,6 +9429,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Padding"
@@ -8250,6 +9450,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Tree Core Grass"
       }
     ]
@@ -8263,6 +9467,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of True Shadow"
@@ -8280,6 +9488,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Alchemic Wood"
       }
     ]
@@ -8293,6 +9505,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Black Ore"
@@ -8310,6 +9526,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Underworld Drop"
       }
     ]
@@ -8323,6 +9543,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Strong Acid Slime Piece"
@@ -8340,6 +9564,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Transmuted Fur"
       }
     ]
@@ -8353,6 +9581,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Blob Flesh"
@@ -8370,6 +9602,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "King Bay Leaf"
       }
     ]
@@ -8383,6 +9619,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Tinctura"
@@ -8400,6 +9640,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Dragon Slayer's Stone"
       }
     ]
@@ -8413,6 +9657,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Cloud Trinket (King)"
@@ -8430,6 +9678,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Manticore Raw Pelt"
       }
     ]
@@ -8443,6 +9695,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Ogre Fur"
@@ -8460,6 +9716,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Speckled Mood Garnet"
       }
     ]
@@ -8473,6 +9733,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Cave Shrimp"
@@ -8490,6 +9754,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Sleep Prevention+"
       }
     ]
@@ -8503,6 +9771,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "String",
+        "id": "item/material/thread"
       },
       {
         "label": "Demon Thread"
@@ -8520,6 +9792,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Fireproof Cord"
       }
     ]
@@ -8533,6 +9809,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Cursed Cloth"
@@ -8550,6 +9830,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Blue Alluvial Gold"
       }
     ]
@@ -8563,6 +9847,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Attraction)"
@@ -8580,6 +9868,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Sequoia Wood"
       }
     ]
@@ -8593,6 +9885,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Deformed Horn of Misfortune"
@@ -8610,6 +9906,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Necrophagous Bristle"
       }
     ]
@@ -8623,6 +9923,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Bronze Tail Feather"
@@ -8640,6 +9944,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Demonic Fowl Feather"
       }
     ]
@@ -8653,6 +9961,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Discolored Hard Horn"
@@ -8670,6 +9982,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Safeguarding Satin"
       }
     ]
@@ -8683,6 +9999,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Lumber",
+        "id": "item/material/wood"
       },
       {
         "label": "Giant Caterpillar"
@@ -8700,6 +10020,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Void's Heartbeat"
       }
     ]
@@ -8713,6 +10037,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Cloud Trinket (General)"
@@ -8730,6 +10058,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Torpor Prevention+"
       }
     ]
@@ -8743,6 +10075,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Moth Hard Gem"
@@ -8760,6 +10096,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Volcanic Mountain Ash"
       }
     ]
@@ -8773,6 +10113,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Fine Bleached Bone"
@@ -8790,6 +10134,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Brittle Sandstone"
       }
     ]
@@ -8803,6 +10151,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Lightning Protection+"
@@ -8820,6 +10172,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Silver Eye Ore"
       }
     ]
@@ -8833,6 +10189,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fur",
+        "id": "item/material/hair"
       },
       {
         "label": "Medusa's Serpent Hair"
@@ -8850,6 +10210,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Deeper Sleep+"
       }
     ]
@@ -8863,6 +10227,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Toadstool Sitter"
@@ -8880,6 +10248,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Flight Trinket (Soldier)"
       }
     ]
@@ -8893,6 +10265,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Mandragora Mushroom"
@@ -8910,6 +10286,10 @@
         "label": "Material"
       },
       {
+        "label": "Refining Material: Weapons",
+        "id": "item/material/refineweapon"
+      },
+      {
         "label": "Attack Upgrade Rock"
       }
     ]
@@ -8923,6 +10303,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Dragon Temple's Charm"
@@ -8940,6 +10324,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Clear Insect Wing"
       }
     ]
@@ -8953,6 +10341,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Cursed Spine"
@@ -8970,6 +10362,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Greater Torpor+"
       }
     ]
@@ -8983,6 +10379,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Regional Material",
+        "id": "item/material/local"
       },
       {
         "label": "Royal Blazing Rock"
@@ -9000,6 +10400,10 @@
         "label": "Material"
       },
       {
+        "label": "Lumber",
+        "id": "item/material/wood"
+      },
+      {
         "label": "Morrow Lauan Wood"
       }
     ]
@@ -9013,6 +10417,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Goblin's Flower"
@@ -9030,6 +10438,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Glittering Gold+"
       }
     ]
@@ -9043,6 +10455,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Belladonna"
@@ -9060,6 +10476,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Water Purification Stone Powder"
       }
     ]
@@ -9073,6 +10493,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Reddish Dragon Scale"
@@ -9090,6 +10514,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Sacred Flame Steel"
       }
     ]
@@ -9103,6 +10531,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Cursed Skull"
@@ -9120,6 +10552,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Cobalt Heliotrope"
       }
     ]
@@ -9133,6 +10569,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Zircon"
@@ -9150,6 +10590,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Sanctity+"
       }
     ]
@@ -9163,6 +10607,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Pawn Inspiration",
+        "id": "item/material/flair"
       },
       {
         "label": "Fruit of Inspiration (Harden)"
@@ -9180,6 +10628,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Thick Bone"
       }
     ]
@@ -9193,6 +10645,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Dye",
+        "id": "item/material/dyes"
       },
       {
         "label": "Blue Dye"
@@ -9210,6 +10666,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Goat Horn"
       }
     ]
@@ -9223,6 +10683,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Elemental Lace"
@@ -9240,6 +10704,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Deenan Hyssop"
       }
     ]
@@ -9253,6 +10721,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Lumber",
+        "id": "item/material/wood"
       },
       {
         "label": "Gold-Striped Hardwood"
@@ -9270,6 +10742,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Beast's Mane"
       }
     ]
@@ -9283,6 +10759,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Phlogopite"
@@ -9300,6 +10780,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Demon Crystal of Atonement"
       }
     ]
@@ -9313,6 +10797,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Huge Dragon Bone Lump"
@@ -9330,6 +10818,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Shiny white Bonebiter Beetle"
       }
     ]
@@ -9343,6 +10835,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Demon Beast's Liver"
@@ -9360,6 +10856,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Magickal Giant Bones"
       }
     ]
@@ -9373,6 +10873,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Ore",
+        "id": "item/material/ore"
       },
       {
         "label": "Black Blade Fragment"
@@ -9390,6 +10894,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Farana Mint"
       }
     ]
@@ -9403,6 +10911,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Petrification Prevention+"
@@ -9420,6 +10932,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Rock Leather"
       }
     ]
@@ -9433,6 +10949,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "War Demon's Ancestor Nasal Cartilage"
@@ -9450,6 +10970,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Courtly Cloth"
       }
     ]
@@ -9463,6 +10987,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Griffin Beak"
@@ -9480,6 +11008,10 @@
         "label": "Material"
       },
       {
+        "label": "Bone",
+        "id": "item/material/bone"
+      },
+      {
         "label": "Mutated Bone Lump"
       }
     ]
@@ -9493,6 +11025,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Refining Material: Armor",
+        "id": "item/material/refinewarmor"
       },
       {
         "label": "Defense Upgrade Rock"
@@ -9510,6 +11046,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Great Strength"
       }
     ]
@@ -9523,6 +11063,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Manticore's Scorpion Tail"
@@ -9540,6 +11084,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Stifle Prevention+"
       }
     ]
@@ -9553,6 +11101,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Waterweed"
@@ -9570,6 +11122,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Ogrekin Slasher Stone"
       }
     ]
@@ -9583,6 +11139,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
       },
       {
         "label": "Crest of Firm Protection+"
@@ -9600,6 +11160,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Sinister Horn"
       }
     ]
@@ -9613,6 +11177,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Angules Horn"
@@ -9630,6 +11198,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Demonic Beast Snakeskin"
       }
     ]
@@ -9643,6 +11215,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Rainbow Eye Gem"
@@ -9660,6 +11236,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Undead Destroyer Stone"
       }
     ]
@@ -9673,6 +11253,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Chaotic Dark Dragonscale"
@@ -9690,6 +11274,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Skeleton Smasher Stone"
       }
     ]
@@ -9703,6 +11291,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Gem",
+        "id": "item/material/gem"
       },
       {
         "label": "Eye Gem"
@@ -9720,6 +11312,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Blunt Impact+"
       }
     ]
@@ -9733,6 +11329,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Rock-Cutter"
@@ -9750,6 +11350,10 @@
         "label": "Material"
       },
       {
+        "label": "Horn",
+        "id": "item/material/corner"
+      },
+      {
         "label": "Sharp Back Spine"
       }
     ]
@@ -9763,6 +11367,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Flight Trinket (Emperor)"
@@ -9780,6 +11388,10 @@
         "label": "Material"
       },
       {
+        "label": "Other",
+        "id": "item/material/etc"
+      },
+      {
         "label": "Small Flame Remains"
       }
     ]
@@ -9793,6 +11405,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Skin",
+        "id": "item/material/skin"
       },
       {
         "label": "Dragon's Inverse Scale"
@@ -9810,6 +11426,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Strong Heat-Resistant Scale"
       }
     ]
@@ -9823,6 +11443,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of Ice"
@@ -9840,6 +11464,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Protection"
       }
     ]
@@ -9853,6 +11481,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Spirit Purifier Stone"
@@ -9870,6 +11502,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Animal Hunter Stone"
       }
     ]
@@ -9883,6 +11519,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Ambrosial Beast-Steak"
@@ -9900,6 +11540,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Stiff Crocodile Skin"
       }
     ]
@@ -9913,6 +11557,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Black Skull"
@@ -9930,6 +11578,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Fluttering Rags"
       }
     ]
@@ -9943,6 +11595,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "Magickal Constructs Destruction Stone"
@@ -9960,6 +11616,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unidentified Dragon Trinket (High Scepter)"
       }
     ]
@@ -9973,6 +11633,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "War Demon Ancestor's Large Tusk"
@@ -9990,6 +11654,10 @@
         "label": "Material"
       },
       {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
+      },
+      {
         "label": "Sandcrystal"
       }
     ]
@@ -10003,6 +11671,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Blessed Drop"
@@ -10020,6 +11692,10 @@
         "label": "Material"
       },
       {
+        "label": "Ore",
+        "id": "item/material/ore"
+      },
+      {
         "label": "Adamas Ore"
       }
     ]
@@ -10033,6 +11709,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Bone",
+        "id": "item/material/bone"
       },
       {
         "label": "Dry Bone"
@@ -10050,6 +11730,10 @@
         "label": "Material"
       },
       {
+        "label": "Gem",
+        "id": "item/material/gem"
+      },
+      {
         "label": "Craft-grade Small Sparkling Gemstones"
       }
     ]
@@ -10063,6 +11747,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Sharp Claw"
@@ -10080,6 +11768,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Elana Water"
       }
     ]
@@ -10093,6 +11785,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Grotesque Burning Horn"
@@ -10110,6 +11806,10 @@
         "label": "Material"
       },
       {
+        "label": "Meat",
+        "id": "item/material/meat"
+      },
+      {
         "label": "Winged Beast's Heart"
       }
     ]
@@ -10123,6 +11823,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Polishing Sand"
@@ -10140,6 +11844,10 @@
         "label": "Material"
       },
       {
+        "label": "Fur",
+        "id": "item/material/hair"
+      },
+      {
         "label": "Magick Lion's Large Mane"
       }
     ]
@@ -10153,6 +11861,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Sand",
+        "id": "item/material/sandmaterial"
       },
       {
         "label": "Forest Chernozem"
@@ -10170,6 +11882,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Undead Wolf's Fang"
       }
     ]
@@ -10183,6 +11899,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Bitterblack Orb"
@@ -10200,6 +11920,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Cursed Exorciser Stone"
       }
     ]
@@ -10213,6 +11937,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
       },
       {
         "label": "War-Ready Break Stone"
@@ -10230,6 +11958,10 @@
         "label": "Material"
       },
       {
+        "label": "Feather",
+        "id": "item/material/feather"
+      },
+      {
         "label": "Transformed black wing membrane"
       }
     ]
@@ -10243,6 +11975,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Twilight+"
@@ -10260,6 +11996,10 @@
         "label": "Material"
       },
       {
+        "label": "Grass",
+        "id": "item/material/grass"
+      },
+      {
         "label": "Blue Flower"
       }
     ]
@@ -10273,6 +12013,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Old Geranium"
@@ -10290,6 +12034,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Armor",
+        "id": "item/material/crestarmor"
+      },
+      {
         "label": "Crest of Frail Prevention+"
       }
     ]
@@ -10303,6 +12051,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Liquid",
+        "id": "item/material/liquid"
       },
       {
         "label": "Cockatrice Liquor"
@@ -10320,6 +12072,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Gusty Winds Stone"
       }
     ]
@@ -10333,6 +12089,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Horn",
+        "id": "item/material/corner"
       },
       {
         "label": "Zuhl's Large Horn"
@@ -10350,6 +12110,10 @@
         "label": "Material"
       },
       {
+        "label": "Cloth",
+        "id": "item/material/cloth"
+      },
+      {
         "label": "Fluffly Ghost Cloth"
       }
     ]
@@ -10363,6 +12127,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Orc's War Tusk"
@@ -10380,6 +12148,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Bitterblack Chest of the Farthest End"
       }
     ]
@@ -10393,6 +12165,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Cloth",
+        "id": "item/material/cloth"
       },
       {
         "label": "Spider Mesh"
@@ -10410,6 +12186,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Spectral Dragonscale"
       }
     ]
@@ -10423,6 +12203,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
       },
       {
         "label": "Stagnant Shroom"
@@ -10440,6 +12224,10 @@
         "label": "Material"
       },
       {
+        "label": "Regional Material",
+        "id": "item/material/local"
+      },
+      {
         "label": "Flame Apex Sacred Tree"
       }
     ]
@@ -10453,6 +12241,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Cursed Letter"
@@ -10470,6 +12262,10 @@
         "label": "Material"
       },
       {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
+      },
+      {
         "label": "Crest of Electrocution+"
       }
     ]
@@ -10483,6 +12279,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Grass",
+        "id": "item/material/grass"
       },
       {
         "label": "Ashen Grass"
@@ -10500,6 +12300,10 @@
         "label": "Material"
       },
       {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
+      },
+      {
         "label": "Unappraised Water Trinket (Emperor)"
       }
     ]
@@ -10513,6 +12317,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "War Dancing Large Feather"
@@ -10530,6 +12338,10 @@
         "label": "Material"
       },
       {
+        "label": "Special Material",
+        "id": "item/material/specialmaterial"
+      },
+      {
         "label": "Winged Slayer's Stone"
       }
     ]
@@ -10543,6 +12355,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Meat",
+        "id": "item/material/meat"
       },
       {
         "label": "Still-Beating Heart"
@@ -10560,6 +12376,10 @@
         "label": "Material"
       },
       {
+        "label": "Liquid",
+        "id": "item/material/liquid"
+      },
+      {
         "label": "Valley Spring Water"
       }
     ]
@@ -10573,6 +12393,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Fang",
+        "id": "item/material/fang"
       },
       {
         "label": "Behemoth Fang"
@@ -10590,6 +12414,10 @@
         "label": "Material"
       },
       {
+        "label": "Mushroom",
+        "id": "item/material/mushroom"
+      },
+      {
         "label": "Quality Gala Mushroom"
       }
     ]
@@ -10603,6 +12431,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Appraised Jewelry",
+        "id": "item/material/jewel"
       },
       {
         "label": "Unappraised Flight Trinket (King)"
@@ -10620,6 +12452,10 @@
         "label": "Material"
       },
       {
+        "label": "Skin",
+        "id": "item/material/skin"
+      },
+      {
         "label": "Moist Black Leather"
       }
     ]
@@ -10633,6 +12469,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Scroll",
+        "id": "item/material/scroll"
       },
       {
         "label": "Scroll of the Starry Sky"
@@ -10650,6 +12490,10 @@
         "label": "Material"
       },
       {
+        "label": "String",
+        "id": "item/material/thread"
+      },
+      {
         "label": "Gold Thread"
       }
     ]
@@ -10663,6 +12507,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Crest: Weapons",
+        "id": "item/material/crestweapon"
       },
       {
         "label": "Crest of Drowning+"
@@ -10680,6 +12528,10 @@
         "label": "Material"
       },
       {
+        "label": "Scroll",
+        "id": "item/material/scroll"
+      },
+      {
         "label": "Scroll of Sorcery"
       }
     ]
@@ -10695,6 +12547,10 @@
         "label": "Material"
       },
       {
+        "label": "Fang",
+        "id": "item/material/fang"
+      },
+      {
         "label": "Dark-filled Black Claw"
       }
     ]
@@ -10708,6 +12564,10 @@
       },
       {
         "label": "Material"
+      },
+      {
+        "label": "Feather",
+        "id": "item/material/feather"
       },
       {
         "label": "Harpy Pinion"
@@ -10890,7 +12750,7 @@
         "label": "Material"
       },
       {
-        "label": "meat|flesh"
+        "label": "Meat"
       }
     ]
   },
@@ -10920,7 +12780,7 @@
         "label": "Material"
       },
       {
-        "label": "mushroom"
+        "label": "Mushroom"
       }
     ]
   },
@@ -10935,7 +12795,7 @@
         "label": "Material"
       },
       {
-        "label": "ore|mineral|crystal"
+        "label": "Ore"
       }
     ]
   },
@@ -11432,6 +13292,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Rousing Schlucht Wand"
       }
     ]
@@ -11445,6 +13309,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Hero's Ranger Hands"
@@ -11462,6 +13330,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Magicka Shapur"
       }
     ]
@@ -11475,6 +13347,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Solitary's Snipe Daggers"
@@ -11492,6 +13368,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Fierte Rod"
       }
     ]
@@ -11505,6 +13385,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Spirit's Archistaff"
@@ -11522,6 +13406,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Rousing Schlucht Guard"
       }
     ]
@@ -11535,6 +13423,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Puissance Blade"
@@ -11552,6 +13444,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Red Dawn's Steel Saber"
       }
     ]
@@ -11565,6 +13461,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Fire King's Archistaff"
@@ -11582,6 +13482,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Espadon of Orage"
       }
     ]
@@ -11595,6 +13499,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Red Dawn's Steel Guard"
@@ -11612,6 +13520,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Rod of Altura"
       }
     ]
@@ -11625,6 +13537,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Hero's Assault Sword"
@@ -11642,6 +13558,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Red Dawn's Steel Sword"
       }
     ]
@@ -11655,6 +13575,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Solitary Ranger's Rod"
@@ -11672,6 +13596,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Fire King's Magick Bow"
       }
     ]
@@ -11685,6 +13613,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Solitary Snipe Arrow"
@@ -11702,6 +13634,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Solitary Magick Wand"
       }
     ]
@@ -11715,6 +13651,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Keyumars Glinz"
@@ -11732,6 +13672,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Rousing Schlucht Daggers"
       }
     ]
@@ -11745,6 +13689,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Krater"
@@ -11762,6 +13710,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Edge of Altura"
       }
     ]
@@ -11775,6 +13727,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Dúva's Wall"
@@ -11792,6 +13748,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Shield of Altura"
       }
     ]
@@ -11805,6 +13765,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Solitary Magick Staff"
@@ -11822,6 +13786,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Blackshatter Spear"
       }
     ]
@@ -11835,6 +13803,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Fallen Truth"
@@ -11852,6 +13824,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Daggers of Altura"
       }
     ]
@@ -11865,6 +13841,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Saber of Vermilion"
@@ -11882,6 +13862,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Magick Gauntlet of the Spirit"
       }
     ]
@@ -11895,6 +13879,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Solitary Assault Blade"
@@ -11912,6 +13900,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Fire King's Daggers"
       }
     ]
@@ -11925,6 +13917,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Blackshatter Magick Gauntlet"
@@ -11942,6 +13938,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Dina Soliferreum"
       }
     ]
@@ -11955,6 +13955,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Rousing Schlucht Rod"
@@ -11972,6 +13976,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Rousing Schlucht Blade"
       }
     ]
@@ -11985,6 +13993,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Solitary Ranger's Hands"
@@ -12002,6 +14014,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Staff of Altura"
       }
     ]
@@ -12015,6 +14031,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "White Wings' Sword"
@@ -12032,6 +14052,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Rousing Schlucht Shooter"
       }
     ]
@@ -12045,6 +14069,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Solitary's Snipe Lance"
@@ -12062,6 +14090,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "White Wings' Daggers"
       }
     ]
@@ -12075,6 +14107,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Cane of Lumiere"
@@ -12092,6 +14128,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Brave Shield"
       }
     ]
@@ -12105,6 +14145,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Saar's Vessel"
@@ -12122,6 +14166,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Sagesse Wand"
       }
     ]
@@ -12135,6 +14183,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Edge of Vermilion"
@@ -12152,6 +14204,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Savage Courage Magick Wand"
       }
     ]
@@ -12165,6 +14221,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "White Wings' Shield"
@@ -12182,6 +14242,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "White Wings's Magick Bow"
       }
     ]
@@ -12195,6 +14259,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Ideal Scimitar"
@@ -12212,6 +14280,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Spirit's Bow"
       }
     ]
@@ -12225,6 +14297,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Guard of Ghirkud"
@@ -12242,6 +14318,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Savage Courage Magick Staff"
       }
     ]
@@ -12255,6 +14335,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Staff of Vermilion"
@@ -12272,6 +14356,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Farzaneh Guard"
       }
     ]
@@ -12285,6 +14373,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Solitary Assault Shield"
@@ -12302,6 +14394,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Golden Shield"
       }
     ]
@@ -12315,6 +14411,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Savage Courage Ranger Hands"
@@ -12332,6 +14432,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Hand of Kurts"
       }
     ]
@@ -12345,6 +14449,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Purgatoire"
@@ -12362,6 +14470,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Blackshatter Magick Bow"
       }
     ]
@@ -12375,6 +14487,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Garip's Wand"
@@ -12392,6 +14508,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Youches' Staff"
       }
     ]
@@ -12405,6 +14525,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Savage Courage Ranger Wall"
@@ -12422,6 +14546,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Blade of Altura"
       }
     ]
@@ -12435,6 +14563,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Chaleur"
@@ -12452,6 +14584,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Cruel Daggers"
       }
     ]
@@ -12465,6 +14601,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "White Wings' Staff"
@@ -12482,6 +14622,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Explosion"
       }
     ]
@@ -12495,6 +14639,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "White Wings's Magick Sword"
@@ -12512,6 +14660,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Raoxshna's Veil"
       }
     ]
@@ -12525,6 +14677,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Zarrin-dokht Axe"
@@ -12542,6 +14698,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Patlat Edge"
       }
     ]
@@ -12555,6 +14715,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Savage Courage Snipe dagger"
@@ -12572,6 +14736,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "White Wings' Greatsword"
       }
     ]
@@ -12585,6 +14753,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Chained Wall of Resentment"
@@ -12602,6 +14774,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Irade of Pavese"
       }
     ]
@@ -12615,6 +14791,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Red Dawn's Steel Bow"
@@ -12632,6 +14812,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Savage Courage Assault Shield"
       }
     ]
@@ -12645,6 +14829,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Golden Spear"
@@ -12662,6 +14850,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Lance of Kapran"
       }
     ]
@@ -12675,6 +14867,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Altinon Sword"
@@ -12692,6 +14888,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Fire King's Magick Gauntlet"
       }
     ]
@@ -12705,6 +14905,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Spirit's Greatsword"
@@ -12722,6 +14926,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Daggers of Ombre"
       }
     ]
@@ -12735,6 +14943,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Red Dawn's Steel Rod"
@@ -12752,6 +14964,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Plaisance Wall"
       }
     ]
@@ -12765,6 +14981,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Iron Glaive of Resentment"
@@ -12782,6 +15002,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Hand of Altura"
       }
     ]
@@ -12795,6 +15019,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Fire King's Rod"
@@ -12812,6 +15040,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Blackshatter Shield"
       }
     ]
@@ -12825,6 +15057,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Epic Sohrab"
@@ -12842,6 +15078,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Wand of Ejderha"
       }
     ]
@@ -12855,6 +15095,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Arshak's Throes"
@@ -12872,6 +15116,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Savage Courage Snipe Arrow"
       }
     ]
@@ -12885,6 +15133,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Guillotine Edge of Resentment"
@@ -12902,6 +15154,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Spirit's Shield"
       }
     ]
@@ -12915,6 +15171,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Bow of Tourbillon"
@@ -12932,6 +15192,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Blackshatter Greatsword"
       }
     ]
@@ -12945,6 +15209,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Rod of Vermilion"
@@ -12962,6 +15230,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Shortbow of Resentment"
       }
     ]
@@ -12975,6 +15247,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Golden Magick Gauntlet"
@@ -12992,6 +15268,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Guard of Vermilion"
       }
     ]
@@ -13005,6 +15285,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Solitary Ranger's Wall"
@@ -13022,6 +15306,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Spell of Youran"
       }
     ]
@@ -13035,6 +15323,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Rousing Schlucht Scimitar"
@@ -13052,6 +15344,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Fire King's Bow"
       }
     ]
@@ -13065,6 +15361,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Dilime Spear"
@@ -13082,6 +15382,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Fire King's Sword"
       }
     ]
@@ -13095,6 +15399,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Blackshatter Staff"
@@ -13112,6 +15420,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Sublimation"
       }
     ]
@@ -13125,6 +15437,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "White Wings' Greatshield"
@@ -13142,6 +15458,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Arrow of Altura"
       }
     ]
@@ -13155,6 +15475,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Golden Greatsword"
@@ -13172,6 +15496,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Sanaz Scramaseax"
       }
     ]
@@ -13185,6 +15513,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Spirit's Magick Bow"
@@ -13202,6 +15534,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Aim of Kal Tal"
       }
     ]
@@ -13215,6 +15551,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "White Wings' Archistaff"
@@ -13232,6 +15572,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Staff of Younes"
       }
     ]
@@ -13245,6 +15589,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Hero's Snipe Lance"
@@ -13262,6 +15610,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Passion Sword"
       }
     ]
@@ -13275,6 +15627,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Avare Gauntlet"
@@ -13292,6 +15648,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Jinas Shooter"
       }
     ]
@@ -13305,6 +15665,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "White Wings' Rod"
@@ -13322,6 +15686,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Saw Blade of Resentment"
       }
     ]
@@ -13335,6 +15703,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Solitary Ranger's Scimitar"
@@ -13352,6 +15724,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Fire King's Magick Sword"
       }
     ]
@@ -13365,6 +15741,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Arm of Grace"
@@ -13382,6 +15762,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Fort of Fonse"
       }
     ]
@@ -13395,6 +15779,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Flamme"
@@ -13412,6 +15800,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Lux's Gauntlet"
       }
     ]
@@ -13425,6 +15817,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Éruption"
@@ -13442,6 +15838,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Blackshatter Rod"
       }
     ]
@@ -13455,6 +15855,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Rousing Schlucht Sword"
@@ -13472,6 +15876,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Blackshatter Magick Sword"
       }
     ]
@@ -13485,6 +15893,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Solitary Magick Spell"
@@ -13502,6 +15914,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Savage Courage Assault Sword"
       }
     ]
@@ -13515,6 +15931,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Wand of Vermilion"
@@ -13532,6 +15952,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Kinky Cane of Resentment"
       }
     ]
@@ -13545,6 +15969,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Red Dawn's Steel Shield"
@@ -13562,6 +15990,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Spell of Typhoon"
       }
     ]
@@ -13575,6 +16007,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Golden Daggers"
@@ -13592,6 +16028,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Auxilia"
       }
     ]
@@ -13605,6 +16045,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Shahnaz Sceptre"
@@ -13622,6 +16066,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Blessed Ardashir"
       }
     ]
@@ -13635,6 +16083,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Red Dawn's Steel Shooter"
@@ -13652,6 +16104,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Taraneh Wall"
       }
     ]
@@ -13665,6 +16121,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Fort of Ferey"
@@ -13682,6 +16142,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Hero's Assault Shield"
       }
     ]
@@ -13695,6 +16159,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Jaria"
@@ -13712,6 +16180,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Avalanche"
       }
     ]
@@ -13725,6 +16197,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Rousing Schlucht Cane"
@@ -13742,6 +16218,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Staff",
+        "id": "item/weapon/staff"
+      },
+      {
         "label": "Genereux Staff"
       }
     ]
@@ -13755,6 +16235,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Savage Courage Ranger Rod"
@@ -13772,6 +16256,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Fire King's Greatshield"
       }
     ]
@@ -13785,6 +16273,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "White Wings' Magick Gauntlet"
@@ -13802,6 +16294,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Désastre"
       }
     ]
@@ -13815,6 +16311,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Blackshatter Sword"
@@ -13832,6 +16332,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Rousing Schlucht Arm"
       }
     ]
@@ -13845,6 +16349,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Red Dawn's Steel Cane"
@@ -13862,6 +16370,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Rousing Schlucht Bow"
       }
     ]
@@ -13875,6 +16387,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Spirit's Spear"
@@ -13892,6 +16408,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Bow of Vermilion"
       }
     ]
@@ -13905,6 +16425,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Sword of Vermilion"
@@ -13922,6 +16446,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Réverie Shooter"
       }
     ]
@@ -13935,6 +16463,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Iskandar Seals"
@@ -13952,6 +16484,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Fire King's Greatsword"
       }
     ]
@@ -13965,6 +16501,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Lance of Vermilion"
@@ -13982,6 +16522,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Tri-Spell of Resentment"
       }
     ]
@@ -13995,6 +16539,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Anstaing Bow"
@@ -14012,6 +16560,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Lance of Altura"
       }
     ]
@@ -14025,6 +16577,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Red Dawn's Steel Wand"
@@ -14042,6 +16598,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Rod of Ethane"
       }
     ]
@@ -14055,6 +16615,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Solitary Assault Sword"
@@ -14072,6 +16636,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Spirit's Sword"
       }
     ]
@@ -14085,6 +16653,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Bozorg Kaldo"
@@ -14102,6 +16674,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Shams Shooter"
       }
     ]
@@ -14115,6 +16691,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
       },
       {
         "label": "Savage Courage Assault Blade"
@@ -14132,6 +16712,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Rostam's Blaze"
       }
     ]
@@ -14145,6 +16729,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Effort Spear"
@@ -14162,6 +16750,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Red Dawn's Steel Daggers"
       }
     ]
@@ -14175,6 +16767,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Maryam Rod"
@@ -14192,6 +16788,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Pastry Pavise"
       }
     ]
@@ -14205,6 +16805,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Haiz Fereydun"
@@ -14222,6 +16826,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "White Wings' Bow"
       }
     ]
@@ -14235,6 +16843,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Red Dawn's Steel Arm"
@@ -14252,6 +16864,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Hero's Assault Blade"
       }
     ]
@@ -14265,6 +16881,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Hero's Magick Wand"
@@ -14282,6 +16902,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Hero's Ranger Wall"
       }
     ]
@@ -14295,6 +16919,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Wand of La Mer"
@@ -14312,6 +16940,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Golden Sword"
       }
     ]
@@ -14325,6 +16957,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Saif of Altura"
@@ -14342,6 +16978,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Relief Shield of Resentment"
       }
     ]
@@ -14355,6 +16995,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Blackshatter Daggers"
@@ -14372,6 +17016,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Spirit's Daggers"
       }
     ]
@@ -14385,6 +17033,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Savage Courage Ranger Scimitar"
@@ -14402,6 +17054,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Flamberge of Grail"
       }
     ]
@@ -14415,6 +17071,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Savage Courage Magick Spell"
@@ -14432,6 +17092,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Blade of Vermilion"
       }
     ]
@@ -14445,6 +17109,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Rapier of Deev"
@@ -14462,6 +17130,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Edge of Aslan"
       }
     ]
@@ -14475,6 +17147,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Hero's Snipe Arrow"
@@ -14492,6 +17168,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Jamshid Dart"
       }
     ]
@@ -14505,6 +17185,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Rousing Schlucht Spear"
@@ -14522,6 +17206,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Spell of Altura"
       }
     ]
@@ -14535,6 +17223,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Golden Archistaff"
@@ -14552,6 +17244,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Golden Rod"
       }
     ]
@@ -14565,6 +17261,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Breath of Eclair"
@@ -14582,6 +17282,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Blackshatter Archistaff"
       }
     ]
@@ -14595,6 +17299,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Shield",
+        "id": "item/weapon/shield"
       },
       {
         "label": "Fire King's Shield"
@@ -14612,6 +17320,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Spell of Vermilion"
       }
     ]
@@ -14625,6 +17337,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Hero's Magick Staff"
@@ -14642,6 +17358,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Hoshang's Scythe"
       }
     ]
@@ -14655,6 +17375,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
       },
       {
         "label": "Golden Magick Bow"
@@ -14672,6 +17396,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Firash Blade"
       }
     ]
@@ -14685,6 +17413,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Enfer"
@@ -14702,6 +17434,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Hero's Ranger Rod"
       }
     ]
@@ -14715,6 +17451,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Hero's Ranger Scimitar"
@@ -14732,6 +17472,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
+      },
+      {
         "label": "Afet Baselards"
       }
     ]
@@ -14745,6 +17489,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "White Wings' Spear"
@@ -14762,6 +17510,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Torch of Horos"
       }
     ]
@@ -14775,6 +17527,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Hero's Snipe Daggers"
@@ -14792,6 +17548,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Spinel Arm of Resentment"
       }
     ]
@@ -14805,6 +17565,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
       },
       {
         "label": "Wand of Altura"
@@ -14822,6 +17586,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Rod",
+        "id": "item/weapon/rod"
+      },
+      {
         "label": "Işık Rod"
       }
     ]
@@ -14835,6 +17603,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Funeri Bow"
@@ -14852,6 +17624,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Spirit's Greatshield"
       }
     ]
@@ -14865,6 +17641,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Spirit's Magick Sword"
@@ -14882,6 +17662,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Sholeha Blade"
       }
     ]
@@ -14895,6 +17679,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
       },
       {
         "label": "Bastard Sword of Resentment"
@@ -14912,6 +17700,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
+      },
+      {
         "label": "Savage Courage Snipe Lance"
       }
     ]
@@ -14925,6 +17717,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Spirit's Staff"
@@ -14942,6 +17738,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Wall of Altura"
       }
     ]
@@ -14955,6 +17755,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Golden Staff"
@@ -14972,6 +17776,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Bow",
+        "id": "item/weapon/bow"
+      },
+      {
         "label": "Blackshatter Bow"
       }
     ]
@@ -14985,6 +17793,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Spirit's Rod"
@@ -15002,6 +17814,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Sphene Wand of Resentment"
       }
     ]
@@ -15015,6 +17831,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
       },
       {
         "label": "Red Dawn's Steel Edge"
@@ -15032,6 +17852,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Urughan Kris"
       }
     ]
@@ -15045,6 +17869,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Blackshatter Greatshield"
@@ -15062,6 +17890,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Bow",
+        "id": "item/weapon/magicbow"
+      },
+      {
         "label": "Hero's Magick Spell"
       }
     ]
@@ -15075,6 +17907,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Staff",
+        "id": "item/weapon/staff"
       },
       {
         "label": "Fire King's Staff"
@@ -15092,6 +17928,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Wall of Vermilion"
       }
     ]
@@ -15105,6 +17945,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Roshni Bow"
@@ -15122,6 +17966,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
+      },
+      {
         "label": "Hand of Vermilion"
       }
     ]
@@ -15135,6 +17983,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Fire King's Spear"
@@ -15152,6 +18004,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Shield",
+        "id": "item/weapon/shield"
+      },
+      {
         "label": "Rousing Schlucht Shield"
       }
     ]
@@ -15165,6 +18021,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Bow",
+        "id": "item/weapon/bow"
       },
       {
         "label": "Golden Bow"
@@ -15182,6 +18042,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
+      },
+      {
         "label": "Golden Shield"
       }
     ]
@@ -15195,6 +18059,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Spirit Lance",
+        "id": "item/weapon/spear"
       },
       {
         "label": "Red Dawn's Steel Lance"
@@ -15212,6 +18080,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Archistaff",
+        "id": "item/weapon/largestaff"
+      },
+      {
         "label": "Delbar Wand"
       }
     ]
@@ -15225,6 +18097,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Daggers",
+        "id": "item/weapon/dagger"
       },
       {
         "label": "Dagger of Vashak"
@@ -15242,6 +18118,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Magick Sword",
+        "id": "item/weapon/magicsword"
+      },
+      {
         "label": "Golden Magick Sword"
       }
     ]
@@ -15255,6 +18135,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Greatshield",
+        "id": "item/weapon/largeshield"
       },
       {
         "label": "Volcan"
@@ -15272,6 +18156,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Sword",
+        "id": "item/weapon/handsword"
+      },
+      {
         "label": "Spike Mace of Resentment"
       }
     ]
@@ -15285,6 +18173,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Magick Gauntlets",
+        "id": "item/weapon/gauntlet"
       },
       {
         "label": "Setareh Gauntlet"
@@ -15302,6 +18194,10 @@
         "label": "Weapons"
       },
       {
+        "label": "Greatsword",
+        "id": "item/weapon/largesword"
+      },
+      {
         "label": "Évaporation"
       }
     ]
@@ -15315,6 +18211,10 @@
       },
       {
         "label": "Weapons"
+      },
+      {
+        "label": "Rod",
+        "id": "item/weapon/rod"
       },
       {
         "label": "Malachite Rod of Resentment"

@@ -46,7 +46,7 @@ const find = (n, pred) => {
   for (const x of walk(n)) if (pred(x)) return x;
   return null;
 };
-const textOf = (n) => [...walk(n)].filter((x) => x.nodeName === '#text').map((x) => x.value).join('');
+const textOf = (n) => (n ? [...walk(n)].filter((x) => x.nodeName === '#text').map((x) => x.value).join('') : '');
 
 function walkFiles(dir) {
   const out = [];
@@ -344,6 +344,9 @@ function serializeNode(n, ctx) {
       if (p) extra.push(p);
     }
     const extraStr = extra.length ? ' ' + extra.join(' ') : '';
+    if (attr(n, 'id') === 'searchBackBtn' && ctx.backToListUrl) {
+      return `<Link to=${JSON.stringify(ctx.backToListUrl)}${extraStr}>${inner}</Link>`;
+    }
     if (res.kind === 'page') return `<Link to=${JSON.stringify(res.to)}${extraStr}>${inner}</Link>`;
     if (res.kind === 'anchor') return `<a href=${JSON.stringify(res.to)}${extraStr}>${inner}</a>`;
     if (res.kind === 'external') {
@@ -550,6 +553,31 @@ const ssDetailDocs = [];
 const ssProfileDocs = [];
 const searchIndex = [];
 
+const detailParentFor = (docId, rootNode) => {
+  if (!docId.includes('/detail/')) return null;
+  const catText = textOf(find(rootNode, (n) => hasClass(n, 'category_name'))).trim();
+  const regText = textOf(find(rootNode, (n) => hasClass(n, 'region_name'))).trim().split(/[:：]/)[0].trim();
+  if (docId.startsWith('item/weapon/detail/')) {
+    const label = catText || regText;
+    const hit = WEAPON_LABELS.find(([, l]) => l === label);
+    return { groupLabel: '武器', parentLabel: hit?.[1], parentId: hit ? `item/weapon/${hit[0]}` : null, backUrl: hit ? `/item/weapon/${hit[0]}` : '/item/weapon/handsword' };
+  }
+  if (docId.startsWith('item/armor/detail/')) {
+    const label = regText || catText;
+    const hit = ARMOR_LABELS.find(([, l]) => l === label);
+    return { groupLabel: '防具', parentLabel: hit?.[1], parentId: hit ? `item/armor/${hit[0]}` : null, backUrl: hit ? `/item/armor/${hit[0]}` : '/item/armor/head' };
+  }
+  if (docId.startsWith('item/material/detail/')) {
+    const label = catText || regText;
+    const hit = MATERIAL_LABELS.find(([, l]) => l === label);
+    return { groupLabel: '素材', parentLabel: hit?.[1], parentId: hit ? `item/material/${hit[0]}` : null, backUrl: hit ? `/item/material/${hit[0]}` : '/item/material/metal' };
+  }
+  if (docId.startsWith('item/useitem/detail/')) {
+    return { groupLabel: null, parentLabel: '使用アイテム', parentId: 'item/useitem', backUrl: '/item/useitem' };
+  }
+  return null;
+};
+
 for (const p of pages) {
   const doc = parse(p.html);
   const rawTitle = textOf(find(doc, (n) => n.tagName === 'title')).replace(/\s+/g, ' ').trim();
@@ -559,7 +587,8 @@ for (const p of pages) {
   if (!mainClm) throw new Error(`Missing #MainClm in ${p.rel}`);
   const mainBox = find(mainClm, (n) => n.tagName === 'div' && hasClass(n, '_parts_box'));
   const contentNode = mainBox || mainClm;
-  const jsxBody = serializeNode(contentNode, { fromRel: `lestanianews/${p.rel}` });
+  const detailParent = detailParentFor(p.docId, contentNode);
+  const jsxBody = serializeNode(contentNode, { fromRel: `lestanianews/${p.rel}`, backToListUrl: detailParent?.backUrl || null });
 
   const outPath = path.join(docsDir, p.docId + '.mdx');
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
@@ -611,26 +640,11 @@ for (const p of pages) {
   } else if (p.docId.startsWith('item/')) {
     sectionLabel = 'アイテム';
     titleClass = 'title_item';
-    if (p.docId.startsWith('item/weapon/detail/')) {
-      const region = textOf(find(mainClm, (n) => hasClass(n, 'region_name'))).trim().split(':')[0]?.trim();
-      const parentId = WEAPON_LABELS.find(([, l]) => l === region)?.[0];
-      crumbs.push({ label: 'アイテム' }, { label: '武器' });
-      if (parentId) crumbs.push({ label: region, id: `item/weapon/${parentId}` });
+    if (detailParent) {
+      crumbs.push({ label: 'アイテム' });
+      if (detailParent.groupLabel) crumbs.push({ label: detailParent.groupLabel });
+      if (detailParent.parentId) crumbs.push({ label: detailParent.parentLabel, id: detailParent.parentId });
       crumbs.push({ label: pageTitle });
-    } else if (p.docId.startsWith('item/armor/detail/')) {
-      const region = textOf(find(mainClm, (n) => hasClass(n, 'region_name'))).trim().split(':')[0]?.trim();
-      const parentId = ARMOR_LABELS.find(([, l]) => l === region)?.[0];
-      crumbs.push({ label: 'アイテム' }, { label: '防具' });
-      if (parentId) crumbs.push({ label: region, id: `item/armor/${parentId}` });
-      crumbs.push({ label: pageTitle });
-    } else if (p.docId.startsWith('item/material/detail/')) {
-      const region = textOf(find(mainClm, (n) => hasClass(n, 'region_name'))).trim().split(':')[0]?.trim();
-      const parentId = MATERIAL_LABELS.find(([, l]) => l === region)?.[0];
-      crumbs.push({ label: 'アイテム' }, { label: '素材' });
-      if (parentId) crumbs.push({ label: region, id: `item/material/${parentId}` });
-      crumbs.push({ label: pageTitle });
-    } else if (p.docId.startsWith('item/useitem/detail/')) {
-      crumbs.push({ label: 'アイテム' }, { label: '使用アイテム', id: 'item/useitem' }, { label: pageTitle });
     } else if (p.docId.startsWith('item/weapon/')) {
       crumbs.push({ label: 'アイテム' }, { label: '武器' }, { label: catLabelMap.get(p.docId) || pageTitle });
     } else if (p.docId.startsWith('item/armor/')) {

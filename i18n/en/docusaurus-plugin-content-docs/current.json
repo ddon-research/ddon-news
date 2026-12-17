@@ -96,7 +96,7 @@
     "message": "Metal"
   },
   "sidebar.news.doc.鉱石": {
-    "message": "ore|mineral|crystal"
+    "message": "Ore"
   },
   "sidebar.news.doc.砂材": {
     "message": "Sand"
@@ -132,7 +132,7 @@
     "message": "Grass"
   },
   "sidebar.news.doc.キノコ": {
-    "message": "mushroom"
+    "message": "Mushroom"
   },
   "sidebar.news.doc.木材": {
     "message": "Lumber"
@@ -144,7 +144,7 @@
     "message": "Scroll"
   },
   "sidebar.news.doc.肉": {
-    "message": "meat|flesh"
+    "message": "Meat"
   },
   "sidebar.news.doc.その他": {
     "message": "Other"
